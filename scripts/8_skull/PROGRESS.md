@@ -1,0 +1,14 @@
+START skull job Tue, Dec  1, 2026  6:23:16 PM. User request: make rest of bones (hyoid, 6 ossicles, 21 skull bones separate), every bone separate (teeth too), same procedure (3 research agents, build, test, 3 fact-check). refs/bp3d4 = all BP3D4 skull parts via scripts/inventory.py
+- a3 done (research/a3.md): 28 BP3D is-a teeth in refs/a3/teeth, OpenEar EPSILON ossicles refs/a3, no noise on sutures, prototype split OK. waiting a1,a2
+- a2 done. waiting a1
+- a1 done. Settling conflicts with own measurement (orbit rim, ZYB, mandible widen +4, roots, ossicle roll), then scripts/skull_load.py
+- build_skull.py (+carve.py, skull_load.py) written; first run -> human_skeleton_stage3.blend
+- build OK, 57 parts, 0 triangle overlaps (check_skull.py). reviewing renders s3_*; then rig (jaw+head), tests, 3 fact-check agents
+- rig_head.py + test_head.py: 53 poses 0 fails. human_skeleton.blend (this folder) = final candidate. NEXT: 3 fact-check agents fc1-3 -> corrections -> rerun run.sh, rig_head, test_head, plus arms/legs regression -> memory, report
+- fc3 done (research/fc3.md): must: stylomastoid tube, carotid dead-end, lower anterior alveolus ragged, CREDITS text. waiting fc1 fc2
+- fc1 done (fc1.md): ossicle pitch 40deg, optic canal, carotid, crossbite M2. waiting fc2
+- fc2 done. Applying ALL corrections: ossicle R/T FC1, optic/carotid/stylomastoid paths, alveolar cap, rim, midline warp (no roll), mirrored nasal, TMJ roof, M2 crossbite + lower molar settle, hyoid follower, head limits, pinholes, CREDITS, palatine clip, incisive
+- patch1.py applied (all fc fixes), settle.py run; NEXT run.sh, rig_head (writes sweep.json), run.sh again, rig, test, regress
+- patch2 done, all.sh rerun; reviewing
+- patches 1-5 applied; final build: 57 parts, 0 overlaps, 237 poses 0 fails, 16 canals open. Regression arms/legs running; then memory + report
+- regression done; ALL STEPS DONE Tue, Dec  1, 2026  9:56:33 PM

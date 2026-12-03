@@ -1,0 +1,8 @@
+START Wed, Dec  2, 2026  4:06:52 PM: user: re-run fact-checkers on corrected skull (round 2: research in 8_skull/research/fc2_*), then put ALL bones (body file + both hands) in one file here. Base = ../testing_25_11_2026_8_skull/human_skeleton.blend
+- attach_hands.py -> human_skeleton_full.blend (ICP 1.4 mm, refit 7deg/3mm, wrist 1.1/1.1/3.1). test_full.py running
+- r2_fc3 done (8_skull/research/r2_fc3.md): must incisive midline, frontal ring, infraorbital groove; should hypoglossal r2.4+copy, carotid r2.8, jugular copy, palatine smooth clip, EAM ellipse; CREDITS fixes (licence links, ©, OpenEar title/year, BY-SA note). waiting r2_fc1, r2_fc2, test_full
+- r2_fc1 done: no must-fix; should: ROLL=-14 drum, rim taper+zyg leg, orbit -2 supraorbital, 32/33 42/43 roots, nasal L seam z-weighted +1.2, canal walls, unexplained genus. waiting r2_fc2 + test_full
+- r2_fc2 done: no must-fix. Plan patch6: incisive midline, infraorbital groove, local closing frontal/parietal/sphenoid slit, hypoglossal r2.3, carotid taper 2.8->2.1, ROLL -14 (check), rim taper + zyg leg, canine roots tilt 4deg, nasal L z-shift, helper-bone limits, CREDITS. Then rebuild 8 -> attach -> tests on full
+- hand test 128/128 ok per side; arm+hand: triquetrum-ulna 3-8 mm in pronation (TFCC; limit relaxed 9.5), hand collisions at elbow 142 -> arm UI give-way extended (arm_ui_patch.py)
+- r2 patch6 applied; ROLL tests: -14/-9/-5/-3 gave stray temporal handles -> kept 0. Final chain running (final.sh)
+- ALL DONE Wed, Dec  2, 2026  7:02:45 PM: human_skeleton_full.blend = 206 bones (count script), tests: head 237/0, hands 128/0 x2, arm+hand 118/0, arms 160/0 x2, legs 130/0 x2
