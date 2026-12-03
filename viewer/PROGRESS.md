@@ -27,6 +27,12 @@ Task (user, 2026-12-03): implement research/PLAN.md, run tests, Claude makes all
   - credits.html: limitations split donor/model + completed from HANDOFF §9; feet x0.962; hand/foot rescale; sesamoids procedural; lite numbers
   - quiz asks only clickable bones; dblclick blocked in quiz; labels limit 60; selected+faded material; drawer inert; search fixes; +Z anterior test
 - Deviations kept (documented): concepts.json has no landmarks/ossification/clinical fields with per-field sources (PLAN asked); not deployed; no real-phone test
-- [ ] e2e run 3
-- [ ] commit + push to claude/laughing-ramanujan-rswkya
+- [x] e2e run 3: 18/18; run 4 (after phone bottom-sheet pan): 18/18. Unit 17/17.
+- [x] commit + push to claude/laughing-ramanujan-rswkya
+
+## Open (needs the user / their PC)
+- Update the CREDITS text block inside the .blend (patch6.py source) to name the feet as CC BY-SA, like CREDITS.txt now does.
+- Test on a real mid-range phone (only emulated here, software GPU).
+- Hosting: repo is private; GitHub Pages needs a public repo or paid plan, or use Cloudflare Pages.
+- Optional: rebuild hands/feet from BP3D 4.0 OBJs so only CC8-10 stay BY-SA; add landmarks/ossification/clinical content with sources.
 - fact-check agents A (anatomy), B (licensing), C (plan+code) launched in background 14:33
