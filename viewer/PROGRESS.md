@@ -22,3 +22,4 @@ Task (user, 2026-12-03): implement research/PLAN.md, run tests, Claude makes all
 - [ ] e2e (tests/e2e/run.mjs) first run in progress
 - [ ] 3-agent fact-check, fixes
 - [ ] commit + push to claude/laughing-ramanujan-rswkya
+- fact-check agents A (anatomy), B (licensing), C (plan+code) launched in background 14:33
