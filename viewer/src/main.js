@@ -243,6 +243,16 @@ function renderPanel() {
 
 function updateInset() {
   viewer.setInsetRight(state.selected && innerWidth > 760 ? $('panel').offsetWidth + 24 : 0);
+  // narrow screens: the panel is a bottom sheet; keep the selected bone visible above it
+  if (state.selected && matchMedia(NARROW).matches) {
+    const id = state.selected;
+    requestAnimationFrame(() => {
+      if (state.selected !== id) return;
+      const stage = $('stage').getBoundingClientRect(), top = $('panel').getBoundingClientRect().top - stage.top;
+      const c = viewer.screenOf(viewer.byId.get(id).userData.center).y - stage.top;
+      if (c > top - 24) viewer.panToScreenY(id, top / 2);
+    });
+  }
 }
 
 function flashCorrect(id) {

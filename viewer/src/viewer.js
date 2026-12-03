@@ -193,6 +193,18 @@ export class Viewer extends EventTarget {
     this.requestRender();
   }
 
+  // Pan (no rotation or zoom) so a bone's centre sits at screen height `y` (canvas px), e.g. above a bottom sheet.
+  panToScreenY(id, y) {
+    const m = this.byId.get(id); if (!m) return;
+    const r = this.canvas.getBoundingClientRect();
+    const cur = this.screenOf(m.userData.center).y - r.top;
+    const dy = cur - y; if (Math.abs(dy) < 8) return;
+    const dist = this.camera.position.distanceTo(this.controls.target);
+    const worldPerPx = 2 * dist * Math.tan(THREE.MathUtils.degToRad(this.camera.fov) / 2) / r.height;
+    const up = new THREE.Vector3(0, 1, 0).applyQuaternion(this.camera.quaternion).multiplyScalar(-dy * worldPerPx);
+    this.flyTo(this.camera.position.clone().add(up), this.controls.target.clone().add(up));
+  }
+
   // Front of the body is +Z (Blender -Y anterior becomes glTF +Z); subject's left is +X.
   static VIEWS = {
     front: new THREE.Vector3(0, 0.12, 1), back: new THREE.Vector3(0, 0.12, -1),

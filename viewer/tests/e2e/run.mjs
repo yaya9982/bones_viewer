@@ -357,6 +357,12 @@ await check('phone (iPhone 13, 4x CPU throttle, 10 Mbit/s): lite model, tap to s
   assert((await title(page)) === 'Right femur', 'tap select: ' + (await title(page)));
   const box = await page.$eval('#panel', e => { const r = e.getBoundingClientRect(); return [r.left, r.bottom, innerWidth, innerHeight]; });
   assert(box[0] === 0 && Math.abs(box[1] - box[3]) < 2, 'panel is a bottom sheet ' + box);
+  await page.evaluate(() => window.__bv.render());
+  const visible = await page.evaluate(() => {
+    const [x, y, z] = window.__bv.center('Femur_R'); const p = window.__bv.pickPoint('Femur_R');
+    return p && p[1] < document.getElementById('panel').getBoundingClientRect().top;
+  });
+  assert(visible, 'selected bone is visible above the bottom sheet');
   await page.screenshot({ path: OUT + 'phone_selected.png' });
   await page.tap('#browseBtn');
   await page.waitForTimeout(300);
