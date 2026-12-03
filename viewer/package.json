@@ -1,0 +1,28 @@
+{
+  "name": "bones-viewer",
+  "version": "0.1.0",
+  "description": "Web viewer for the 206-bone human skeleton",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "data": "node tools/build_data.mjs",
+    "models": "node tools/split_glb.mjs ../research/a3/poc/full.glb public/models/skeleton && node tools/split_glb.mjs ../research/a3/poc/full_phone.glb public/models/skeleton_lite",
+    "test": "node --test tests/unit/*.test.mjs",
+    "test:e2e": "node tests/e2e/run.mjs"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.2.1",
+    "@gltf-transform/extensions": "^4.2.1",
+    "@gltf-transform/functions": "^4.2.1",
+    "axe-core": "^4.10.3",
+    "meshoptimizer": "^0.23.0",
+    "vite": "^6.3.5"
+  },
+  "private": true,
+  "type": "module"
+}

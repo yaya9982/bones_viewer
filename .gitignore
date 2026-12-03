@@ -6,3 +6,7 @@ research/a1/out*/
 research/**/node_modules/
 research/a1/bundle/
 research/a1/gp/
+viewer/node_modules/
+viewer/dist/
+viewer/build/
+viewer/tests/e2e/report/
