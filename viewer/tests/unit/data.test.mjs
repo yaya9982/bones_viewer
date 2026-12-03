@@ -98,3 +98,19 @@ test('Latin names agree with Wikidata, except reviewed differences', () => {
   }
   assert.deepEqual([...new Set(diff)], []);
 });
+
+test('articulations (from geometry): symmetric, adjacent vertebrae only, phalanges within their own digit', () => {
+  for (const s of all) for (const t of s.art) assert.ok(S.structures[t].art.includes(s.id), `${s.id} -> ${t} not symmetric`);
+  const A = id => S.structures[id].art;
+  assert.deepEqual(new Set(A('T5').filter(x => /^[CTL]\d/.test(x))), new Set(['T4', 'T6']));
+  assert.deepEqual(new Set(A('C4')), new Set(['C3', 'C5']));
+  assert.ok(!A('T8').includes('C7') && !A('L2').includes('Sacrum'));
+  for (const d of [2, 3, 4, 5]) for (const side of ['L', 'R']) {
+    assert.ok(!A(`Hand_PP${d}_${side}`).includes(`Hand_DP${d}_${side}`), `finger ${d}: PP-DP`);
+    for (const x of A(`Hand_MC${d}_${side}`)) if (/PP/.test(x)) assert.equal(x, `Hand_PP${d}_${side}`);
+  }
+  assert.ok(A('Hand_PP1_R').includes('Hand_DP1_R'), 'thumb PP-DP');
+  for (const k of ['Femur_R', 'Humerus_L', 'Mandible', 'C1']) assert.ok(A(k).length >= 2, k);
+  assert.deepEqual(A('Hyoid'), []);
+  assert.deepEqual(new Set(A('Hand_Capitate_R').filter(x => /MC/.test(x))), new Set(['Hand_MC2_R', 'Hand_MC3_R', 'Hand_MC4_R']));
+});

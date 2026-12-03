@@ -42,6 +42,7 @@ export class Viewer extends EventTarget {
     this.running = false;
     this.dirty = true;
     this.lastRayMs = 0;
+    this.inset = 0; this.insetTarget = 0;   // px on the right covered by the info panel (desktop)
     this.frameTimes = [];
 
     this._resize = this.resize.bind(this);
@@ -58,6 +59,7 @@ export class Viewer extends EventTarget {
     if (state === 'selected') Object.assign(p, { color: SELECT_COLOR, emissive: 0x0b2a5c, roughness: 0.5 });
     if (state === 'hover') Object.assign(p, { color: HOVER_COLOR, emissive: 0x3a2500, roughness: 0.55 });
     if (state === 'faded') Object.assign(p, { transparent: true, opacity: 0.14, depthWrite: false });
+    if (state === 'selfaded') Object.assign(p, { color: SELECT_COLOR, emissive: 0x0b2a5c, transparent: true, opacity: 0.38, depthWrite: false });
     if (state === 'correct') Object.assign(p, { color: 0x2fb36d, emissive: 0x08351f });
     return (this.materials[key] = new THREE.MeshStandardMaterial(p));
   }
@@ -98,15 +100,30 @@ export class Viewer extends EventTarget {
   setState(id, state) {
     const m = this.byId.get(id); if (!m) return;
     m.material = this.material(m.userData.kind, state);
-    m.renderOrder = state === 'faded' ? 1 : 0;
+    m.renderOrder = state === 'faded' || state === 'selfaded' ? 1 : 0;
   }
 
   resize() {
     const w = this.container.clientWidth || 1, h = this.container.clientHeight || 1;
     this.renderer.setSize(w, h, false);
     this.canvas.style.width = '100%'; this.canvas.style.height = '100%';
-    this.camera.aspect = w / h; this.camera.updateProjectionMatrix();
+    this.applyInset();
     this.requestRender();
+  }
+
+  // Keep the scene centred in the part of the canvas not covered by the info panel: render a window of a wider
+  // virtual view so the principal point moves left by inset/2 without changing scale (camera.setViewOffset).
+  setInsetRight(px) {
+    if (Math.abs(px - this.insetTarget) < 0.5) return;
+    this.insetTarget = px;
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) { this.inset = px; this.applyInset(); }
+    this.requestRender();
+  }
+  applyInset() {
+    const w = this.container.clientWidth || 1, h = this.container.clientHeight || 1, i = this.inset;
+    this.camera.aspect = (w + i) / h;
+    if (i > 0.5) this.camera.setViewOffset(w + i, h, i, 0, w, h); else this.camera.clearViewOffset();
+    this.camera.updateProjectionMatrix();
   }
 
   // --- picking ----------------------------------------------------------------------------------------------
@@ -120,6 +137,33 @@ export class Viewer extends EventTarget {
     return hit ? hit.object.userData.id : null;
   }
 
+  // A screen point on the mesh whose ray hits it first among `candidates` (null if hidden from this view).
+  // Samples the most camera-facing triangles; also requires the canvas to be the top element at that point.
+  clickablePoint(id, candidates, tries = 60) {
+    const m = this.byId.get(id); if (!m) return null;
+    const pos = m.geometry.attributes.position, idx = m.geometry.index, cam = this.camera.position;
+    const a = new THREE.Vector3(), b = new THREE.Vector3(), c = new THREE.Vector3(), n = new THREE.Vector3(), t = new THREE.Vector3();
+    const tri = (idx ? idx.count : pos.count) / 3, step = Math.max(1, Math.floor(tri / 3000)), cands = [];
+    for (let k = 0; k < tri; k += step) {
+      const i0 = idx ? idx.getX(3 * k) : 3 * k, i1 = idx ? idx.getX(3 * k + 1) : 3 * k + 1, i2 = idx ? idx.getX(3 * k + 2) : 3 * k + 2;
+      a.fromBufferAttribute(pos, i0).applyMatrix4(m.matrixWorld);
+      b.fromBufferAttribute(pos, i1).applyMatrix4(m.matrixWorld);
+      c.fromBufferAttribute(pos, i2).applyMatrix4(m.matrixWorld);
+      n.subVectors(c, b).cross(t.subVectors(a, b));
+      const area = n.length(); if (area === 0) continue;
+      const centroid = a.clone().add(b).add(c).multiplyScalar(1 / 3);
+      const facing = Math.abs(n.dot(t.subVectors(cam, centroid).normalize())) / area;
+      cands.push({ p: centroid, s: area * facing * facing });
+    }
+    cands.sort((x, y) => y.s - x.s);
+    for (const { p } of cands.slice(0, tries)) {
+      const s = this.screenOf(p);
+      if (document.elementFromPoint(s.x, s.y) !== this.canvas) continue;
+      if (this.pick(s.x, s.y, candidates) === id) return [s.x, s.y];
+    }
+    return null;
+  }
+
   // --- camera -----------------------------------------------------------------------------------------------
   frame(ids, { direction = null, instant = false, minRadius = 0 } = {}) {
     const box = new THREE.Box3();
@@ -128,7 +172,8 @@ export class Viewer extends EventTarget {
     const center = box.getCenter(new THREE.Vector3());
     const radius = Math.max(box.getSize(new THREE.Vector3()).length() / 2, minRadius, 0.01);
     const vfov = THREE.MathUtils.degToRad(this.camera.fov);
-    const hfov = 2 * Math.atan(Math.tan(vfov / 2) * this.camera.aspect);
+    const free = (this.container.clientWidth - this.insetTarget) / (this.container.clientHeight || 1);
+    const hfov = 2 * Math.atan(Math.tan(vfov / 2) * Math.max(0.2, free));
     const dist = radius / Math.sin(Math.min(vfov, hfov) / 2) * 1.04;
     const dir = direction
       ? direction.clone().normalize()
@@ -169,6 +214,11 @@ export class Viewer extends EventTarget {
 
   tick(now) {
     let moving = false;
+    if (this.inset !== this.insetTarget) {
+      const d = this.insetTarget - this.inset;
+      this.inset = Math.abs(d) < 1 ? this.insetTarget : this.inset + d * 0.25;
+      this.applyInset(); moving = true;
+    }
     if (this.anim) {
       const a = this.anim, k = Math.min(1, (now - a.t0) / a.ms), e = 1 - Math.pow(1 - k, 3);
       this.camera.position.lerpVectors(a.p0, a.p1, e);

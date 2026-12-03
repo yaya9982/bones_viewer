@@ -13,6 +13,7 @@ export function buildIndex(structures, concepts) {
       codes: [norm(s.id.replace(/_/g, ' ')), norm(s.short)],
       side: s.side,
       bone: s.kind === 'bone' ? 0 : 1,
+      order: s.order || 0,
     };
   });
 }
@@ -39,7 +40,8 @@ export function search(index, query, limit = 12) {
     return true;
   });
   const full = words.slice();
-  if (rest.length && side) words = rest;
+  if (!rest.length) side = null;     // a bare "l" or "r" is a search term, not a side filter
+  if (side) words = rest;
   const qq = words.join(' ');
   const out = [];
   for (const e of index) {
@@ -52,8 +54,8 @@ export function search(index, query, limit = 12) {
       ...e.syn.map(x => fieldScore(x, qq, words) - 2),
       ...e.codes.map(x => (x === qq ? 110 : fieldScore(x, qq, words) - 10)),
     );
-    if (s > 10) out.push([s - e.bone, e.label.length, e.id]);
+    if (s > 10) out.push([s - e.bone, e.order, e.label.length, e.id]);
   }
-  out.sort((a, b) => b[0] - a[0] || a[1] - b[1] || a[2].localeCompare(b[2]));
-  return out.slice(0, limit).map(x => x[2]);
+  out.sort((a, b) => b[0] - a[0] || a[1] - b[1] || a[2] - b[2] || a[3].localeCompare(b[3]));
+  return out.slice(0, limit).map(x => x[3]);
 }

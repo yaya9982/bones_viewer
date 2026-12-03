@@ -2,8 +2,8 @@
 const KEY = 'bv.quiz';
 
 export class Quiz {
-  constructor({ pool, structures, ui, onCorrect, onReveal, onEnd }) {
-    Object.assign(this, { pool, structures, ui, onCorrect, onReveal, onEnd });
+  constructor({ pool, reachable, structures, ui, onCorrect, onReveal, onEnd, onNext }) {
+    Object.assign(this, { pool, reachable, structures, ui, onCorrect, onReveal, onEnd, onNext });
     this.active = false; this.target = null; this.tries = 0; this.recent = [];
     this.stats = load();
   }
@@ -23,9 +23,16 @@ export class Quiz {
     else this.say('');
     const fresh = p.filter(id => !this.recent.includes(id));
     const from = fresh.length ? fresh : p;
-    this.target = from[Math.floor(Math.random() * from.length)];
+    // only ask for bones that can be clicked from the current view (e.g. not the stapes inside the whole skull)
+    let pick = null;
+    for (let i = 0; i < 40 && !pick; i++) {
+      const id = from[Math.floor(Math.random() * from.length)];
+      if (!this.reachable || this.reachable(id)) pick = id;
+    }
+    if (!pick) { this.target = null; this.ui.target.textContent = '—'; this.say('No bone can be clicked from this view. Turn or zoom the model, then press Skip.', 'bad'); return; }
+    this.target = pick;
     this.recent = [this.target, ...this.recent].slice(0, Math.min(20, Math.floor(p.length / 2)));
-    this.tries = 0; this.locked = false;
+    this.tries = 0; this.locked = false; this.onNext?.();
     this.stats.asked++; save(this.stats);
     this.ui.target.textContent = this.structures[this.target].label;
     this.renderScore();

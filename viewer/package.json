@@ -6,8 +6,8 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview --port 4173 --strictPort",
-    "data": "node tools/build_data.mjs",
-    "models": "node tools/split_glb.mjs ../research/a3/poc/full.glb public/models/skeleton && node tools/split_glb.mjs ../research/a3/poc/full_phone.glb public/models/skeleton_lite",
+    "data": "node tools/build_data.mjs && node tools/contacts.mjs",
+    "models": "node tools/build_data.mjs && node tools/split_glb.mjs ../research/a3/poc/full.glb public/models/skeleton && node tools/split_glb.mjs ../research/a3/poc/full_phone.glb public/models/skeleton_lite && node tools/contacts.mjs",
     "test": "node --test tests/unit/*.test.mjs",
     "test:e2e": "node tests/e2e/run.mjs"
   },

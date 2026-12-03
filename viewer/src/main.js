@@ -8,7 +8,7 @@ const $ = id => document.getElementById(id);
 const params = new URLSearchParams(location.search);
 const TEST = params.has('test');
 const SOFT_KINDS = new Set(['cartilage', 'disc']);
-const LABEL_LIMIT = 40;
+const LABEL_LIMIT = 60;   // the head preset has 57 structures
 
 const LICENCE_TEXT = {
   'CC-BY-4.0': ['CC BY 4.0', 'https://creativecommons.org/licenses/by/4.0/'],
@@ -29,7 +29,7 @@ const state = {
   isolation: null,          // Set of ids or null
   preset: 'all',
   showSoft: true, labels: false,
-  quizCorrect: null,
+  quizCorrect: null, quizReveal: null,
 };
 let viewer, quiz, index;
 const treeButtons = new Map();
@@ -67,11 +67,13 @@ async function init() {
 
   quiz = new Quiz({
     pool: () => visibleIds().filter(id => ['bone', 'tooth'].includes(state.structures[id].kind) && !state.faded.has(id)),
+    reachable: id => !!viewer.clickablePoint(id, pickable(), 30),
     structures: state.structures,
     ui: { root: $('quiz'), target: $('quizTarget'), feedback: $('quizFeedback'), score: $('quizScore') },
     onCorrect: id => flashCorrect(id),
-    onReveal: id => { select(id, { frame: true, from: 'quiz' }); },
-    onEnd: () => { $('quizBtn').textContent = 'Quiz'; announce('Quiz ended'); },
+    onReveal: id => { state.quizReveal = id; applyMaterials(); viewer.frame([id], { minRadius: 0.08 }); },
+    onEnd: () => { $('quizBtn').textContent = 'Quiz'; state.quizReveal = null; applyMaterials(); announce('Quiz ended'); },
+    onNext: () => { if (state.quizReveal) { state.quizReveal = null; applyMaterials(); } },
   });
 
   buildPresets();
@@ -83,13 +85,17 @@ async function init() {
   applyVisibility();
   viewer.frame(visibleIds(), { direction: Viewer.VIEWS.front, instant: true });
   viewer.addEventListener('render', updateLabels);
+  addEventListener('resize', updateInset);
   updateStatus();
 
   if (params.get('bone') && state.structures[params.get('bone')]) select(params.get('bone'), { frame: true, from: 'url' });
 
   if (TEST) exposeTestHooks(loadMs, lite);
-  if ('serviceWorker' in navigator && !TEST && (location.protocol === 'https:' || location.hostname === 'localhost')) {
-    navigator.serviceWorker.register('sw.js').catch(() => {});
+  if ('serviceWorker' in navigator && !TEST && (location.protocol === 'https:' || ['localhost', '127.0.0.1'].includes(location.hostname))) {
+    navigator.serviceWorker.register('sw.js')
+      .then(() => navigator.serviceWorker.ready)
+      .then(reg => reg.active && reg.active.postMessage({ cache: urls.map(u => new URL(u, location.href).href) }))
+      .catch(() => {});
   }
 }
 
@@ -136,8 +142,9 @@ function applyVisibility() {
 function applyMaterials() {
   for (const m of viewer.meshes) {
     const id = m.userData.id;
-    const st = id === state.quizCorrect ? 'correct' : id === state.selected ? 'selected'
-      : id === state.hovered ? 'hover' : state.faded.has(id) ? 'faded' : 'base';
+    const sel = id === state.selected || id === state.quizReveal, faded = state.faded.has(id);
+    const st = id === state.quizCorrect ? 'correct' : sel ? (faded ? 'selfaded' : 'selected')
+      : id === state.hovered ? 'hover' : faded ? 'faded' : 'base';
     viewer.setState(id, st);
   }
   viewer.requestRender();
@@ -179,9 +186,10 @@ function select(id, { frame = false, from = '3d' } = {}) {
 function renderPanel() {
   const id = state.selected, panel = $('panel');
   document.body.classList.toggle('panel-open', !!id);
-  if (!id) { panel.hidden = true; return; }
+  if (!id) { panel.hidden = true; viewer.setInsetRight(0); return; }
   const s = state.structures[id], c = state.concepts[s.concept];
   panel.hidden = false;
+  updateInset();
   $('panelTitle').textContent = s.label;
   $('panelLatin').textContent = s.la || c.la;
 
@@ -196,10 +204,10 @@ function renderPanel() {
   $('fadeBtn').textContent = state.faded.has(id) ? 'Unfade' : 'Fade';
 
   const art = $('panelArt'); art.replaceChildren();
-  const targets = (c.art || []).map(cid => nearestOfConcept(cid, id)).filter(Boolean);
+  const targets = s.art || [];   // from the geometry: tools/contacts.mjs
   if (targets.length) {
     const h = document.createElement('strong'); h.textContent = 'Articulates with'; art.append(h);
-    for (const t of [...new Set(targets)]) {
+    for (const t of targets) {
       const b = document.createElement('button');
       b.textContent = state.structures[t].label;
       b.onclick = () => select(t, { frame: false, from: 'panel' });
@@ -233,19 +241,8 @@ function renderPanel() {
   const cr = document.createElement('a'); cr.href = 'credits.html'; cr.textContent = 'Credits'; src.append(cr);
 }
 
-// Nearest structure of a concept to the selected one (prefers the same side), for "articulates with".
-function nearestOfConcept(conceptId, fromId) {
-  const from = viewer.byId.get(fromId)?.userData.center; if (!from) return null;
-  const fs = state.structures[fromId].side;
-  let best = null, bd = Infinity;
-  for (const s of Object.values(state.structures)) {
-    if (s.concept !== conceptId || s.id === fromId) continue;
-    const m = viewer.byId.get(s.id); if (!m) continue;
-    let d = m.userData.center.distanceTo(from);
-    if (fs && s.side && s.side !== fs && s.kind !== 'tooth') d += 1;   // left bones articulate with left bones
-    if (d < bd) { bd = d; best = s.id; }
-  }
-  return best;
+function updateInset() {
+  viewer.setInsetRight(state.selected && innerWidth > 760 ? $('panel').offsetWidth + 24 : 0);
 }
 
 function flashCorrect(id) {
@@ -350,7 +347,7 @@ function wireSearch() {
     if (e.key === 'ArrowDown') { active = Math.min(items.length - 1, active + 1); render(); e.preventDefault(); }
     else if (e.key === 'ArrowUp') { active = Math.max(0, active - 1); render(); e.preventDefault(); }
     else if (e.key === 'Enter') { choose(active < 0 ? 0 : active); e.preventDefault(); }
-    else if (e.key === 'Escape') { input.value = ''; render(); input.blur(); e.stopPropagation(); }
+    else if (e.key === 'Escape') { if (input.value) { input.value = ''; render(); e.stopPropagation(); } else input.blur(); }
   });
   input.addEventListener('blur', () => setTimeout(() => { list.hidden = true; input.setAttribute('aria-expanded', 'false'); }, 120));
   input.addEventListener('focus', render);
@@ -374,6 +371,7 @@ function wireStage() {
     select(id);
   });
   c.addEventListener('dblclick', e => {
+    if (quiz.active) return;                 // would reveal the answer
     const id = viewer.pick(e.clientX, e.clientY, pickable());
     if (id) { select(id); viewer.frame([id], { minRadius: 0.05 }); }
   });
@@ -444,13 +442,22 @@ function wireButtons() {
     const full = e.target.checked; localStorage_set('bv.quality', full ? 'full' : 'lite');
     const u = new URL(location.href); u.searchParams.set('quality', full ? 'full' : 'lite'); location.href = u.toString();
   };
-  $('browseBtn').onclick = () => {
-    const open = !$('sidebar').classList.contains('open');
-    $('sidebar').classList.toggle('open', open); $('browseBtn').setAttribute('aria-expanded', String(open));
-    if (open) $('search').focus();
-  };
+  $('browseBtn').onclick = () => setDrawer(!$('sidebar').classList.contains('open'));
+  document.querySelector('.skip').addEventListener('click', e => { e.preventDefault(); focusSearch(); });
+  matchMedia(NARROW).addEventListener('change', () => setDrawer(false));
+  setDrawer(false);
 }
-function closeDrawer() { $('sidebar').classList.remove('open'); $('browseBtn').setAttribute('aria-expanded', 'false'); }
+const NARROW = '(max-width: 760px)';
+// On narrow screens the sidebar is a drawer: when closed it is inert (no Tab stops, hidden from screen readers).
+function setDrawer(open) {
+  const narrow = matchMedia(NARROW).matches;
+  $('sidebar').classList.toggle('open', open && narrow);
+  $('sidebar').inert = narrow && !open;
+  $('browseBtn').setAttribute('aria-expanded', String(open && narrow));
+  if (open && narrow) $('search').focus();
+}
+function closeDrawer() { setDrawer(false); }
+function focusSearch() { if (matchMedia(NARROW).matches) setDrawer(true); else $('search').focus(); }
 
 function wireKeys() {
   addEventListener('keydown', e => {
@@ -462,7 +469,7 @@ function wireKeys() {
     }
     if (typing || e.metaKey || e.ctrlKey || e.altKey) return;
     const k = e.key.toLowerCase();
-    if (k === '/') { e.preventDefault(); $('search').focus(); }
+    if (k === '/') { e.preventDefault(); focusSearch(); }
     else if (k === 'h') hideSelected();
     else if (k === 'i') isolateSelected();
     else if (k === 'x') fadeSelected();
@@ -517,7 +524,6 @@ function announce(msg, visible) {
 
 // --- test hooks (only with ?test) -------------------------------------------------------------------------------
 function exposeTestHooks(loadMs, lite) {
-  const tmp = new THREE.Vector3(), a = new THREE.Vector3(), b = new THREE.Vector3(), c = new THREE.Vector3(), n = new THREE.Vector3();
   window.__bv = {
     loadMs, lite,
     stats: () => ({
@@ -525,36 +531,12 @@ function exposeTestHooks(loadMs, lite) {
       tris: viewer.meshes.reduce((s, m) => s + (m.geometry.index ? m.geometry.index.count : m.geometry.attributes.position.count) / 3, 0),
       calls: viewer.renderer.info.render.calls, fps: viewer.fps(), lastRayMs: viewer.lastRayMs,
       selected: state.selected, preset: state.preset, hidden: [...state.hidden], faded: [...state.faded],
-      quiz: quiz.active ? { target: quiz.target, score: quiz.stats } : null,
+      quiz: quiz.active ? { target: quiz.target, score: quiz.stats, revealed: state.quizReveal } : null,
     }),
     ids: () => Object.keys(state.structures),
     center: id => viewer.byId.get(id).userData.center.toArray(),
-    // Screen point on the mesh's camera-facing surface whose ray hits this mesh first, for real-click tests.
-    pickPoint(id) {
-      const m = viewer.byId.get(id); if (!m) return null;
-      const pos = m.geometry.attributes.position, idx = m.geometry.index;
-      const cam = viewer.camera.position, cands = [];
-      const tri = idx ? idx.count / 3 : pos.count / 3;
-      const step = Math.max(1, Math.floor(tri / 3000));
-      for (let t = 0; t < tri; t += step) {
-        const i0 = idx ? idx.getX(3 * t) : 3 * t, i1 = idx ? idx.getX(3 * t + 1) : 3 * t + 1, i2 = idx ? idx.getX(3 * t + 2) : 3 * t + 2;
-        a.fromBufferAttribute(pos, i0).applyMatrix4(m.matrixWorld);
-        b.fromBufferAttribute(pos, i1).applyMatrix4(m.matrixWorld);
-        c.fromBufferAttribute(pos, i2).applyMatrix4(m.matrixWorld);
-        n.subVectors(c, b).cross(tmp.subVectors(a, b));
-        const area = n.length(); if (area === 0) continue;
-        const centroid = a.clone().add(b).add(c).multiplyScalar(1 / 3);
-        const facing = Math.abs(n.dot(tmp.subVectors(cam, centroid).normalize())) / area;
-        cands.push({ p: centroid, s: area * facing * facing });
-      }
-      cands.sort((x, y) => y.s - x.s);
-      const list = pickable();
-      for (const { p } of cands.slice(0, 60)) {
-        const s = viewer.screenOf(p);
-        if (viewer.pick(s.x, s.y, list) === id) return [s.x, s.y];
-      }
-      return null;
-    },
+    // Screen point on the bone whose ray hits it first, for real-click tests.
+    pickPoint: id => viewer.clickablePoint(id, pickable()),
     // Visible bones with any bounding-box corner projected outside the canvas (framing check).
     offscreen() {
       const r = viewer.canvas.getBoundingClientRect(), out = [];
@@ -573,7 +555,8 @@ function exposeTestHooks(loadMs, lite) {
     isolate: id => { state.isolation = new Set([id]); state.hidden.clear(); applyVisibility(); viewer.frame([id], { instant: true, direction: Viewer.VIEWS.front }); },
     frameInstant: (ids, dir) => viewer.frame(ids, { instant: true, direction: dir ? Viewer.VIEWS[dir] : null }),
     showAll: () => { showAll(); viewer.frame(visibleIds(), { instant: true, direction: Viewer.VIEWS.front }); },
-    render: () => new Promise(r => { viewer.requestRender(); requestAnimationFrame(() => requestAnimationFrame(r)); }),
+    // resolves once the camera, damping and panel-inset animations have settled and a frame has been drawn
+    render: () => new Promise(r => { viewer.requestRender(); const wait = () => (viewer.running ? requestAnimationFrame(wait) : r()); requestAnimationFrame(wait); }),
   };
   window.__bvReady = true;
 }

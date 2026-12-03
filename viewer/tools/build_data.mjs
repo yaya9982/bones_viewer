@@ -45,6 +45,8 @@ const SINGLE = {
   SternumBody: ['sternum_body', 'thorax', 'sternum'], Xiphoid: ['xiphoid', 'thorax', 'sternum'],
   PubicSymphysis: ['pubic_symphysis', 'pelvis', 'joints'], Disc_SacroCoccygeal: ['sacrococcygeal_disc', 'spine', 'discs'],
 };
+// Wikidata items with several UBERON values: the pull kept the first. Checked against the UBERON release (reviewer B).
+const UBERON_FIX = { FMA16585: '0001272' };   // hip bone = innominate bone, not 0001270 bony pelvis
 const TOOTH = ['incisor_central', 'incisor_lateral', 'canine', 'premolar_first', 'premolar_second', 'molar_first', 'molar_second'];
 const SPINE_ORDER = [...Array(7)].map((_, i) => 'C' + (i + 1)).concat([...Array(12)].map((_, i) => 'T' + (i + 1)), [...Array(5)].map((_, i) => 'L' + (i + 1)), ['S1']);
 
@@ -184,7 +186,7 @@ function main() {
       if (w) {
         // Instance-level Wikidata entry (e.g. "third cervical vertebra"): keep its id next to the concept's.
         r.ids.wikidata = w.item; r.ids.fma_generic = f.generic_fma;
-        if (w.uberon) r.ids.uberon = 'UBERON:' + w.uberon;
+        if (w.uberon) r.ids.uberon = 'UBERON:' + (UBERON_FIX[f.generic_fma] || w.uberon);
         if (w.ta98) r.ids.ta98 = w.ta98;
         if (w.ta2) r.ids.ta2 = w.ta2;
         if (w.enwiki) r.wiki = w.enwiki;

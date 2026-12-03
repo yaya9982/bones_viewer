@@ -33,3 +33,12 @@ test('no false hits and empty query', () => {
 test('all 287 labels find themselves first', () => {
   for (const s of Object.values(S)) assert.equal(first(s.label), s.id, s.label);
 });
+
+test('reviewer fixes: bare l/r are terms, dens/ilium/S1 find bones, ribs in order', () => {
+  assert.notEqual(search(idx, 'r').length, 0);
+  assert.equal(first('dens'), 'C2');
+  assert.match(first('ilium'), /^HipBone_/);
+  assert.equal(first('S1'), 'Sacrum');
+  const ribs = search(idx, 'rib', 6).map(id => S[id].order);
+  assert.deepEqual(ribs, [...ribs].sort((a, b) => a - b));
+});

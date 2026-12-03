@@ -15,7 +15,7 @@ async function bones(file) {
   const doc = await io.read(M(file));
   const out = {};
   for (const top of doc.getRoot().listScenes()[0].listChildren()) {
-    let sum = [0, 0, 0], n = 0, tris = 0;
+    let sum = [0, 0, 0], n = 0, tris = 0, sz = 0;
     top.traverse(node => {
       const mesh = node.getMesh(); if (!mesh) return;
       const W = node.getWorldMatrix();
@@ -24,11 +24,11 @@ async function bones(file) {
         tris += (p.getIndices()?.getCount() ?? a.getCount()) / 3;
         for (let i = 0; i < a.getCount(); i++) {
           a.getElement(i, v);
-          sum[0] += W[0] * v[0] + W[4] * v[1] + W[8] * v[2] + W[12]; n++;
+          sum[0] += W[0] * v[0] + W[4] * v[1] + W[8] * v[2] + W[12]; sz += W[2] * v[0] + W[6] * v[1] + W[10] * v[2] + W[14]; n++;
         }
       }
     });
-    out[top.getName()] = { extras: top.getExtras(), cx: sum[0] / n, tris, ext: doc.getRoot().listExtensionsUsed().map(e => e.extensionName) };
+    out[top.getName()] = { extras: top.getExtras(), cx: sum[0] / n, cz: sz / n, tris, ext: doc.getRoot().listExtensionsUsed().map(e => e.extensionName) };
   }
   return out;
 }
@@ -59,4 +59,11 @@ test('anatomical left is on +X for every left/right pair (front view shows it on
   assert.equal(pairs, 99);   // 287 objects - 89 midline objects = 198 = 99 pairs
   for (const t of ['21', '22', '23', '24', '25', '26', '27', '31', '32', '33', '34', '35', '36', '37'])  // FDI 2x/3x = patient's left
     assert.ok(all['Tooth_' + t].cx > 0, 'Tooth_' + t);
+});
+
+test('+Z is anterior: sternum, patellae, incisors and toes lie in front of the spine, femora and heels', async () => {
+  const all = { ...(await bones('skeleton.glb')), ...(await bones('skeleton_bysa.glb')) };
+  const front = (a, b) => assert.ok(all[a].cz > all[b].cz + 0.01, `${a} (z=${all[a].cz.toFixed(3)}) should be in front of ${b} (z=${all[b].cz.toFixed(3)})`);
+  front('SternumBody', 'T6'); front('Patella_L', 'Femur_L'); front('Patella_R', 'Femur_R');
+  front('Tooth_11', 'C2'); front('Frontal', 'Occipital'); front('MT1_L', 'Calcaneus_L'); front('Hyoid', 'C3');
 });

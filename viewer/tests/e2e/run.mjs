@@ -277,8 +277,8 @@ await check('quiz: right answer, wrong answer, skip, reveal; score kept in local
   await page.click('#quizSkip');
   assert(/Skipped/.test(await page.textContent('#quizFeedback')), 'skip');
   await page.click('#quizReveal');
-  const sel = (await stats(page)).selected;
-  assert(sel === (await stats(page)).quiz.target, 'reveal selects target');
+  const st = await stats(page);
+  assert(st.quiz.revealed === st.quiz.target && !st.selected, 'reveal highlights the target without opening the panel');
   await page.screenshot({ path: OUT + 'quiz.png' });
   const stored = await page.evaluate(() => JSON.parse(localStorage.getItem('bv.quiz')));
   assert(stored.asked >= 3 && stored.firstTry === 0, 'stored ' + JSON.stringify(stored));

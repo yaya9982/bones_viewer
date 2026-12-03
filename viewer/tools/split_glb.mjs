@@ -29,9 +29,15 @@ for (const [suffix, licence] of [['', 'CC-BY-4.0'], ['_bysa', 'CC-BY-SA-2.1-JP']
     if (s.licence !== licence) { n.listChildren().forEach(c => c.dispose()); n.dispose(); continue; }
     n.setExtras({ id: s.id, region: s.region, licence: s.licence });
   }
+  // Full credit inside the file, since a downloaded GLB travels without the website (CC BY 4.0 s3(a)(1); BY-SA 2.1 JP s4).
   doc.getRoot().getAsset().copyright = licence === 'CC-BY-4.0'
-    ? 'BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0; ossicles: OpenEar (Sieber et al. 2019), CC BY 4.0. Modified. See credits.html.'
-    : 'BodyParts3D surfaces via Wikimedia Commons, (c) The Database Center for Life Science, CC BY-SA 2.1 JP. Modified. This file is CC BY-SA 2.1 JP. See credits.html.';
+    ? 'BodyParts3D, (c) The Database Center for Life Science licensed under CC Attribution 4.0 International ' +
+      '(https://creativecommons.org/licenses/by/4.0/; source https://dbarchive.biosciencedbc.jp/en/bodyparts3d/). ' +
+      'Ear ossicles: OpenEar dataset, Sieber D, Erfurt P, John S, Ribeiro dos Santos G, Schurzig D, Sorensen MS, Lenarz T, ' +
+      'doi:10.5281/zenodo.1473724, CC BY 4.0. Modified: rebuilt as separate closed bones, rescaled, simplified; see credits.html of Bones Viewer.'
+    : 'Hands, feet and costal cartilages 8-10: BodyParts3D surfaces from Wikimedia Commons, (c) The Database Center for Life Science, ' +
+      'licensed under CC BY-SA 2.1 JP (https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en). Modified: rebuilt as separate ' +
+      'closed bones, rescaled to published bone lengths, simplified; sesamoids are original shapes. This file is licensed CC BY-SA 2.1 JP.';
   await doc.transform(prune());
   doc.createExtension(EXTMeshoptCompression).setRequired(true)
     .setEncoderOptions({ method: EXTMeshoptCompression.EncoderMethod.FILTER });

@@ -19,7 +19,14 @@ Task (user, 2026-12-03): implement research/PLAN.md, run tests, Claude makes all
 - [x] split_glb.mjs -> public/models/*.glb (lossless, FILTER encoder: 1.84 MB gz total vs 1.81 single file)
 - [x] app: viewer, picking, panel, presets, hide/isolate/fade, search+tree, labels, quiz, credits, PWA
 - [x] unit tests 14/14 pass
-- [ ] e2e (tests/e2e/run.mjs) first run in progress
-- [ ] 3-agent fact-check, fixes
+- [x] e2e run 1: 12/18; run 2: 15/18 (fixed panel overlap via camera view offset, quiz reveal, Esc, target size, contrast, SW Vary)
+- [x] 3-agent fact-check done (A anatomy, B licensing, C plan+code). Fixes applied:
+  - articulations now from geometry (tools/contacts.mjs, 6 mm, same-digit rule), symmetric; concept art lists extended
+  - SW precache built from files on disk (closeBundle); content hash version; 127.0.0.1 allowed; first-visit model caching
+  - GLB asset.copyright with full credit + URIs; HipBone UBERON 0001272; LICENSE + public/licenses; CREDITS.txt feet
+  - credits.html: limitations split donor/model + completed from HANDOFF §9; feet x0.962; hand/foot rescale; sesamoids procedural; lite numbers
+  - quiz asks only clickable bones; dblclick blocked in quiz; labels limit 60; selected+faded material; drawer inert; search fixes; +Z anterior test
+- Deviations kept (documented): concepts.json has no landmarks/ossification/clinical fields with per-field sources (PLAN asked); not deployed; no real-phone test
+- [ ] e2e run 3
 - [ ] commit + push to claude/laughing-ramanujan-rswkya
 - fact-check agents A (anatomy), B (licensing), C (plan+code) launched in background 14:33

@@ -1,7 +1,7 @@
 CREDITS AND LICENCES
 Bones and teeth: BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International.
   https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html   licence: https://creativecommons.org/licenses/by/4.0/   (release 4.0, part-of and is-a sets)
-Costal cartilages 8-10 and both hands: BodyParts3D surfaces from Wikimedia Commons, © The Database Center for Life Science,
+Costal cartilages 8-10, both hands and both feet: BodyParts3D surfaces from Wikimedia Commons, © The Database Center for Life Science,
   CC Attribution-ShareAlike 2.1 Japan: https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en
   These meshes are ShareAlike: if you share this file or derivatives of those meshes, share them under CC BY-SA 2.1 JP (or compatible).
 Ear ossicles: OpenEar Dataset (2018), ear EPSILON. Sieber D, Erfurt P, John S, Ribeiro dos Santos G, Schurzig D, Sørensen MS, Lenarz T.
