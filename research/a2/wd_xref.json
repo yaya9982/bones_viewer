@@ -1,0 +1,2927 @@
+{
+ "FMA12521": {
+  "item": "Q194905",
+  "en": "C3 vertebra",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004612",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24520": {
+  "item": "Q615837",
+  "en": "lateral cuneiform bone",
+  "ta98": "A02.5.15.001",
+  "ta2": "1488",
+  "uberon": "0001454",
+  "la": "Cuneiforme laterale",
+  "enwiki": null
+ },
+ "FMA24518": {
+  "item": "Q1884889",
+  "en": "medial cuneiform bone",
+  "ta98": "A02.5.13.001",
+  "ta2": "1486",
+  "uberon": "0001452",
+  "la": "Cuneiforme mediale",
+  "enwiki": null
+ },
+ "FMA24519": {
+  "item": "Q3493614",
+  "en": "intermediate cuneiform bone",
+  "ta98": "A02.5.14.001",
+  "ta2": "1487",
+  "uberon": "0001453",
+  "la": "Cuneiforme intermedium",
+  "enwiki": null
+ },
+ "FMA12525": {
+  "item": "Q4010274",
+  "en": "C7 vertebra",
+  "ta98": "A02.2.02.301",
+  "ta2": "1057",
+  "uberon": "0004616",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA12523": {
+  "item": "Q5065363",
+  "en": "C5 vertebra",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004614",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA12522": {
+  "item": "Q5065361",
+  "en": "C4 vertebra",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004613",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA12524": {
+  "item": "Q5065364",
+  "en": "C6 vertebra",
+  "ta98": null,
+  "ta2": "1055",
+  "uberon": "0004615",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA52748": {
+  "item": "Q5283631",
+  "en": "human mandible",
+  "ta98": "A02.1.15.001",
+  "ta2": "835",
+  "uberon": "0001684",
+  "la": "Mandibula",
+  "enwiki": null
+ },
+ "FMA7597": {
+  "item": "Q5454239",
+  "en": "first rib",
+  "ta98": null,
+  "ta2": "1107",
+  "uberon": "0004601",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA8418": {
+  "item": "Q7700897",
+  "en": "tenth rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004609",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA8515": {
+  "item": "Q7857568",
+  "en": "twelfth rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004611",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA7620": {
+  "item": "Q12068630",
+  "en": "second rib",
+  "ta98": "A02.3.02.018",
+  "ta2": "1111",
+  "uberon": "0004602",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA9209": {
+  "item": "Q46992874",
+  "en": "T3 vertebra",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004628",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA9248": {
+  "item": "Q46992875",
+  "en": "T4 vertebra",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004629",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA9165": {
+  "item": "Q46992872",
+  "en": "T1 vertebra",
+  "ta98": null,
+  "ta2": "1063",
+  "uberon": "0004626",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA9187": {
+  "item": "Q46992873",
+  "en": "T2 vertebra",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004627",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA9968": {
+  "item": "Q46992878",
+  "en": "T7 vertebra",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004632",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA9991": {
+  "item": "Q46992879",
+  "en": "T8 vertebra",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0011050",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA9922": {
+  "item": "Q46992876",
+  "en": "T5 vertebra",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004630",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA9945": {
+  "item": "Q46992877",
+  "en": "T6 vertebra",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004631",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA10059": {
+  "item": "Q46992882",
+  "en": "T11 vertebra",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004635",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA10081": {
+  "item": "Q46992883",
+  "en": "T12 vertebra",
+  "ta98": null,
+  "ta2": "1065",
+  "uberon": "0004636",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA10014": {
+  "item": "Q46992880",
+  "en": "T9 vertebra",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004633",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA10037": {
+  "item": "Q46992881",
+  "en": "T10 vertebra",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004634",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA13073": {
+  "item": "Q46993006",
+  "en": "L2 vertebra",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004618",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA13074": {
+  "item": "Q46993007",
+  "en": "L3 vertebra",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004619",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA13072": {
+  "item": "Q46993005",
+  "en": "L1 vertebra",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004617",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA13075": {
+  "item": "Q46993008",
+  "en": "L4 vertebra",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004620",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA13076": {
+  "item": "Q46993009",
+  "en": "L5 vertebra",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004621",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA7638": {
+  "item": "Q51077755",
+  "en": "third rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004603",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA7749": {
+  "item": "Q51077998",
+  "en": "fourth rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004604",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA7776": {
+  "item": "Q51078062",
+  "en": "fifth rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004605",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA8147": {
+  "item": "Q51078161",
+  "en": "sixth rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004606",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA7830": {
+  "item": "Q51079017",
+  "en": "seventh rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004607",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA8120": {
+  "item": "Q51093562",
+  "en": "eighth rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0010757",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA8337": {
+  "item": "Q51094520",
+  "en": "ninth rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004608",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA7857": {
+  "item": "Q66503349",
+  "en": "right first rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA7882": {
+  "item": "Q66503374",
+  "en": "right second rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA7909": {
+  "item": "Q66503401",
+  "en": "right third rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA7957": {
+  "item": "Q66503449",
+  "en": "right fourth rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA7987": {
+  "item": "Q66503478",
+  "en": "left first rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA8012": {
+  "item": "Q66503503",
+  "en": "left second rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA8039": {
+  "item": "Q66503530",
+  "en": "left third rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA8066": {
+  "item": "Q66503559",
+  "en": "right fifth rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA8093": {
+  "item": "Q66503588",
+  "en": "left fifth rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA8148": {
+  "item": "Q66503640",
+  "en": "left fourth rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA8175": {
+  "item": "Q66503667",
+  "en": "right sixth rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA8202": {
+  "item": "Q66503699",
+  "en": "left sixth rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA8229": {
+  "item": "Q66503727",
+  "en": "right seventh rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA8256": {
+  "item": "Q66503755",
+  "en": "left seventh rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA8283": {
+  "item": "Q66503782",
+  "en": "right eighth rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA8310": {
+  "item": "Q66503810",
+  "en": "left eighth rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA8364": {
+  "item": "Q66503861",
+  "en": "right ninth rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA8391": {
+  "item": "Q66503887",
+  "en": "left ninth rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA8445": {
+  "item": "Q66503935",
+  "en": "right tenth rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA8472": {
+  "item": "Q66503958",
+  "en": "left tenth rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA8532": {
+  "item": "Q66504014",
+  "en": "left eleventh rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA8533": {
+  "item": "Q66504015",
+  "en": "right twelfth rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA8531": {
+  "item": "Q66504013",
+  "en": "right eleventh rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA8534": {
+  "item": "Q66504016",
+  "en": "left twelfth rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA13322": {
+  "item": "Q66508022",
+  "en": "right clavicle",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0008255",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA13323": {
+  "item": "Q66508023",
+  "en": "left clavicle",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0008256",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA13395": {
+  "item": "Q66508068",
+  "en": "right scapula",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA13396": {
+  "item": "Q66508069",
+  "en": "left scapula",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA16586": {
+  "item": "Q66514139",
+  "en": "right hip bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA16587": {
+  "item": "Q66514141",
+  "en": "left hip bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA23130": {
+  "item": "Q66515056",
+  "en": "right humerus",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA23131": {
+  "item": "Q66515057",
+  "en": "left humerus",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA23465": {
+  "item": "Q66515318",
+  "en": "left radius",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA23467": {
+  "item": "Q66515319",
+  "en": "right ulna",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA23464": {
+  "item": "Q66515317",
+  "en": "right radius",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA23468": {
+  "item": "Q66515320",
+  "en": "left ulna",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA23725": {
+  "item": "Q66515481",
+  "en": "right trapezoid",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA23920": {
+  "item": "Q66515606",
+  "en": "proximal phalanx of middle finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004329",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA23921": {
+  "item": "Q66515607",
+  "en": "proximal phalanx of ring finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004330",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA23918": {
+  "item": "Q66515604",
+  "en": "proximal phalanx of thumb",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004338",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA23919": {
+  "item": "Q66515605",
+  "en": "proximal phalanx of index finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004328",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA23934": {
+  "item": "Q66515610",
+  "en": "middle phalanx of middle finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004321",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA23935": {
+  "item": "Q66515611",
+  "en": "middle phalanx of ring finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004322",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA23922": {
+  "item": "Q66515608",
+  "en": "proximal phalanx of little finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004331",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA23933": {
+  "item": "Q66515609",
+  "en": "middle phalanx of index finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004320",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA23940": {
+  "item": "Q66515614",
+  "en": "middle phalanx of left middle finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA23942": {
+  "item": "Q66515615",
+  "en": "middle phalanx of left ring finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA23936": {
+  "item": "Q66515612",
+  "en": "middle phalanx of little finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004323",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA23938": {
+  "item": "Q66515613",
+  "en": "middle phalanx of left index finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA23946": {
+  "item": "Q66515618",
+  "en": "distal phalanx of index finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004311",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA23947": {
+  "item": "Q66515619",
+  "en": "distal phalanx of middle finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004312",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA23944": {
+  "item": "Q66515616",
+  "en": "middle phalanx of left little finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA23945": {
+  "item": "Q66515617",
+  "en": "distal phalanx of thumb",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004337",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA23951": {
+  "item": "Q66515622",
+  "en": "distal phalanx of left thumb",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA23953": {
+  "item": "Q66515623",
+  "en": "distal phalanx of left index finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA23948": {
+  "item": "Q66515620",
+  "en": "distal phalanx of ring finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004313",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA23949": {
+  "item": "Q66515621",
+  "en": "distal phalanx of little finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004314",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA23959": {
+  "item": "Q66515626",
+  "en": "distal phalanx of left little finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA23955": {
+  "item": "Q66515624",
+  "en": "distal phalanx of left middle finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA23957": {
+  "item": "Q66515625",
+  "en": "distal phalanx of left ring finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24437": {
+  "item": "Q66515962",
+  "en": "right lunate",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24438": {
+  "item": "Q66515963",
+  "en": "left lunate",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24435": {
+  "item": "Q66515960",
+  "en": "right scaphoid",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24436": {
+  "item": "Q66515961",
+  "en": "left scaphoid",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24441": {
+  "item": "Q66515966",
+  "en": "right pisiform",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24442": {
+  "item": "Q66515967",
+  "en": "left pisiform",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24439": {
+  "item": "Q66515964",
+  "en": "right triquetral",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24440": {
+  "item": "Q66515965",
+  "en": "left triquetral",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24445": {
+  "item": "Q66515970",
+  "en": "left trapezoid",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24446": {
+  "item": "Q66515971",
+  "en": "right capitate",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24443": {
+  "item": "Q66515968",
+  "en": "right trapezium",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24444": {
+  "item": "Q66515969",
+  "en": "left trapezium",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24449": {
+  "item": "Q66515974",
+  "en": "left hamate",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24447": {
+  "item": "Q66515972",
+  "en": "left capitate",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24448": {
+  "item": "Q66515973",
+  "en": "right hamate",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24452": {
+  "item": "Q66515978",
+  "en": "proximal phalanx of right middle finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24453": {
+  "item": "Q66515979",
+  "en": "proximal phalanx of right ring finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24450": {
+  "item": "Q66515976",
+  "en": "proximal phalanx of right thumb",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24451": {
+  "item": "Q66515977",
+  "en": "proximal phalanx of right index finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24456": {
+  "item": "Q66515982",
+  "en": "middle phalanx of right middle finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24457": {
+  "item": "Q66515983",
+  "en": "middle phalanx of right ring finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24454": {
+  "item": "Q66515980",
+  "en": "proximal phalanx of right little finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24455": {
+  "item": "Q66515981",
+  "en": "middle phalanx of right index finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24460": {
+  "item": "Q66515986",
+  "en": "distal phalanx of right index finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24461": {
+  "item": "Q66515987",
+  "en": "distal phalanx of right middle finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24458": {
+  "item": "Q66515984",
+  "en": "middle phalanx of right little finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24459": {
+  "item": "Q66515985",
+  "en": "distal phalanx of right thumb",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24463": {
+  "item": "Q66515990",
+  "en": "distal phalanx of right little finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24464": {
+  "item": "Q66515991",
+  "en": "right first metacarpal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24462": {
+  "item": "Q66515988",
+  "en": "distal phalanx of right ring finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24467": {
+  "item": "Q66515994",
+  "en": "left second metacarpal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24468": {
+  "item": "Q66515995",
+  "en": "right third metacarpal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24465": {
+  "item": "Q66515992",
+  "en": "left first metacarpal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24466": {
+  "item": "Q66515993",
+  "en": "right second metacarpal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24471": {
+  "item": "Q66515998",
+  "en": "left fourth metacarpal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24472": {
+  "item": "Q66515999",
+  "en": "right fifth metacarpal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24469": {
+  "item": "Q66515996",
+  "en": "left third metacarpal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24470": {
+  "item": "Q66515997",
+  "en": "right fourth metacarpal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24475": {
+  "item": "Q66516002",
+  "en": "left femur",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24477": {
+  "item": "Q66516003",
+  "en": "right tibia",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24473": {
+  "item": "Q66516000",
+  "en": "left fifth metacarpal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24474": {
+  "item": "Q66516001",
+  "en": "right femur",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24481": {
+  "item": "Q66516006",
+  "en": "left fibula",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24482": {
+  "item": "Q66516007",
+  "en": "right talus",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24478": {
+  "item": "Q66516004",
+  "en": "left tibia",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24480": {
+  "item": "Q66516005",
+  "en": "right fibula",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24487": {
+  "item": "Q66516010",
+  "en": "left patella",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24497": {
+  "item": "Q66516011",
+  "en": "right calcaneus",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24483": {
+  "item": "Q66516008",
+  "en": "left talus",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24486": {
+  "item": "Q66516009",
+  "en": "right patella",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24501": {
+  "item": "Q66516014",
+  "en": "navicular bone of left foot",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24498": {
+  "item": "Q66516012",
+  "en": "left calcaneus",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24500": {
+  "item": "Q66516013",
+  "en": "navicular bone of right foot",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24509": {
+  "item": "Q66516022",
+  "en": "right second metatarsal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24510": {
+  "item": "Q66516023",
+  "en": "left second metatarsal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24507": {
+  "item": "Q66516020",
+  "en": "right first metatarsal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24508": {
+  "item": "Q66516021",
+  "en": "left first metatarsal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24513": {
+  "item": "Q66516026",
+  "en": "right fourth metatarsal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24514": {
+  "item": "Q66516027",
+  "en": "left fourth metatarsal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24511": {
+  "item": "Q66516024",
+  "en": "right third metatarsal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24512": {
+  "item": "Q66516025",
+  "en": "left third metatarsal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24521": {
+  "item": "Q66516031",
+  "en": "right medial cuneiform bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24515": {
+  "item": "Q66516028",
+  "en": "right fifth metatarsal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24516": {
+  "item": "Q66516029",
+  "en": "left fifth metatarsal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24524": {
+  "item": "Q66516034",
+  "en": "left intermediate cuneiform bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24525": {
+  "item": "Q66516035",
+  "en": "right lateral cuneiform bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24522": {
+  "item": "Q66516032",
+  "en": "left medial cuneiform bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24523": {
+  "item": "Q66516033",
+  "en": "right intermediate cuneiform bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24529": {
+  "item": "Q66516038",
+  "en": "left cuboid bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24526": {
+  "item": "Q66516036",
+  "en": "left lateral cuneiform bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA24528": {
+  "item": "Q66516037",
+  "en": "right cuboid bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32620": {
+  "item": "Q66523090",
+  "en": "proximal phalanx of fourth toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004335",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32621": {
+  "item": "Q66523091",
+  "en": "proximal phalanx of little toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004336",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32618": {
+  "item": "Q66523088",
+  "en": "proximal phalanx of second toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004333",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32619": {
+  "item": "Q66523089",
+  "en": "proximal phalanx of third toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004334",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32625": {
+  "item": "Q66523094",
+  "en": "middle phalanx of fourth toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004326",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32627": {
+  "item": "Q66523095",
+  "en": "distal phalanx of big toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004315",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32623": {
+  "item": "Q66523092",
+  "en": "middle phalanx of second toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004324",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32624": {
+  "item": "Q66523093",
+  "en": "middle phalanx of third toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004325",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32630": {
+  "item": "Q66523098",
+  "en": "distal phalanx of fourth toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004318",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32631": {
+  "item": "Q66523099",
+  "en": "distal phalanx of little toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004319",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32628": {
+  "item": "Q66523096",
+  "en": "distal phalanx of second toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004316",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32629": {
+  "item": "Q66523097",
+  "en": "distal phalanx of third toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004317",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32636": {
+  "item": "Q66523102",
+  "en": "proximal phalanx of right third toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32637": {
+  "item": "Q66523103",
+  "en": "proximal phalanx of left third toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32634": {
+  "item": "Q66523100",
+  "en": "proximal phalanx of right second toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32635": {
+  "item": "Q66523101",
+  "en": "proximal phalanx of left second toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32640": {
+  "item": "Q66523106",
+  "en": "proximal phalanx of right little toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32641": {
+  "item": "Q66523107",
+  "en": "proximal phalanx of left little toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32638": {
+  "item": "Q66523104",
+  "en": "proximal phalanx of right fourth toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32639": {
+  "item": "Q66523105",
+  "en": "proximal phalanx of left fourth toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32644": {
+  "item": "Q66523110",
+  "en": "middle phalanx of right third toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32645": {
+  "item": "Q66523111",
+  "en": "middle phalanx of left third toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32642": {
+  "item": "Q66523108",
+  "en": "middle phalanx of right second toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32643": {
+  "item": "Q66523109",
+  "en": "middle phalanx of left second toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32650": {
+  "item": "Q66523114",
+  "en": "distal phalanx of right big toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32651": {
+  "item": "Q66523115",
+  "en": "distal phalanx of left big toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32646": {
+  "item": "Q66523112",
+  "en": "middle phalanx of right fourth toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32647": {
+  "item": "Q66523113",
+  "en": "middle phalanx of left fourth toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32654": {
+  "item": "Q66523118",
+  "en": "distal phalanx of right third toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32652": {
+  "item": "Q66523116",
+  "en": "distal phalanx of right second toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32653": {
+  "item": "Q66523117",
+  "en": "distal phalanx of left second toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32657": {
+  "item": "Q66523122",
+  "en": "distal phalanx of left fourth toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32658": {
+  "item": "Q66523123",
+  "en": "distal phalanx of right little toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32655": {
+  "item": "Q66523120",
+  "en": "distal phalanx of left third toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32656": {
+  "item": "Q66523121",
+  "en": "distal phalanx of right fourth toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA32659": {
+  "item": "Q66523124",
+  "en": "distal phalanx of left little toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA43252": {
+  "item": "Q66532383",
+  "en": "proximal phalanx of big toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004332",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA43253": {
+  "item": "Q66532386",
+  "en": "proximal phalanx of right big toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA43254": {
+  "item": "Q66532387",
+  "en": "proximal phalanx of left big toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA52738": {
+  "item": "Q66542943",
+  "en": "right temporal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA52739": {
+  "item": "Q66542944",
+  "en": "left temporal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA52789": {
+  "item": "Q66542978",
+  "en": "left parietal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA52788": {
+  "item": "Q66542977",
+  "en": "right parietal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA52892": {
+  "item": "Q66543046",
+  "en": "right zygomatic bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA52893": {
+  "item": "Q66543047",
+  "en": "left zygomatic bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA53647": {
+  "item": "Q66543690",
+  "en": "right nasal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA53648": {
+  "item": "Q66543691",
+  "en": "left nasal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA53645": {
+  "item": "Q66543688",
+  "en": "right lacrimal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA53646": {
+  "item": "Q66543689",
+  "en": "left lacrimal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA53649": {
+  "item": "Q66543692",
+  "en": "right maxilla",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA53650": {
+  "item": "Q66543693",
+  "en": "left maxilla",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA53655": {
+  "item": "Q66543698",
+  "en": "right palatine bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA53656": {
+  "item": "Q66543699",
+  "en": "left palatine bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA54738": {
+  "item": "Q66544514",
+  "en": "left inferior nasal concha",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA54737": {
+  "item": "Q66544513",
+  "en": "right inferior nasal concha",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55681": {
+  "item": "Q66545302",
+  "en": "right upper central secondary incisor tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55682": {
+  "item": "Q66545303",
+  "en": "left upper central secondary incisor tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55680": {
+  "item": "Q66545301",
+  "en": "right upper lateral secondary incisor tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55687": {
+  "item": "Q66545306",
+  "en": "left lower secondary canine tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55688": {
+  "item": "Q66545307",
+  "en": "right upper second secondary premolar tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55683": {
+  "item": "Q66545304",
+  "en": "left upper lateral secondary incisor tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55686": {
+  "item": "Q66545305",
+  "en": "right lower secondary canine tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55691": {
+  "item": "Q66545310",
+  "en": "left upper second secondary premolar tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55692": {
+  "item": "Q66545311",
+  "en": "left lower second secondary premolar tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55689": {
+  "item": "Q66545308",
+  "en": "right upper first secondary premolar tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55690": {
+  "item": "Q66545309",
+  "en": "left upper first secondary premolar tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55695": {
+  "item": "Q66545314",
+  "en": "right lower second secondary premolar tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55693": {
+  "item": "Q66545312",
+  "en": "left lower first secondary premolar tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55694": {
+  "item": "Q66545313",
+  "en": "right lower first secondary premolar tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55699": {
+  "item": "Q66545318",
+  "en": "left upper first secondary molar tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55700": {
+  "item": "Q66545319",
+  "en": "left upper second secondary molar tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55697": {
+  "item": "Q66545316",
+  "en": "right upper second secondary molar tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55698": {
+  "item": "Q66545317",
+  "en": "right upper first secondary molar tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55703": {
+  "item": "Q66545323",
+  "en": "left lower second secondary molar tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55706": {
+  "item": "Q66545326",
+  "en": "right lower second secondary molar tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55704": {
+  "item": "Q66545324",
+  "en": "left lower first secondary molar tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55705": {
+  "item": "Q66545325",
+  "en": "right lower first secondary molar tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55715": {
+  "item": "Q66545334",
+  "en": "lower seconary canine tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0018562",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55714": {
+  "item": "Q66545333",
+  "en": "upper secondary canine tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0018561",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55723": {
+  "item": "Q66545342",
+  "en": "lower central secondary incisor tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0018568",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55724": {
+  "item": "Q66545343",
+  "en": "upper lateral secondary incisor tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0016455",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55722": {
+  "item": "Q66545341",
+  "en": "upper central secondary incisor tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0016454",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55725": {
+  "item": "Q66545344",
+  "en": "lower lateral secondary incisor tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0018570",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55798": {
+  "item": "Q66545408",
+  "en": "right upper secondary canine tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55799": {
+  "item": "Q66545409",
+  "en": "left upper secondary canine tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55814": {
+  "item": "Q66545419",
+  "en": "lower first secondary molar tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0018578",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55811": {
+  "item": "Q66545416",
+  "en": "upper first secondary molar tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0018575",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55812": {
+  "item": "Q66545417",
+  "en": "upper second secondary molar tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0018576",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA55815": {
+  "item": "Q66545420",
+  "en": "lower second secondary molar tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0018579",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA57140": {
+  "item": "Q66553871",
+  "en": "right lower lateral secondary incisor tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA57143": {
+  "item": "Q66553874",
+  "en": "left lower central secondary incisor tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA57141": {
+  "item": "Q66553872",
+  "en": "left lower lateral secondary incisor tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA57142": {
+  "item": "Q66553873",
+  "en": "right lower central secondary incisor tooth",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA65470": {
+  "item": "Q66561755",
+  "en": "proximal phalanx of left thumb",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA66791": {
+  "item": "Q66562866",
+  "en": "proximal phalanx of left little finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA71908": {
+  "item": "Q66569598",
+  "en": "proximal phalanx of left middle finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA71915": {
+  "item": "Q66569604",
+  "en": "proximal phalanx of left index finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA71916": {
+  "item": "Q66569605",
+  "en": "proximal phalanx of left ring finger",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA230984": {
+  "item": "Q66595854",
+  "en": "Middle phalanx of little toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004327",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA230986": {
+  "item": "Q66595855",
+  "en": "Middle phalanx of right little toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA230988": {
+  "item": "Q66595856",
+  "en": "Middle phalanx of left little toe",
+  "ta98": null,
+  "ta2": null,
+  "uberon": null,
+  "la": null,
+  "enwiki": null
+ },
+ "FMA7487": {
+  "item": "Q16356",
+  "en": "body of sternum",
+  "ta98": "A02.3.03.006",
+  "ta2": "1134",
+  "uberon": "0006820",
+  "la": null,
+  "enwiki": null
+ },
+ "FMA13303": {
+  "item": "Q162595",
+  "en": "humerus",
+  "ta98": "A02.4.04.001",
+  "ta2": "1180",
+  "uberon": "0000976",
+  "la": "Humerus",
+  "enwiki": "https://en.wikipedia.org/wiki/Humerus"
+ },
+ "FMA9611": {
+  "item": "Q176503",
+  "en": "femur",
+  "ta98": "A02.5.04.001",
+  "ta2": "1360",
+  "uberon": "0000981",
+  "la": "Os femoris",
+  "enwiki": "https://en.wikipedia.org/wiki/Femur"
+ },
+ "FMA24476": {
+  "item": "Q178366",
+  "en": "tibia",
+  "ta98": "A02.5.06.001",
+  "ta2": "1397",
+  "uberon": "0000979",
+  "la": "Tibia",
+  "enwiki": "https://en.wikipedia.org/wiki/Tibia"
+ },
+ "FMA24496": {
+  "item": "Q13075",
+  "en": "calcaneus",
+  "ta98": "A02.5.11.001",
+  "ta2": "1468",
+  "uberon": "0001450",
+  "la": "Calcaneus",
+  "enwiki": "https://en.wikipedia.org/wiki/Calcaneus"
+ },
+ "FMA9708": {
+  "item": "Q13100",
+  "en": "talus",
+  "ta98": "A02.5.10.001",
+  "ta2": "1448",
+  "uberon": "0002395",
+  "la": "astragalus",
+  "enwiki": "https://en.wikipedia.org/wiki/Talus_bone"
+ },
+ "FMA23709": {
+  "item": "Q13143",
+  "en": "scaphoid bone",
+  "ta98": "A02.4.08.003",
+  "ta2": "1250",
+  "uberon": "0001427",
+  "la": "Os scaphoideum",
+  "enwiki": "https://en.wikipedia.org/wiki/Scaphoid_bone"
+ },
+ "FMA23712": {
+  "item": "Q13141",
+  "en": "lunate bone",
+  "ta98": "A02.4.08.005",
+  "ta2": "1252",
+  "uberon": "0001428",
+  "la": "Os lunatum",
+  "enwiki": "https://en.wikipedia.org/wiki/Lunate_bone"
+ },
+ "FMA52734": {
+  "item": "Q16295",
+  "en": "frontal bone",
+  "ta98": "A02.1.03.001",
+  "ta2": "520",
+  "uberon": "0000209",
+  "la": "Os frontale",
+  "enwiki": "https://en.wikipedia.org/wiki/Frontal_bone"
+ },
+ "FMA23463": {
+  "item": "Q178492",
+  "en": "radius",
+  "ta98": "A02.4.05.001",
+  "ta2": "1210",
+  "uberon": "0001423",
+  "la": "Radius",
+  "enwiki": "https://en.wikipedia.org/wiki/Radius_(bone)"
+ },
+ "FMA9711": {
+  "item": "Q182895",
+  "en": "maxilla",
+  "ta98": "A02.1.12.001",
+  "ta2": "756",
+  "uberon": "0002397",
+  "la": "Maxilla",
+  "enwiki": "https://en.wikipedia.org/wiki/Maxilla"
+ },
+ "FMA23718": {
+  "item": "Q691942",
+  "en": "pisiform bone",
+  "ta98": "A02.4.08.007",
+  "ta2": "1254",
+  "uberon": "0001429",
+  "la": "Os pisiforme",
+  "enwiki": "https://en.wikipedia.org/wiki/Pisiform_bone"
+ },
+ "FMA23900": {
+  "item": "Q724555",
+  "en": "second metacarpal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0003646",
+  "la": null,
+  "enwiki": "https://en.wikipedia.org/wiki/Second_metacarpal_bone"
+ },
+ "FMA23903": {
+  "item": "Q724563",
+  "en": "fifth metacarpal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0003649",
+  "la": "Os metacarpale V",
+  "enwiki": "https://en.wikipedia.org/wiki/Fifth_metacarpal_bone"
+ },
+ "FMA23902": {
+  "item": "Q724569",
+  "en": "fourth metacarpal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0003648",
+  "la": "Os metacarpale IV",
+  "enwiki": "https://en.wikipedia.org/wiki/Fourth_metacarpal_bone"
+ },
+ "FMA23899": {
+  "item": "Q724575",
+  "en": "first metacarpal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0003645",
+  "la": "Os metacarpale I",
+  "enwiki": "https://en.wikipedia.org/wiki/First_metacarpal_bone"
+ },
+ "FMA23727": {
+  "item": "Q752369",
+  "en": "capitate bone",
+  "ta98": "A02.4.08.011",
+  "ta2": "1258",
+  "uberon": "0001432",
+  "la": "Os capitatum",
+  "enwiki": "https://en.wikipedia.org/wiki/Capitate_bone"
+ },
+ "FMA12520": {
+  "item": "Q792567",
+  "en": "axis",
+  "ta98": "A02.2.02.201",
+  "ta2": "1050",
+  "uberon": "0001093",
+  "la": "Axis, vertebra cervicalis II",
+  "enwiki": "https://en.wikipedia.org/wiki/Axis_(anatomy)"
+ },
+ "FMA23901": {
+  "item": "Q836581",
+  "en": "third metacarpal bone",
+  "ta98": null,
+  "ta2": "1269",
+  "uberon": "0003647",
+  "la": null,
+  "enwiki": "https://en.wikipedia.org/wiki/Third_metacarpal_bone"
+ },
+ "FMA23724": {
+  "item": "Q847084",
+  "en": "trapezoid bone",
+  "ta98": "A02.4.08.010",
+  "ta2": "1257",
+  "uberon": "0001431",
+  "la": "os trapezoideum",
+  "enwiki": "https://en.wikipedia.org/wiki/Trapezoid_bone"
+ },
+ "FMA24499": {
+  "item": "Q958194",
+  "en": "navicular bone",
+  "ta98": "A02.5.12.001",
+  "ta2": "1484",
+  "uberon": "0001451",
+  "la": "Os naviculare",
+  "enwiki": "https://en.wikipedia.org/wiki/Navicular_bone"
+ },
+ "FMA55804": {
+  "item": "Q2051839",
+  "en": "mandibular second premolar",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0018574",
+  "la": null,
+  "enwiki": "https://en.wikipedia.org/wiki/Mandibular_second_premolar"
+ },
+ "FMA55803": {
+  "item": "Q2222370",
+  "en": "mandibular first premolar",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0018573",
+  "la": null,
+  "enwiki": "https://en.wikipedia.org/wiki/Mandibular_first_premolar"
+ },
+ "FMA55801": {
+  "item": "Q3273774",
+  "en": "maxillary first premolar",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0018571",
+  "la": null,
+  "enwiki": "https://en.wikipedia.org/wiki/Maxillary_first_premolar"
+ },
+ "FMA55802": {
+  "item": "Q3273777",
+  "en": "maxillary second premolar",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0018572",
+  "la": null,
+  "enwiki": "https://en.wikipedia.org/wiki/Maxillary_second_premolar"
+ },
+ "FMA16585": {
+  "item": "Q3356933",
+  "en": "hip bone",
+  "ta98": "A02.5.01.001",
+  "ta2": "1307",
+  "uberon": "0001270",
+  "la": "Os coxae",
+  "enwiki": "https://en.wikipedia.org/wiki/Hip_bone"
+ },
+ "FMA8499": {
+  "item": "Q5359828",
+  "en": "eleventh rib",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0004610",
+  "la": null,
+  "enwiki": "https://en.wikipedia.org/wiki/Eleventh_rib"
+ },
+ "FMA24506": {
+  "item": "Q5447591",
+  "en": "fifth metatarsal bone",
+  "ta98": null,
+  "ta2": "1502",
+  "uberon": "0003654",
+  "la": "Os metatarsale V",
+  "enwiki": "https://en.wikipedia.org/wiki/Fifth_metatarsal_bone"
+ },
+ "FMA24502": {
+  "item": "Q5454211",
+  "en": "first metatarsal bone",
+  "ta98": null,
+  "ta2": "1500",
+  "uberon": "0003650",
+  "la": "Os metatarsale I",
+  "enwiki": "https://en.wikipedia.org/wiki/First_metatarsal_bone"
+ },
+ "FMA24505": {
+  "item": "Q5476258",
+  "en": "fourth metatarsal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0003653",
+  "la": "Os metatarsale IV",
+  "enwiki": "https://en.wikipedia.org/wiki/Fourth_metatarsal_bone"
+ },
+ "FMA24503": {
+  "item": "Q7443737",
+  "en": "second metatarsal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0003651",
+  "la": null,
+  "enwiki": "https://en.wikipedia.org/wiki/Second_metatarsal_bone"
+ },
+ "FMA24504": {
+  "item": "Q7785071",
+  "en": "third metatarsal bone",
+  "ta98": null,
+  "ta2": null,
+  "uberon": "0003652",
+  "la": null,
+  "enwiki": "https://en.wikipedia.org/wiki/Third_metatarsal_bone"
+ },
+ "FMA52746": {
+  "item": "Q237632",
+  "en": "palatine bone",
+  "ta98": "A02.1.13.001",
+  "ta2": "798",
+  "uberon": "0001682",
+  "la": "Os palatinum",
+  "enwiki": "https://en.wikipedia.org/wiki/Palatine_bone"
+ },
+ "FMA23721": {
+  "item": "Q265617",
+  "en": "trapezium",
+  "ta98": "A02.4.08.008",
+  "ta2": "1255",
+  "uberon": "0001430",
+  "la": "Os trapezium",
+  "enwiki": "https://en.wikipedia.org/wiki/Trapezium_(bone)"
+ },
+ "FMA23715": {
+  "item": "Q278417",
+  "en": "triquetral bone",
+  "ta98": "A02.4.08.006",
+  "ta2": "1253",
+  "uberon": "0002445",
+  "la": "os triquetrum",
+  "enwiki": "https://en.wikipedia.org/wiki/Triquetral_bone"
+ },
+ "FMA24479": {
+  "item": "Q302896",
+  "en": "fibula",
+  "ta98": "A02.5.07.001",
+  "ta2": "1427",
+  "uberon": "0001446",
+  "la": "Fibula",
+  "enwiki": "https://en.wikipedia.org/wiki/Fibula"
+ },
+ "FMA54736": {
+  "item": "Q552439",
+  "en": "inferior nasal concha",
+  "ta98": "A02.1.08.001",
+  "ta2": "740",
+  "uberon": "0005922",
+  "la": "Concha nasalis inferior",
+  "enwiki": "https://en.wikipedia.org/wiki/Inferior_nasal_concha"
+ },
+ "FMA12519": {
+  "item": "Q655357",
+  "en": "atlas",
+  "ta98": "A02.2.02.101",
+  "ta2": "1038",
+  "uberon": "0001092",
+  "la": "Atlas, vertebra cervicalis I",
+  "enwiki": "https://en.wikipedia.org/wiki/Atlas_(anatomy)"
+ },
+ "FMA24527": {
+  "item": "Q658424",
+  "en": "cuboid bone",
+  "ta98": "A02.5.16.001",
+  "ta2": "1489",
+  "uberon": "0001455",
+  "la": "Os cuboideum",
+  "enwiki": "https://en.wikipedia.org/wiki/Cuboid_bone"
+ },
+ "FMA23730": {
+  "item": "Q54393",
+  "en": "hamate bone",
+  "ta98": "A02.4.08.012",
+  "ta2": "1259",
+  "uberon": "0001433",
+  "la": "Os hamatum",
+  "enwiki": "https://en.wikipedia.org/wiki/Hamate_bone"
+ },
+ "FMA52747": {
+  "item": "Q186102",
+  "en": "zygomatic bone",
+  "ta98": "A02.1.14.001",
+  "ta2": "818",
+  "uberon": "0001683",
+  "la": "os zygomaticum",
+  "enwiki": "https://en.wikipedia.org/wiki/Zygomatic_bone"
+ },
+ "FMA9710": {
+  "item": "Q193527",
+  "en": "vomer",
+  "ta98": "A02.1.11.001",
+  "ta2": "751",
+  "uberon": "0002396",
+  "la": "Vomer",
+  "enwiki": "https://en.wikipedia.org/wiki/Vomer"
+ },
+ "FMA23466": {
+  "item": "Q199507",
+  "en": "ulna",
+  "ta98": "A02.4.06.001",
+  "ta2": "1230",
+  "uberon": "0001424",
+  "la": "Ulna",
+  "enwiki": "https://en.wikipedia.org/wiki/Ulna"
+ },
+ "FMA52741": {
+  "item": "Q212721",
+  "en": "lacrimal bone",
+  "ta98": "A02.1.09.001",
+  "ta2": "744",
+  "uberon": "0001680",
+  "la": "Os lacrimale",
+  "enwiki": "https://en.wikipedia.org/wiki/Lacrimal_bone"
+ },
+ "FMA24485": {
+  "item": "Q229081",
+  "en": "patella",
+  "ta98": "A02.5.05.001",
+  "ta2": "1390",
+  "uberon": "0002446",
+  "la": "Patella",
+  "enwiki": "https://en.wikipedia.org/wiki/Patella"
+ },
+ "FMA16202": {
+  "item": "Q233316",
+  "en": "sacrum",
+  "ta98": "A02.2.05.001",
+  "ta2": "1071",
+  "uberon": "0003690",
+  "la": "Os sacrum",
+  "enwiki": "https://en.wikipedia.org/wiki/Sacrum"
+ },
+ "FMA9613": {
+  "item": "Q16298",
+  "en": "parietal bone",
+  "ta98": "A02.1.02.001",
+  "ta2": "504",
+  "uberon": "0000210",
+  "la": "Os parietale",
+  "enwiki": "https://en.wikipedia.org/wiki/Parietal_bone"
+ },
+ "FMA52737": {
+  "item": "Q16313",
+  "en": "temporal bone",
+  "ta98": "A02.1.06.001",
+  "ta2": "641",
+  "uberon": "0001678",
+  "la": "Ossa temporalia",
+  "enwiki": "https://en.wikipedia.org/wiki/Temporal_bone"
+ },
+ "FMA52735": {
+  "item": "Q16317",
+  "en": "occipital bone",
+  "ta98": "A02.1.04.001",
+  "ta2": "552",
+  "uberon": "0001676",
+  "la": "Os occipitale",
+  "enwiki": "https://en.wikipedia.org/wiki/Occipital_bone"
+ },
+ "FMA52736": {
+  "item": "Q16321",
+  "en": "sphenoid bone",
+  "ta98": "A02.1.05.001",
+  "ta2": "584",
+  "uberon": "0001677",
+  "la": "Os sphenoidale",
+  "enwiki": "https://en.wikipedia.org/wiki/Sphenoid_bone"
+ },
+ "FMA52740": {
+  "item": "Q16331",
+  "en": "ethmoid bone",
+  "ta98": "A02.1.07.001",
+  "ta2": "721",
+  "uberon": "0001679",
+  "la": "Os ethmoidale",
+  "enwiki": "https://en.wikipedia.org/wiki/Ethmoid_bone"
+ },
+ "FMA52749": {
+  "item": "Q16332",
+  "en": "hyoid bone",
+  "ta98": "A02.1.16.001",
+  "ta2": "876",
+  "uberon": "0001685",
+  "la": "Os hyoideum",
+  "enwiki": "https://en.wikipedia.org/wiki/Hyoid_bone"
+ },
+ "FMA13394": {
+  "item": "Q16336",
+  "en": "scapula",
+  "ta98": "A02.4.01.001",
+  "ta2": "1143",
+  "uberon": "0006849",
+  "la": "Scapula",
+  "enwiki": "https://en.wikipedia.org/wiki/Scapula"
+ },
+ "FMA13321": {
+  "item": "Q16343",
+  "en": "clavicle",
+  "ta98": "A02.4.02.001",
+  "ta2": "1168",
+  "uberon": "0001105",
+  "la": "Clavicula",
+  "enwiki": "https://en.wikipedia.org/wiki/Clavicle"
+ },
+ "FMA7488": {
+  "item": "Q16359",
+  "en": "xiphoid process",
+  "ta98": "A02.3.03.007",
+  "ta2": "1135",
+  "uberon": "0002207",
+  "la": "Processus xiphoideus",
+  "enwiki": "https://en.wikipedia.org/wiki/Xiphoid_process"
+ },
+ "FMA52745": {
+  "item": "Q38155",
+  "en": "nasal bone",
+  "ta98": "A02.1.10.001",
+  "ta2": "748",
+  "uberon": "0001681",
+  "la": "Os nasale",
+  "enwiki": "https://en.wikipedia.org/wiki/Nasal_bone"
+ }
+}

@@ -1,0 +1,2585 @@
+[
+ {
+  "name": "C1",
+  "collections": [
+   "Spine"
+  ],
+  "tris": 152960,
+  "mirror": false,
+  "mesh": "C1"
+ },
+ {
+  "name": "C2",
+  "collections": [
+   "Spine"
+  ],
+  "tris": 163544,
+  "mirror": false,
+  "mesh": "C2"
+ },
+ {
+  "name": "C3",
+  "collections": [
+   "Spine"
+  ],
+  "tris": 76884,
+  "mirror": false,
+  "mesh": "C3"
+ },
+ {
+  "name": "C4",
+  "collections": [
+   "Spine"
+  ],
+  "tris": 73840,
+  "mirror": false,
+  "mesh": "C4"
+ },
+ {
+  "name": "C5",
+  "collections": [
+   "Spine"
+  ],
+  "tris": 87360,
+  "mirror": false,
+  "mesh": "C5"
+ },
+ {
+  "name": "C6",
+  "collections": [
+   "Spine"
+  ],
+  "tris": 89440,
+  "mirror": false,
+  "mesh": "C6"
+ },
+ {
+  "name": "C7",
+  "collections": [
+   "Spine"
+  ],
+  "tris": 98252,
+  "mirror": false,
+  "mesh": "C7"
+ },
+ {
+  "name": "Calcaneus_L",
+  "collections": [
+   "Foot_L"
+  ],
+  "tris": 105008,
+  "mirror": true,
+  "mesh": "Calcaneus"
+ },
+ {
+  "name": "Calcaneus_R",
+  "collections": [
+   "Foot_R"
+  ],
+  "tris": 105008,
+  "mirror": false,
+  "mesh": "Calcaneus"
+ },
+ {
+  "name": "CC1_L",
+  "collections": [
+   "Cartilage"
+  ],
+  "tris": 49112,
+  "mirror": false,
+  "mesh": "CC1_L"
+ },
+ {
+  "name": "CC1_R",
+  "collections": [
+   "Cartilage"
+  ],
+  "tris": 49432,
+  "mirror": false,
+  "mesh": "CC1_R"
+ },
+ {
+  "name": "CC2_L",
+  "collections": [
+   "Cartilage"
+  ],
+  "tris": 48560,
+  "mirror": false,
+  "mesh": "CC2_L"
+ },
+ {
+  "name": "CC2_R",
+  "collections": [
+   "Cartilage"
+  ],
+  "tris": 49428,
+  "mirror": false,
+  "mesh": "CC2_R"
+ },
+ {
+  "name": "CC3_L",
+  "collections": [
+   "Cartilage"
+  ],
+  "tris": 47836,
+  "mirror": false,
+  "mesh": "CC3_L"
+ },
+ {
+  "name": "CC3_R",
+  "collections": [
+   "Cartilage"
+  ],
+  "tris": 48888,
+  "mirror": false,
+  "mesh": "CC3_R"
+ },
+ {
+  "name": "CC4_L",
+  "collections": [
+   "Cartilage"
+  ],
+  "tris": 52676,
+  "mirror": false,
+  "mesh": "CC4_L"
+ },
+ {
+  "name": "CC4_R",
+  "collections": [
+   "Cartilage"
+  ],
+  "tris": 53560,
+  "mirror": false,
+  "mesh": "CC4_R"
+ },
+ {
+  "name": "CC5_L",
+  "collections": [
+   "Cartilage"
+  ],
+  "tris": 91188,
+  "mirror": false,
+  "mesh": "CC5_L"
+ },
+ {
+  "name": "CC5_R",
+  "collections": [
+   "Cartilage"
+  ],
+  "tris": 92012,
+  "mirror": false,
+  "mesh": "CC5_R"
+ },
+ {
+  "name": "CC6_L",
+  "collections": [
+   "Cartilage"
+  ],
+  "tris": 120448,
+  "mirror": false,
+  "mesh": "CC6_L"
+ },
+ {
+  "name": "CC6_R",
+  "collections": [
+   "Cartilage"
+  ],
+  "tris": 124708,
+  "mirror": false,
+  "mesh": "CC6_R"
+ },
+ {
+  "name": "CC7_L",
+  "collections": [
+   "Cartilage"
+  ],
+  "tris": 189732,
+  "mirror": false,
+  "mesh": "CC7_L"
+ },
+ {
+  "name": "CC7_R",
+  "collections": [
+   "Cartilage"
+  ],
+  "tris": 191016,
+  "mirror": false,
+  "mesh": "CC7_R"
+ },
+ {
+  "name": "CC8_10_L",
+  "collections": [
+   "Cartilage"
+  ],
+  "tris": 391040,
+  "mirror": false,
+  "mesh": "CC8_10_L"
+ },
+ {
+  "name": "CC8_10_R",
+  "collections": [
+   "Cartilage"
+  ],
+  "tris": 384128,
+  "mirror": false,
+  "mesh": "CC8_10_R"
+ },
+ {
+  "name": "Clavicle_L",
+  "collections": [
+   "ShoulderGirdle"
+  ],
+  "tris": 145952,
+  "mirror": false,
+  "mesh": "Clavicle_L"
+ },
+ {
+  "name": "Clavicle_R",
+  "collections": [
+   "ShoulderGirdle"
+  ],
+  "tris": 146328,
+  "mirror": false,
+  "mesh": "Clavicle_R"
+ },
+ {
+  "name": "Coccyx",
+  "collections": [
+   "LowerBody"
+  ],
+  "tris": 29880,
+  "mirror": false,
+  "mesh": "Coccyx"
+ },
+ {
+  "name": "Cuboid_L",
+  "collections": [
+   "Foot_L"
+  ],
+  "tris": 34512,
+  "mirror": true,
+  "mesh": "Cuboid"
+ },
+ {
+  "name": "Cuboid_R",
+  "collections": [
+   "Foot_R"
+  ],
+  "tris": 34512,
+  "mirror": false,
+  "mesh": "Cuboid"
+ },
+ {
+  "name": "Disc_C2",
+  "collections": [
+   "Discs"
+  ],
+  "tris": 30144,
+  "mirror": false,
+  "mesh": "Disc_C2"
+ },
+ {
+  "name": "Disc_C3",
+  "collections": [
+   "Discs"
+  ],
+  "tris": 21964,
+  "mirror": false,
+  "mesh": "Disc_C3"
+ },
+ {
+  "name": "Disc_C4",
+  "collections": [
+   "Discs"
+  ],
+  "tris": 29456,
+  "mirror": false,
+  "mesh": "Disc_C4"
+ },
+ {
+  "name": "Disc_C5",
+  "collections": [
+   "Discs"
+  ],
+  "tris": 31460,
+  "mirror": false,
+  "mesh": "Disc_C5"
+ },
+ {
+  "name": "Disc_C6",
+  "collections": [
+   "Discs"
+  ],
+  "tris": 28536,
+  "mirror": false,
+  "mesh": "Disc_C6"
+ },
+ {
+  "name": "Disc_C7",
+  "collections": [
+   "Discs"
+  ],
+  "tris": 36952,
+  "mirror": false,
+  "mesh": "Disc_C7"
+ },
+ {
+  "name": "Disc_L1",
+  "collections": [
+   "LowerBody"
+  ],
+  "tris": 42720,
+  "mirror": false,
+  "mesh": "Disc_L1.001"
+ },
+ {
+  "name": "Disc_L2",
+  "collections": [
+   "LowerBody"
+  ],
+  "tris": 46812,
+  "mirror": false,
+  "mesh": "Disc_L2.001"
+ },
+ {
+  "name": "Disc_L3",
+  "collections": [
+   "LowerBody"
+  ],
+  "tris": 50188,
+  "mirror": false,
+  "mesh": "Disc_L3.001"
+ },
+ {
+  "name": "Disc_L4",
+  "collections": [
+   "LowerBody"
+  ],
+  "tris": 53184,
+  "mirror": false,
+  "mesh": "Disc_L4.001"
+ },
+ {
+  "name": "Disc_L5",
+  "collections": [
+   "LowerBody"
+  ],
+  "tris": 63044,
+  "mirror": false,
+  "mesh": "Disc_L5.001"
+ },
+ {
+  "name": "Disc_SacroCoccygeal",
+  "collections": [
+   "LowerBody"
+  ],
+  "tris": 9576,
+  "mirror": false,
+  "mesh": "Disc_SacroCoccygeal"
+ },
+ {
+  "name": "Disc_T1",
+  "collections": [
+   "Discs"
+  ],
+  "tris": 41640,
+  "mirror": false,
+  "mesh": "Disc_T1"
+ },
+ {
+  "name": "Disc_T10",
+  "collections": [
+   "Discs"
+  ],
+  "tris": 89904,
+  "mirror": false,
+  "mesh": "Disc_T10"
+ },
+ {
+  "name": "Disc_T11",
+  "collections": [
+   "Discs"
+  ],
+  "tris": 96904,
+  "mirror": false,
+  "mesh": "Disc_T11"
+ },
+ {
+  "name": "Disc_T12",
+  "collections": [
+   "LowerBody"
+  ],
+  "tris": 45008,
+  "mirror": false,
+  "mesh": "Disc_T12.001"
+ },
+ {
+  "name": "Disc_T2",
+  "collections": [
+   "Discs"
+  ],
+  "tris": 48132,
+  "mirror": false,
+  "mesh": "Disc_T2"
+ },
+ {
+  "name": "Disc_T3",
+  "collections": [
+   "Discs"
+  ],
+  "tris": 49696,
+  "mirror": false,
+  "mesh": "Disc_T3"
+ },
+ {
+  "name": "Disc_T4",
+  "collections": [
+   "Discs"
+  ],
+  "tris": 52336,
+  "mirror": false,
+  "mesh": "Disc_T4"
+ },
+ {
+  "name": "Disc_T5",
+  "collections": [
+   "Discs"
+  ],
+  "tris": 55516,
+  "mirror": false,
+  "mesh": "Disc_T5"
+ },
+ {
+  "name": "Disc_T6",
+  "collections": [
+   "Discs"
+  ],
+  "tris": 70988,
+  "mirror": false,
+  "mesh": "Disc_T6"
+ },
+ {
+  "name": "Disc_T7",
+  "collections": [
+   "Discs"
+  ],
+  "tris": 72716,
+  "mirror": false,
+  "mesh": "Disc_T7"
+ },
+ {
+  "name": "Disc_T8",
+  "collections": [
+   "Discs"
+  ],
+  "tris": 82172,
+  "mirror": false,
+  "mesh": "Disc_T8"
+ },
+ {
+  "name": "Disc_T9",
+  "collections": [
+   "Discs"
+  ],
+  "tris": 85060,
+  "mirror": false,
+  "mesh": "Disc_T9"
+ },
+ {
+  "name": "DP1_L",
+  "collections": [
+   "Foot_L"
+  ],
+  "tris": 42440,
+  "mirror": true,
+  "mesh": "DP1"
+ },
+ {
+  "name": "DP1_R",
+  "collections": [
+   "Foot_R"
+  ],
+  "tris": 42440,
+  "mirror": false,
+  "mesh": "DP1"
+ },
+ {
+  "name": "DP2_L",
+  "collections": [
+   "Foot_L"
+  ],
+  "tris": 18868,
+  "mirror": true,
+  "mesh": "DP2"
+ },
+ {
+  "name": "DP2_R",
+  "collections": [
+   "Foot_R"
+  ],
+  "tris": 18868,
+  "mirror": false,
+  "mesh": "DP2"
+ },
+ {
+  "name": "DP3_L",
+  "collections": [
+   "Foot_L"
+  ],
+  "tris": 13840,
+  "mirror": true,
+  "mesh": "DP3"
+ },
+ {
+  "name": "DP3_R",
+  "collections": [
+   "Foot_R"
+  ],
+  "tris": 13840,
+  "mirror": false,
+  "mesh": "DP3"
+ },
+ {
+  "name": "DP4_L",
+  "collections": [
+   "Foot_L"
+  ],
+  "tris": 15024,
+  "mirror": true,
+  "mesh": "DP4"
+ },
+ {
+  "name": "DP4_R",
+  "collections": [
+   "Foot_R"
+  ],
+  "tris": 15024,
+  "mirror": false,
+  "mesh": "DP4"
+ },
+ {
+  "name": "DP5_L",
+  "collections": [
+   "Foot_L"
+  ],
+  "tris": 10460,
+  "mirror": true,
+  "mesh": "DP5"
+ },
+ {
+  "name": "DP5_R",
+  "collections": [
+   "Foot_R"
+  ],
+  "tris": 10460,
+  "mirror": false,
+  "mesh": "DP5"
+ },
+ {
+  "name": "Ethmoid",
+  "collections": [
+   "Skull_Cranium"
+  ],
+  "tris": 324128,
+  "mirror": false,
+  "mesh": "Ethmoid"
+ },
+ {
+  "name": "Femur_L",
+  "collections": [
+   "LowerBody"
+  ],
+  "tris": 459608,
+  "mirror": true,
+  "mesh": "Femur_R"
+ },
+ {
+  "name": "Femur_R",
+  "collections": [
+   "LowerBody"
+  ],
+  "tris": 459608,
+  "mirror": false,
+  "mesh": "Femur_R"
+ },
+ {
+  "name": "Fibula_L",
+  "collections": [
+   "LowerBody"
+  ],
+  "tris": 123056,
+  "mirror": true,
+  "mesh": "Fibula_R"
+ },
+ {
+  "name": "Fibula_R",
+  "collections": [
+   "LowerBody"
+  ],
+  "tris": 123056,
+  "mirror": false,
+  "mesh": "Fibula_R"
+ },
+ {
+  "name": "Frontal",
+  "collections": [
+   "Skull_Cranium"
+  ],
+  "tris": 400000,
+  "mirror": false,
+  "mesh": "Frontal.001"
+ },
+ {
+  "name": "Hand_Capitate_L",
+  "collections": [
+   "Hand_L"
+  ],
+  "tris": 34868,
+  "mirror": true,
+  "mesh": "Hand_Capitate_R"
+ },
+ {
+  "name": "Hand_Capitate_R",
+  "collections": [
+   "Hand_R"
+  ],
+  "tris": 34868,
+  "mirror": false,
+  "mesh": "Hand_Capitate_R"
+ },
+ {
+  "name": "Hand_DP1_L",
+  "collections": [
+   "Hand_L"
+  ],
+  "tris": 22900,
+  "mirror": true,
+  "mesh": "Hand_DP1_R"
+ },
+ {
+  "name": "Hand_DP1_R",
+  "collections": [
+   "Hand_R"
+  ],
+  "tris": 22900,
+  "mirror": false,
+  "mesh": "Hand_DP1_R"
+ },
+ {
+  "name": "Hand_DP2_L",
+  "collections": [
+   "Hand_L"
+  ],
+  "tris": 10272,
+  "mirror": true,
+  "mesh": "Hand_DP2_R"
+ },
+ {
+  "name": "Hand_DP2_R",
+  "collections": [
+   "Hand_R"
+  ],
+  "tris": 10272,
+  "mirror": false,
+  "mesh": "Hand_DP2_R"
+ },
+ {
+  "name": "Hand_DP3_L",
+  "collections": [
+   "Hand_L"
+  ],
+  "tris": 11444,
+  "mirror": true,
+  "mesh": "Hand_DP3_R"
+ },
+ {
+  "name": "Hand_DP3_R",
+  "collections": [
+   "Hand_R"
+  ],
+  "tris": 11444,
+  "mirror": false,
+  "mesh": "Hand_DP3_R"
+ },
+ {
+  "name": "Hand_DP4_L",
+  "collections": [
+   "Hand_L"
+  ],
+  "tris": 10924,
+  "mirror": true,
+  "mesh": "Hand_DP4_R"
+ },
+ {
+  "name": "Hand_DP4_R",
+  "collections": [
+   "Hand_R"
+  ],
+  "tris": 10924,
+  "mirror": false,
+  "mesh": "Hand_DP4_R"
+ },
+ {
+  "name": "Hand_DP5_L",
+  "collections": [
+   "Hand_L"
+  ],
+  "tris": 7564,
+  "mirror": true,
+  "mesh": "Hand_DP5_R"
+ },
+ {
+  "name": "Hand_DP5_R",
+  "collections": [
+   "Hand_R"
+  ],
+  "tris": 7564,
+  "mirror": false,
+  "mesh": "Hand_DP5_R"
+ },
+ {
+  "name": "Hand_Hamate_L",
+  "collections": [
+   "Hand_L"
+  ],
+  "tris": 36900,
+  "mirror": true,
+  "mesh": "Hand_Hamate_R"
+ },
+ {
+  "name": "Hand_Hamate_R",
+  "collections": [
+   "Hand_R"
+  ],
+  "tris": 36900,
+  "mirror": false,
+  "mesh": "Hand_Hamate_R"
+ },
+ {
+  "name": "Hand_Lunate_L",
+  "collections": [
+   "Hand_L"
+  ],
+  "tris": 24948,
+  "mirror": true,
+  "mesh": "Hand_Lunate_R"
+ },
+ {
+  "name": "Hand_Lunate_R",
+  "collections": [
+   "Hand_R"
+  ],
+  "tris": 24948,
+  "mirror": false,
+  "mesh": "Hand_Lunate_R"
+ },
+ {
+  "name": "Hand_MC1_L",
+  "collections": [
+   "Hand_L"
+  ],
+  "tris": 70772,
+  "mirror": true,
+  "mesh": "Hand_MC1_R"
+ },
+ {
+  "name": "Hand_MC1_R",
+  "collections": [
+   "Hand_R"
+  ],
+  "tris": 70772,
+  "mirror": false,
+  "mesh": "Hand_MC1_R"
+ },
+ {
+  "name": "Hand_MC2_L",
+  "collections": [
+   "Hand_L"
+  ],
+  "tris": 82356,
+  "mirror": true,
+  "mesh": "Hand_MC2_R"
+ },
+ {
+  "name": "Hand_MC2_R",
+  "collections": [
+   "Hand_R"
+  ],
+  "tris": 82356,
+  "mirror": false,
+  "mesh": "Hand_MC2_R"
+ },
+ {
+  "name": "Hand_MC3_L",
+  "collections": [
+   "Hand_L"
+  ],
+  "tris": 79496,
+  "mirror": true,
+  "mesh": "Hand_MC3_R"
+ },
+ {
+  "name": "Hand_MC3_R",
+  "collections": [
+   "Hand_R"
+  ],
+  "tris": 79496,
+  "mirror": false,
+  "mesh": "Hand_MC3_R"
+ },
+ {
+  "name": "Hand_MC4_L",
+  "collections": [
+   "Hand_L"
+  ],
+  "tris": 57792,
+  "mirror": true,
+  "mesh": "Hand_MC4_R"
+ },
+ {
+  "name": "Hand_MC4_R",
+  "collections": [
+   "Hand_R"
+  ],
+  "tris": 57792,
+  "mirror": false,
+  "mesh": "Hand_MC4_R"
+ },
+ {
+  "name": "Hand_MC5_L",
+  "collections": [
+   "Hand_L"
+  ],
+  "tris": 59340,
+  "mirror": true,
+  "mesh": "Hand_MC5_R"
+ },
+ {
+  "name": "Hand_MC5_R",
+  "collections": [
+   "Hand_R"
+  ],
+  "tris": 59340,
+  "mirror": false,
+  "mesh": "Hand_MC5_R"
+ },
+ {
+  "name": "Hand_MP2_L",
+  "collections": [
+   "Hand_L"
+  ],
+  "tris": 22736,
+  "mirror": true,
+  "mesh": "Hand_MP2_R"
+ },
+ {
+  "name": "Hand_MP2_R",
+  "collections": [
+   "Hand_R"
+  ],
+  "tris": 22736,
+  "mirror": false,
+  "mesh": "Hand_MP2_R"
+ },
+ {
+  "name": "Hand_MP3_L",
+  "collections": [
+   "Hand_L"
+  ],
+  "tris": 29100,
+  "mirror": true,
+  "mesh": "Hand_MP3_R"
+ },
+ {
+  "name": "Hand_MP3_R",
+  "collections": [
+   "Hand_R"
+  ],
+  "tris": 29100,
+  "mirror": false,
+  "mesh": "Hand_MP3_R"
+ },
+ {
+  "name": "Hand_MP4_L",
+  "collections": [
+   "Hand_L"
+  ],
+  "tris": 27672,
+  "mirror": true,
+  "mesh": "Hand_MP4_R"
+ },
+ {
+  "name": "Hand_MP4_R",
+  "collections": [
+   "Hand_R"
+  ],
+  "tris": 27672,
+  "mirror": false,
+  "mesh": "Hand_MP4_R"
+ },
+ {
+  "name": "Hand_MP5_L",
+  "collections": [
+   "Hand_L"
+  ],
+  "tris": 18464,
+  "mirror": true,
+  "mesh": "Hand_MP5_R"
+ },
+ {
+  "name": "Hand_MP5_R",
+  "collections": [
+   "Hand_R"
+  ],
+  "tris": 18464,
+  "mirror": false,
+  "mesh": "Hand_MP5_R"
+ },
+ {
+  "name": "Hand_Pisiform_L",
+  "collections": [
+   "Hand_L"
+  ],
+  "tris": 6984,
+  "mirror": true,
+  "mesh": "Hand_Pisiform_R"
+ },
+ {
+  "name": "Hand_Pisiform_R",
+  "collections": [
+   "Hand_R"
+  ],
+  "tris": 6984,
+  "mirror": false,
+  "mesh": "Hand_Pisiform_R"
+ },
+ {
+  "name": "Hand_PP1_L",
+  "collections": [
+   "Hand_L"
+  ],
+  "tris": 31648,
+  "mirror": true,
+  "mesh": "Hand_PP1_R"
+ },
+ {
+  "name": "Hand_PP1_R",
+  "collections": [
+   "Hand_R"
+  ],
+  "tris": 31648,
+  "mirror": false,
+  "mesh": "Hand_PP1_R"
+ },
+ {
+  "name": "Hand_PP2_L",
+  "collections": [
+   "Hand_L"
+  ],
+  "tris": 42288,
+  "mirror": true,
+  "mesh": "Hand_PP2_R"
+ },
+ {
+  "name": "Hand_PP2_R",
+  "collections": [
+   "Hand_R"
+  ],
+  "tris": 42288,
+  "mirror": false,
+  "mesh": "Hand_PP2_R"
+ },
+ {
+  "name": "Hand_PP3_L",
+  "collections": [
+   "Hand_L"
+  ],
+  "tris": 48820,
+  "mirror": true,
+  "mesh": "Hand_PP3_R"
+ },
+ {
+  "name": "Hand_PP3_R",
+  "collections": [
+   "Hand_R"
+  ],
+  "tris": 48820,
+  "mirror": false,
+  "mesh": "Hand_PP3_R"
+ },
+ {
+  "name": "Hand_PP4_L",
+  "collections": [
+   "Hand_L"
+  ],
+  "tris": 42520,
+  "mirror": true,
+  "mesh": "Hand_PP4_R"
+ },
+ {
+  "name": "Hand_PP4_R",
+  "collections": [
+   "Hand_R"
+  ],
+  "tris": 42520,
+  "mirror": false,
+  "mesh": "Hand_PP4_R"
+ },
+ {
+  "name": "Hand_PP5_L",
+  "collections": [
+   "Hand_L"
+  ],
+  "tris": 30640,
+  "mirror": true,
+  "mesh": "Hand_PP5_R"
+ },
+ {
+  "name": "Hand_PP5_R",
+  "collections": [
+   "Hand_R"
+  ],
+  "tris": 30640,
+  "mirror": false,
+  "mesh": "Hand_PP5_R"
+ },
+ {
+  "name": "Hand_Scaphoid_L",
+  "collections": [
+   "Hand_L"
+  ],
+  "tris": 22776,
+  "mirror": true,
+  "mesh": "Hand_Scaphoid_R"
+ },
+ {
+  "name": "Hand_Scaphoid_R",
+  "collections": [
+   "Hand_R"
+  ],
+  "tris": 22776,
+  "mirror": false,
+  "mesh": "Hand_Scaphoid_R"
+ },
+ {
+  "name": "Hand_Sesamoid_MC1_a_L",
+  "collections": [
+   "Hand_L"
+  ],
+  "tris": 1672,
+  "mirror": true,
+  "mesh": "Hand_Sesamoid_MC1_a_R"
+ },
+ {
+  "name": "Hand_Sesamoid_MC1_a_R",
+  "collections": [
+   "Hand_R"
+  ],
+  "tris": 1672,
+  "mirror": false,
+  "mesh": "Hand_Sesamoid_MC1_a_R"
+ },
+ {
+  "name": "Hand_Sesamoid_MC1_b_L",
+  "collections": [
+   "Hand_L"
+  ],
+  "tris": 1660,
+  "mirror": true,
+  "mesh": "Hand_Sesamoid_MC1_b_R"
+ },
+ {
+  "name": "Hand_Sesamoid_MC1_b_R",
+  "collections": [
+   "Hand_R"
+  ],
+  "tris": 1660,
+  "mirror": false,
+  "mesh": "Hand_Sesamoid_MC1_b_R"
+ },
+ {
+  "name": "Hand_Sesamoid_MC5_a_L",
+  "collections": [
+   "Hand_L"
+  ],
+  "tris": 984,
+  "mirror": true,
+  "mesh": "Hand_Sesamoid_MC5_a_R"
+ },
+ {
+  "name": "Hand_Sesamoid_MC5_a_R",
+  "collections": [
+   "Hand_R"
+  ],
+  "tris": 984,
+  "mirror": false,
+  "mesh": "Hand_Sesamoid_MC5_a_R"
+ },
+ {
+  "name": "Hand_Trapezium_L",
+  "collections": [
+   "Hand_L"
+  ],
+  "tris": 29968,
+  "mirror": true,
+  "mesh": "Hand_Trapezium_R"
+ },
+ {
+  "name": "Hand_Trapezium_R",
+  "collections": [
+   "Hand_R"
+  ],
+  "tris": 29968,
+  "mirror": false,
+  "mesh": "Hand_Trapezium_R"
+ },
+ {
+  "name": "Hand_Trapezoid_L",
+  "collections": [
+   "Hand_L"
+  ],
+  "tris": 16344,
+  "mirror": true,
+  "mesh": "Hand_Trapezoid_R"
+ },
+ {
+  "name": "Hand_Trapezoid_R",
+  "collections": [
+   "Hand_R"
+  ],
+  "tris": 16344,
+  "mirror": false,
+  "mesh": "Hand_Trapezoid_R"
+ },
+ {
+  "name": "Hand_Triquetrum_L",
+  "collections": [
+   "Hand_L"
+  ],
+  "tris": 15848,
+  "mirror": true,
+  "mesh": "Hand_Triquetrum_R"
+ },
+ {
+  "name": "Hand_Triquetrum_R",
+  "collections": [
+   "Hand_R"
+  ],
+  "tris": 15848,
+  "mirror": false,
+  "mesh": "Hand_Triquetrum_R"
+ },
+ {
+  "name": "HipBone_L",
+  "collections": [
+   "LowerBody"
+  ],
+  "tris": 451936,
+  "mirror": false,
+  "mesh": "HipBone_L"
+ },
+ {
+  "name": "HipBone_R",
+  "collections": [
+   "LowerBody"
+  ],
+  "tris": 451936,
+  "mirror": false,
+  "mesh": "HipBone_R"
+ },
+ {
+  "name": "Humerus_L",
+  "collections": [
+   "Arms"
+  ],
+  "tris": 478256,
+  "mirror": true,
+  "mesh": "Humerus_R.001"
+ },
+ {
+  "name": "Humerus_R",
+  "collections": [
+   "Arms"
+  ],
+  "tris": 478256,
+  "mirror": false,
+  "mesh": "Humerus_R.001"
+ },
+ {
+  "name": "Hyoid",
+  "collections": [
+   "Skull_HyoidBone"
+  ],
+  "tris": 66252,
+  "mirror": false,
+  "mesh": "Hyoid"
+ },
+ {
+  "name": "Incus_L",
+  "collections": [
+   "Skull_Ossicles"
+  ],
+  "tris": 38672,
+  "mirror": false,
+  "mesh": "Incus_L"
+ },
+ {
+  "name": "Incus_R",
+  "collections": [
+   "Skull_Ossicles"
+  ],
+  "tris": 38672,
+  "mirror": false,
+  "mesh": "Incus_R"
+ },
+ {
+  "name": "InfConcha_L",
+  "collections": [
+   "Skull_Face"
+  ],
+  "tris": 45832,
+  "mirror": false,
+  "mesh": "InfConcha_L"
+ },
+ {
+  "name": "InfConcha_R",
+  "collections": [
+   "Skull_Face"
+  ],
+  "tris": 49496,
+  "mirror": false,
+  "mesh": "InfConcha_R"
+ },
+ {
+  "name": "IntCuneiform_L",
+  "collections": [
+   "Foot_L"
+  ],
+  "tris": 13672,
+  "mirror": true,
+  "mesh": "IntCuneiform"
+ },
+ {
+  "name": "IntCuneiform_R",
+  "collections": [
+   "Foot_R"
+  ],
+  "tris": 13672,
+  "mirror": false,
+  "mesh": "IntCuneiform"
+ },
+ {
+  "name": "L1",
+  "collections": [
+   "LowerBody"
+  ],
+  "tris": 142652,
+  "mirror": false,
+  "mesh": "L1"
+ },
+ {
+  "name": "L2",
+  "collections": [
+   "LowerBody"
+  ],
+  "tris": 151036,
+  "mirror": false,
+  "mesh": "L2"
+ },
+ {
+  "name": "L3",
+  "collections": [
+   "LowerBody"
+  ],
+  "tris": 154876,
+  "mirror": false,
+  "mesh": "L3"
+ },
+ {
+  "name": "L4",
+  "collections": [
+   "LowerBody"
+  ],
+  "tris": 166564,
+  "mirror": false,
+  "mesh": "L4"
+ },
+ {
+  "name": "L5",
+  "collections": [
+   "LowerBody"
+  ],
+  "tris": 185368,
+  "mirror": false,
+  "mesh": "L5"
+ },
+ {
+  "name": "Lacrimal_L",
+  "collections": [
+   "Skull_Face"
+  ],
+  "tris": 33204,
+  "mirror": false,
+  "mesh": "Lacrimal_L"
+ },
+ {
+  "name": "Lacrimal_R",
+  "collections": [
+   "Skull_Face"
+  ],
+  "tris": 31416,
+  "mirror": false,
+  "mesh": "Lacrimal_R"
+ },
+ {
+  "name": "LatCuneiform_L",
+  "collections": [
+   "Foot_L"
+  ],
+  "tris": 19144,
+  "mirror": true,
+  "mesh": "LatCuneiform"
+ },
+ {
+  "name": "LatCuneiform_R",
+  "collections": [
+   "Foot_R"
+  ],
+  "tris": 19144,
+  "mirror": false,
+  "mesh": "LatCuneiform"
+ },
+ {
+  "name": "Malleus_L",
+  "collections": [
+   "Skull_Ossicles"
+  ],
+  "tris": 35420,
+  "mirror": false,
+  "mesh": "Malleus_L"
+ },
+ {
+  "name": "Malleus_R",
+  "collections": [
+   "Skull_Ossicles"
+  ],
+  "tris": 35420,
+  "mirror": false,
+  "mesh": "Malleus_R"
+ },
+ {
+  "name": "Mandible",
+  "collections": [
+   "Skull_Jaw"
+  ],
+  "tris": 399998,
+  "mirror": false,
+  "mesh": "Mandible.001"
+ },
+ {
+  "name": "Manubrium",
+  "collections": [
+   "Sternum"
+  ],
+  "tris": 121448,
+  "mirror": false,
+  "mesh": "Manubrium"
+ },
+ {
+  "name": "Maxilla_L",
+  "collections": [
+   "Skull_Face"
+  ],
+  "tris": 400016,
+  "mirror": false,
+  "mesh": "Maxilla_L.001"
+ },
+ {
+  "name": "Maxilla_R",
+  "collections": [
+   "Skull_Face"
+  ],
+  "tris": 400014,
+  "mirror": false,
+  "mesh": "Maxilla_R.001"
+ },
+ {
+  "name": "MedCuneiform_L",
+  "collections": [
+   "Foot_L"
+  ],
+  "tris": 27744,
+  "mirror": true,
+  "mesh": "MedCuneiform"
+ },
+ {
+  "name": "MedCuneiform_R",
+  "collections": [
+   "Foot_R"
+  ],
+  "tris": 27744,
+  "mirror": false,
+  "mesh": "MedCuneiform"
+ },
+ {
+  "name": "MP2_L",
+  "collections": [
+   "Foot_L"
+  ],
+  "tris": 26648,
+  "mirror": true,
+  "mesh": "MP2"
+ },
+ {
+  "name": "MP2_R",
+  "collections": [
+   "Foot_R"
+  ],
+  "tris": 26648,
+  "mirror": false,
+  "mesh": "MP2"
+ },
+ {
+  "name": "MP3_L",
+  "collections": [
+   "Foot_L"
+  ],
+  "tris": 25088,
+  "mirror": true,
+  "mesh": "MP3"
+ },
+ {
+  "name": "MP3_R",
+  "collections": [
+   "Foot_R"
+  ],
+  "tris": 25088,
+  "mirror": false,
+  "mesh": "MP3"
+ },
+ {
+  "name": "MP4_L",
+  "collections": [
+   "Foot_L"
+  ],
+  "tris": 21760,
+  "mirror": true,
+  "mesh": "MP4"
+ },
+ {
+  "name": "MP4_R",
+  "collections": [
+   "Foot_R"
+  ],
+  "tris": 21760,
+  "mirror": false,
+  "mesh": "MP4"
+ },
+ {
+  "name": "MP5_L",
+  "collections": [
+   "Foot_L"
+  ],
+  "tris": 10860,
+  "mirror": true,
+  "mesh": "MP5"
+ },
+ {
+  "name": "MP5_R",
+  "collections": [
+   "Foot_R"
+  ],
+  "tris": 10860,
+  "mirror": false,
+  "mesh": "MP5"
+ },
+ {
+  "name": "MT1_L",
+  "collections": [
+   "Foot_L"
+  ],
+  "tris": 130932,
+  "mirror": true,
+  "mesh": "MT1"
+ },
+ {
+  "name": "MT1_R",
+  "collections": [
+   "Foot_R"
+  ],
+  "tris": 130932,
+  "mirror": false,
+  "mesh": "MT1"
+ },
+ {
+  "name": "MT2_L",
+  "collections": [
+   "Foot_L"
+  ],
+  "tris": 83752,
+  "mirror": true,
+  "mesh": "MT2"
+ },
+ {
+  "name": "MT2_R",
+  "collections": [
+   "Foot_R"
+  ],
+  "tris": 83752,
+  "mirror": false,
+  "mesh": "MT2"
+ },
+ {
+  "name": "MT3_L",
+  "collections": [
+   "Foot_L"
+  ],
+  "tris": 82416,
+  "mirror": true,
+  "mesh": "MT3"
+ },
+ {
+  "name": "MT3_R",
+  "collections": [
+   "Foot_R"
+  ],
+  "tris": 82416,
+  "mirror": false,
+  "mesh": "MT3"
+ },
+ {
+  "name": "MT4_L",
+  "collections": [
+   "Foot_L"
+  ],
+  "tris": 79032,
+  "mirror": true,
+  "mesh": "MT4"
+ },
+ {
+  "name": "MT4_R",
+  "collections": [
+   "Foot_R"
+  ],
+  "tris": 79032,
+  "mirror": false,
+  "mesh": "MT4"
+ },
+ {
+  "name": "MT5_L",
+  "collections": [
+   "Foot_L"
+  ],
+  "tris": 97428,
+  "mirror": true,
+  "mesh": "MT5"
+ },
+ {
+  "name": "MT5_R",
+  "collections": [
+   "Foot_R"
+  ],
+  "tris": 97428,
+  "mirror": false,
+  "mesh": "MT5"
+ },
+ {
+  "name": "Nasal_L",
+  "collections": [
+   "Skull_Face"
+  ],
+  "tris": 36216,
+  "mirror": false,
+  "mesh": "Nasal_L"
+ },
+ {
+  "name": "Nasal_R",
+  "collections": [
+   "Skull_Face"
+  ],
+  "tris": 30916,
+  "mirror": false,
+  "mesh": "Nasal_R"
+ },
+ {
+  "name": "Navicular_L",
+  "collections": [
+   "Foot_L"
+  ],
+  "tris": 28284,
+  "mirror": true,
+  "mesh": "Navicular"
+ },
+ {
+  "name": "Navicular_R",
+  "collections": [
+   "Foot_R"
+  ],
+  "tris": 28284,
+  "mirror": false,
+  "mesh": "Navicular"
+ },
+ {
+  "name": "Occipital",
+  "collections": [
+   "Skull_Cranium"
+  ],
+  "tris": 400000,
+  "mirror": false,
+  "mesh": "Occipital.001"
+ },
+ {
+  "name": "Palatine_L",
+  "collections": [
+   "Skull_Face"
+  ],
+  "tris": 122420,
+  "mirror": false,
+  "mesh": "Palatine_L"
+ },
+ {
+  "name": "Palatine_R",
+  "collections": [
+   "Skull_Face"
+  ],
+  "tris": 123408,
+  "mirror": false,
+  "mesh": "Palatine_R"
+ },
+ {
+  "name": "Parietal_L",
+  "collections": [
+   "Skull_Cranium"
+  ],
+  "tris": 399998,
+  "mirror": false,
+  "mesh": "Parietal_L.001"
+ },
+ {
+  "name": "Parietal_R",
+  "collections": [
+   "Skull_Cranium"
+  ],
+  "tris": 399998,
+  "mirror": false,
+  "mesh": "Parietal_R.001"
+ },
+ {
+  "name": "Patella_L",
+  "collections": [
+   "LowerBody"
+  ],
+  "tris": 57184,
+  "mirror": true,
+  "mesh": "Patella_R.001"
+ },
+ {
+  "name": "Patella_R",
+  "collections": [
+   "LowerBody"
+  ],
+  "tris": 57184,
+  "mirror": false,
+  "mesh": "Patella_R.001"
+ },
+ {
+  "name": "PP1_L",
+  "collections": [
+   "Foot_L"
+  ],
+  "tris": 79180,
+  "mirror": true,
+  "mesh": "PP1"
+ },
+ {
+  "name": "PP1_R",
+  "collections": [
+   "Foot_R"
+  ],
+  "tris": 79180,
+  "mirror": false,
+  "mesh": "PP1"
+ },
+ {
+  "name": "PP2_L",
+  "collections": [
+   "Foot_L"
+  ],
+  "tris": 36132,
+  "mirror": true,
+  "mesh": "PP2"
+ },
+ {
+  "name": "PP2_R",
+  "collections": [
+   "Foot_R"
+  ],
+  "tris": 36132,
+  "mirror": false,
+  "mesh": "PP2"
+ },
+ {
+  "name": "PP3_L",
+  "collections": [
+   "Foot_L"
+  ],
+  "tris": 32828,
+  "mirror": true,
+  "mesh": "PP3"
+ },
+ {
+  "name": "PP3_R",
+  "collections": [
+   "Foot_R"
+  ],
+  "tris": 32828,
+  "mirror": false,
+  "mesh": "PP3"
+ },
+ {
+  "name": "PP4_L",
+  "collections": [
+   "Foot_L"
+  ],
+  "tris": 30824,
+  "mirror": true,
+  "mesh": "PP4"
+ },
+ {
+  "name": "PP4_R",
+  "collections": [
+   "Foot_R"
+  ],
+  "tris": 30824,
+  "mirror": false,
+  "mesh": "PP4"
+ },
+ {
+  "name": "PP5_L",
+  "collections": [
+   "Foot_L"
+  ],
+  "tris": 31456,
+  "mirror": true,
+  "mesh": "PP5"
+ },
+ {
+  "name": "PP5_R",
+  "collections": [
+   "Foot_R"
+  ],
+  "tris": 31456,
+  "mirror": false,
+  "mesh": "PP5"
+ },
+ {
+  "name": "PubicSymphysis",
+  "collections": [
+   "LowerBody"
+  ],
+  "tris": 37984,
+  "mirror": false,
+  "mesh": "PubicSymphysis.001"
+ },
+ {
+  "name": "Radius_L",
+  "collections": [
+   "Arms"
+  ],
+  "tris": 199240,
+  "mirror": true,
+  "mesh": "Radius_R.001"
+ },
+ {
+  "name": "Radius_R",
+  "collections": [
+   "Arms"
+  ],
+  "tris": 199240,
+  "mirror": false,
+  "mesh": "Radius_R.001"
+ },
+ {
+  "name": "Rib10_L",
+  "collections": [
+   "Ribs"
+  ],
+  "tris": 111724,
+  "mirror": false,
+  "mesh": "Rib10_L"
+ },
+ {
+  "name": "Rib10_R",
+  "collections": [
+   "Ribs"
+  ],
+  "tris": 111628,
+  "mirror": false,
+  "mesh": "Rib10_R"
+ },
+ {
+  "name": "Rib11_L",
+  "collections": [
+   "Ribs"
+  ],
+  "tris": 81852,
+  "mirror": false,
+  "mesh": "Rib11_L"
+ },
+ {
+  "name": "Rib11_R",
+  "collections": [
+   "Ribs"
+  ],
+  "tris": 81824,
+  "mirror": false,
+  "mesh": "Rib11_R"
+ },
+ {
+  "name": "Rib12_L",
+  "collections": [
+   "Ribs"
+  ],
+  "tris": 47880,
+  "mirror": false,
+  "mesh": "Rib12_L"
+ },
+ {
+  "name": "Rib12_R",
+  "collections": [
+   "Ribs"
+  ],
+  "tris": 47880,
+  "mirror": false,
+  "mesh": "Rib12_R"
+ },
+ {
+  "name": "Rib1_L",
+  "collections": [
+   "Ribs"
+  ],
+  "tris": 58332,
+  "mirror": false,
+  "mesh": "Rib1_L"
+ },
+ {
+  "name": "Rib1_R",
+  "collections": [
+   "Ribs"
+  ],
+  "tris": 58332,
+  "mirror": false,
+  "mesh": "Rib1_R"
+ },
+ {
+  "name": "Rib2_L",
+  "collections": [
+   "Ribs"
+  ],
+  "tris": 102828,
+  "mirror": false,
+  "mesh": "Rib2_L"
+ },
+ {
+  "name": "Rib2_R",
+  "collections": [
+   "Ribs"
+  ],
+  "tris": 102844,
+  "mirror": false,
+  "mesh": "Rib2_R"
+ },
+ {
+  "name": "Rib3_L",
+  "collections": [
+   "Ribs"
+  ],
+  "tris": 123416,
+  "mirror": false,
+  "mesh": "Rib3_L"
+ },
+ {
+  "name": "Rib3_R",
+  "collections": [
+   "Ribs"
+  ],
+  "tris": 123248,
+  "mirror": false,
+  "mesh": "Rib3_R"
+ },
+ {
+  "name": "Rib4_L",
+  "collections": [
+   "Ribs"
+  ],
+  "tris": 147568,
+  "mirror": false,
+  "mesh": "Rib4_L"
+ },
+ {
+  "name": "Rib4_R",
+  "collections": [
+   "Ribs"
+  ],
+  "tris": 147272,
+  "mirror": false,
+  "mesh": "Rib4_R"
+ },
+ {
+  "name": "Rib5_L",
+  "collections": [
+   "Ribs"
+  ],
+  "tris": 164856,
+  "mirror": false,
+  "mesh": "Rib5_L"
+ },
+ {
+  "name": "Rib5_R",
+  "collections": [
+   "Ribs"
+  ],
+  "tris": 164952,
+  "mirror": false,
+  "mesh": "Rib5_R"
+ },
+ {
+  "name": "Rib6_L",
+  "collections": [
+   "Ribs"
+  ],
+  "tris": 174968,
+  "mirror": false,
+  "mesh": "Rib6_L"
+ },
+ {
+  "name": "Rib6_R",
+  "collections": [
+   "Ribs"
+  ],
+  "tris": 174580,
+  "mirror": false,
+  "mesh": "Rib6_R"
+ },
+ {
+  "name": "Rib7_L",
+  "collections": [
+   "Ribs"
+  ],
+  "tris": 171372,
+  "mirror": false,
+  "mesh": "Rib7_L"
+ },
+ {
+  "name": "Rib7_R",
+  "collections": [
+   "Ribs"
+  ],
+  "tris": 171480,
+  "mirror": false,
+  "mesh": "Rib7_R"
+ },
+ {
+  "name": "Rib8_L",
+  "collections": [
+   "Ribs"
+  ],
+  "tris": 140704,
+  "mirror": false,
+  "mesh": "Rib8_L"
+ },
+ {
+  "name": "Rib8_R",
+  "collections": [
+   "Ribs"
+  ],
+  "tris": 140768,
+  "mirror": false,
+  "mesh": "Rib8_R"
+ },
+ {
+  "name": "Rib9_L",
+  "collections": [
+   "Ribs"
+  ],
+  "tris": 127476,
+  "mirror": false,
+  "mesh": "Rib9_L"
+ },
+ {
+  "name": "Rib9_R",
+  "collections": [
+   "Ribs"
+  ],
+  "tris": 127524,
+  "mirror": false,
+  "mesh": "Rib9_R"
+ },
+ {
+  "name": "Sacrum",
+  "collections": [
+   "LowerBody"
+  ],
+  "tris": 499284,
+  "mirror": false,
+  "mesh": "Sacrum"
+ },
+ {
+  "name": "Scapula_L",
+  "collections": [
+   "ShoulderGirdle"
+  ],
+  "tris": 755252,
+  "mirror": false,
+  "mesh": "Scapula_L"
+ },
+ {
+  "name": "Scapula_R",
+  "collections": [
+   "ShoulderGirdle"
+  ],
+  "tris": 755288,
+  "mirror": false,
+  "mesh": "Scapula_R"
+ },
+ {
+  "name": "Sesamoid_lat_L",
+  "collections": [
+   "Foot_L"
+  ],
+  "tris": 13308,
+  "mirror": true,
+  "mesh": "Sesamoid_lat"
+ },
+ {
+  "name": "Sesamoid_lat_R",
+  "collections": [
+   "Foot_R"
+  ],
+  "tris": 13308,
+  "mirror": false,
+  "mesh": "Sesamoid_lat"
+ },
+ {
+  "name": "Sesamoid_med_L",
+  "collections": [
+   "Foot_L"
+  ],
+  "tris": 10396,
+  "mirror": true,
+  "mesh": "Sesamoid_med"
+ },
+ {
+  "name": "Sesamoid_med_R",
+  "collections": [
+   "Foot_R"
+  ],
+  "tris": 10396,
+  "mirror": false,
+  "mesh": "Sesamoid_med"
+ },
+ {
+  "name": "Sphenoid",
+  "collections": [
+   "Skull_Cranium"
+  ],
+  "tris": 400016,
+  "mirror": false,
+  "mesh": "Sphenoid.001"
+ },
+ {
+  "name": "Stapes_L",
+  "collections": [
+   "Skull_Ossicles"
+  ],
+  "tris": 10352,
+  "mirror": false,
+  "mesh": "Stapes_L"
+ },
+ {
+  "name": "Stapes_R",
+  "collections": [
+   "Skull_Ossicles"
+  ],
+  "tris": 10352,
+  "mirror": false,
+  "mesh": "Stapes_R"
+ },
+ {
+  "name": "SternumBody",
+  "collections": [
+   "Sternum"
+  ],
+  "tris": 202264,
+  "mirror": false,
+  "mesh": "SternumBody"
+ },
+ {
+  "name": "T1",
+  "collections": [
+   "Spine"
+  ],
+  "tris": 106964,
+  "mirror": false,
+  "mesh": "T1"
+ },
+ {
+  "name": "T10",
+  "collections": [
+   "Spine"
+  ],
+  "tris": 170056,
+  "mirror": false,
+  "mesh": "T10"
+ },
+ {
+  "name": "T11",
+  "collections": [
+   "Spine"
+  ],
+  "tris": 164624,
+  "mirror": false,
+  "mesh": "T11"
+ },
+ {
+  "name": "T12",
+  "collections": [
+   "Spine"
+  ],
+  "tris": 168592,
+  "mirror": false,
+  "mesh": "T12"
+ },
+ {
+  "name": "T2",
+  "collections": [
+   "Spine"
+  ],
+  "tris": 116412,
+  "mirror": false,
+  "mesh": "T2"
+ },
+ {
+  "name": "T3",
+  "collections": [
+   "Spine"
+  ],
+  "tris": 122184,
+  "mirror": false,
+  "mesh": "T3"
+ },
+ {
+  "name": "T4",
+  "collections": [
+   "Spine"
+  ],
+  "tris": 123432,
+  "mirror": false,
+  "mesh": "T4"
+ },
+ {
+  "name": "T5",
+  "collections": [
+   "Spine"
+  ],
+  "tris": 133284,
+  "mirror": false,
+  "mesh": "T5"
+ },
+ {
+  "name": "T6",
+  "collections": [
+   "Spine"
+  ],
+  "tris": 137072,
+  "mirror": false,
+  "mesh": "T6"
+ },
+ {
+  "name": "T7",
+  "collections": [
+   "Spine"
+  ],
+  "tris": 147548,
+  "mirror": false,
+  "mesh": "T7"
+ },
+ {
+  "name": "T8",
+  "collections": [
+   "Spine"
+  ],
+  "tris": 146416,
+  "mirror": false,
+  "mesh": "T8"
+ },
+ {
+  "name": "T9",
+  "collections": [
+   "Spine"
+  ],
+  "tris": 156132,
+  "mirror": false,
+  "mesh": "T9"
+ },
+ {
+  "name": "Talus_L",
+  "collections": [
+   "Foot_L"
+  ],
+  "tris": 70636,
+  "mirror": true,
+  "mesh": "Talus"
+ },
+ {
+  "name": "Talus_R",
+  "collections": [
+   "Foot_R"
+  ],
+  "tris": 70636,
+  "mirror": false,
+  "mesh": "Talus"
+ },
+ {
+  "name": "Temporal_L",
+  "collections": [
+   "Skull_Cranium"
+  ],
+  "tris": 400002,
+  "mirror": false,
+  "mesh": "Temporal_L.001"
+ },
+ {
+  "name": "Temporal_R",
+  "collections": [
+   "Skull_Cranium"
+  ],
+  "tris": 400002,
+  "mirror": false,
+  "mesh": "Temporal_R.001"
+ },
+ {
+  "name": "Tibia_L",
+  "collections": [
+   "LowerBody"
+  ],
+  "tris": 307568,
+  "mirror": true,
+  "mesh": "Tibia_R"
+ },
+ {
+  "name": "Tibia_R",
+  "collections": [
+   "LowerBody"
+  ],
+  "tris": 307568,
+  "mirror": false,
+  "mesh": "Tibia_R"
+ },
+ {
+  "name": "Tooth_11",
+  "collections": [
+   "Skull_Teeth"
+  ],
+  "tris": 20220,
+  "mirror": false,
+  "mesh": "Tooth_11"
+ },
+ {
+  "name": "Tooth_12",
+  "collections": [
+   "Skull_Teeth"
+  ],
+  "tris": 18456,
+  "mirror": false,
+  "mesh": "Tooth_12"
+ },
+ {
+  "name": "Tooth_13",
+  "collections": [
+   "Skull_Teeth"
+  ],
+  "tris": 21628,
+  "mirror": false,
+  "mesh": "Tooth_13"
+ },
+ {
+  "name": "Tooth_14",
+  "collections": [
+   "Skull_Teeth"
+  ],
+  "tris": 22932,
+  "mirror": false,
+  "mesh": "Tooth_14"
+ },
+ {
+  "name": "Tooth_15",
+  "collections": [
+   "Skull_Teeth"
+  ],
+  "tris": 22444,
+  "mirror": false,
+  "mesh": "Tooth_15"
+ },
+ {
+  "name": "Tooth_16",
+  "collections": [
+   "Skull_Teeth"
+  ],
+  "tris": 33252,
+  "mirror": false,
+  "mesh": "Tooth_16"
+ },
+ {
+  "name": "Tooth_17",
+  "collections": [
+   "Skull_Teeth"
+  ],
+  "tris": 27848,
+  "mirror": false,
+  "mesh": "Tooth_17"
+ },
+ {
+  "name": "Tooth_21",
+  "collections": [
+   "Skull_Teeth"
+  ],
+  "tris": 20196,
+  "mirror": false,
+  "mesh": "Tooth_21"
+ },
+ {
+  "name": "Tooth_22",
+  "collections": [
+   "Skull_Teeth"
+  ],
+  "tris": 18708,
+  "mirror": false,
+  "mesh": "Tooth_22"
+ },
+ {
+  "name": "Tooth_23",
+  "collections": [
+   "Skull_Teeth"
+  ],
+  "tris": 21604,
+  "mirror": false,
+  "mesh": "Tooth_23"
+ },
+ {
+  "name": "Tooth_24",
+  "collections": [
+   "Skull_Teeth"
+  ],
+  "tris": 22912,
+  "mirror": false,
+  "mesh": "Tooth_24"
+ },
+ {
+  "name": "Tooth_25",
+  "collections": [
+   "Skull_Teeth"
+  ],
+  "tris": 22408,
+  "mirror": false,
+  "mesh": "Tooth_25"
+ },
+ {
+  "name": "Tooth_26",
+  "collections": [
+   "Skull_Teeth"
+  ],
+  "tris": 33172,
+  "mirror": false,
+  "mesh": "Tooth_26"
+ },
+ {
+  "name": "Tooth_27",
+  "collections": [
+   "Skull_Teeth"
+  ],
+  "tris": 27852,
+  "mirror": false,
+  "mesh": "Tooth_27"
+ },
+ {
+  "name": "Tooth_31",
+  "collections": [
+   "Skull_Teeth"
+  ],
+  "tris": 13440,
+  "mirror": false,
+  "mesh": "Tooth_31"
+ },
+ {
+  "name": "Tooth_32",
+  "collections": [
+   "Skull_Teeth"
+  ],
+  "tris": 15104,
+  "mirror": false,
+  "mesh": "Tooth_32"
+ },
+ {
+  "name": "Tooth_33",
+  "collections": [
+   "Skull_Teeth"
+  ],
+  "tris": 19728,
+  "mirror": false,
+  "mesh": "Tooth_33"
+ },
+ {
+  "name": "Tooth_34",
+  "collections": [
+   "Skull_Teeth"
+  ],
+  "tris": 20340,
+  "mirror": false,
+  "mesh": "Tooth_34"
+ },
+ {
+  "name": "Tooth_35",
+  "collections": [
+   "Skull_Teeth"
+  ],
+  "tris": 19444,
+  "mirror": false,
+  "mesh": "Tooth_35"
+ },
+ {
+  "name": "Tooth_36",
+  "collections": [
+   "Skull_Teeth"
+  ],
+  "tris": 31656,
+  "mirror": false,
+  "mesh": "Tooth_36"
+ },
+ {
+  "name": "Tooth_37",
+  "collections": [
+   "Skull_Teeth"
+  ],
+  "tris": 29928,
+  "mirror": false,
+  "mesh": "Tooth_37"
+ },
+ {
+  "name": "Tooth_41",
+  "collections": [
+   "Skull_Teeth"
+  ],
+  "tris": 13436,
+  "mirror": false,
+  "mesh": "Tooth_41"
+ },
+ {
+  "name": "Tooth_42",
+  "collections": [
+   "Skull_Teeth"
+  ],
+  "tris": 15088,
+  "mirror": false,
+  "mesh": "Tooth_42"
+ },
+ {
+  "name": "Tooth_43",
+  "collections": [
+   "Skull_Teeth"
+  ],
+  "tris": 19744,
+  "mirror": false,
+  "mesh": "Tooth_43"
+ },
+ {
+  "name": "Tooth_44",
+  "collections": [
+   "Skull_Teeth"
+  ],
+  "tris": 20372,
+  "mirror": false,
+  "mesh": "Tooth_44"
+ },
+ {
+  "name": "Tooth_45",
+  "collections": [
+   "Skull_Teeth"
+  ],
+  "tris": 19484,
+  "mirror": false,
+  "mesh": "Tooth_45"
+ },
+ {
+  "name": "Tooth_46",
+  "collections": [
+   "Skull_Teeth"
+  ],
+  "tris": 31912,
+  "mirror": false,
+  "mesh": "Tooth_46"
+ },
+ {
+  "name": "Tooth_47",
+  "collections": [
+   "Skull_Teeth"
+  ],
+  "tris": 29912,
+  "mirror": false,
+  "mesh": "Tooth_47"
+ },
+ {
+  "name": "Ulna_L",
+  "collections": [
+   "Arms"
+  ],
+  "tris": 203092,
+  "mirror": true,
+  "mesh": "Ulna_R.001"
+ },
+ {
+  "name": "Ulna_R",
+  "collections": [
+   "Arms"
+  ],
+  "tris": 203092,
+  "mirror": false,
+  "mesh": "Ulna_R.001"
+ },
+ {
+  "name": "Vomer",
+  "collections": [
+   "Skull_Face"
+  ],
+  "tris": 92388,
+  "mirror": false,
+  "mesh": "Vomer"
+ },
+ {
+  "name": "Xiphoid",
+  "collections": [
+   "Sternum"
+  ],
+  "tris": 56124,
+  "mirror": false,
+  "mesh": "Xiphoid"
+ },
+ {
+  "name": "Zygomatic_L",
+  "collections": [
+   "Skull_Face"
+  ],
+  "tris": 150412,
+  "mirror": false,
+  "mesh": "Zygomatic_L"
+ },
+ {
+  "name": "Zygomatic_R",
+  "collections": [
+   "Skull_Face"
+  ],
+  "tris": 154940,
+  "mirror": false,
+  "mesh": "Zygomatic_R"
+ }
+]

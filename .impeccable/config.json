@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "research/a3/poc/index.html"
+        ],
+        "createdAt": "2026-12-03T01:34:04.714Z",
+        "reason": "Claude: throwaway research proof-of-concept page written by a research subagent to test picking/loading, not the product UI; real UI will get a design pass"
+      }
+    ]
+  }
+}

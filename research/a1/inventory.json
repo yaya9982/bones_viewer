@@ -1,0 +1,835 @@
+{
+ "Arms": {
+  "meshes": 6,
+  "tris": 1761176,
+  "children": [],
+  "sample": [
+   [
+    "Humerus_R",
+    "ArmRig_R",
+    "BONE",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0000003576278687
+    ]
+   ],
+   [
+    "Humerus_L",
+    "ArmRig_L",
+    "BONE",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0000003576278687
+    ]
+   ],
+   [
+    "Ulna_R",
+    "ArmRig_R",
+    "BONE",
+    [],
+    [
+     1.0000001192092896,
+     1.0000001192092896,
+     1.0000003576278687
+    ]
+   ]
+  ]
+ },
+ "Cartilage": {
+  "meshes": 16,
+  "tris": 1983764,
+  "children": [],
+  "sample": [
+   [
+    "CC1_L",
+    null,
+    "OBJECT",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   [
+    "CC1_R",
+    null,
+    "OBJECT",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   [
+    "CC2_L",
+    null,
+    "OBJECT",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ]
+  ]
+ },
+ "Discs": {
+  "meshes": 17,
+  "tris": 923576,
+  "children": [],
+  "sample": [
+   [
+    "Disc_C2",
+    null,
+    "OBJECT",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   [
+    "Disc_C3",
+    null,
+    "OBJECT",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   [
+    "Disc_C4",
+    null,
+    "OBJECT",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ]
+  ]
+ },
+ "Foot_L": {
+  "meshes": 28,
+  "tris": 1191672,
+  "children": [],
+  "sample": [
+   [
+    "Calcaneus_L",
+    "FootRig_L",
+    "BONE",
+    [],
+    [
+     0.9999999403953552,
+     1.0,
+     0.9999999403953552
+    ]
+   ],
+   [
+    "Talus_L",
+    "FootRig_L",
+    "BONE",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   [
+    "Navicular_L",
+    "FootRig_L",
+    "BONE",
+    [],
+    [
+     0.9999999403953552,
+     1.0,
+     0.9999999403953552
+    ]
+   ]
+  ]
+ },
+ "Foot_R": {
+  "meshes": 28,
+  "tris": 1191672,
+  "children": [],
+  "sample": [
+   [
+    "Calcaneus_R",
+    "FootRig_R",
+    "BONE",
+    [],
+    [
+     0.9999999403953552,
+     1.0,
+     0.9999999403953552
+    ]
+   ],
+   [
+    "Talus_R",
+    "FootRig_R",
+    "BONE",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   [
+    "Navicular_R",
+    "FootRig_R",
+    "BONE",
+    [],
+    [
+     0.9999999403953552,
+     1.0,
+     0.9999999403953552
+    ]
+   ]
+  ]
+ },
+ "Hand_L": {
+  "meshes": 30,
+  "tris": 899700,
+  "children": [],
+  "sample": [
+   [
+    "Hand_MC1_L",
+    "HandRig_L",
+    "BONE",
+    [],
+    [
+     0.9999998807907104,
+     0.9999996423721313,
+     0.9999996423721313
+    ]
+   ],
+   [
+    "Hand_PP1_L",
+    "HandRig_L",
+    "BONE",
+    [],
+    [
+     0.9999997615814209,
+     0.9999997019767761,
+     1.0000001192092896
+    ]
+   ],
+   [
+    "Hand_DP1_L",
+    "HandRig_L",
+    "BONE",
+    [],
+    [
+     0.9999995827674866,
+     0.9999995231628418,
+     0.9999993443489075
+    ]
+   ]
+  ]
+ },
+ "Hand_R": {
+  "meshes": 30,
+  "tris": 899700,
+  "children": [],
+  "sample": [
+   [
+    "Hand_MC1_R",
+    "HandRig_R",
+    "BONE",
+    [],
+    [
+     0.9999998807907104,
+     0.9999996423721313,
+     0.9999996423721313
+    ]
+   ],
+   [
+    "Hand_PP1_R",
+    "HandRig_R",
+    "BONE",
+    [],
+    [
+     0.9999997615814209,
+     0.9999997019767761,
+     1.0000001192092896
+    ]
+   ],
+   [
+    "Hand_DP1_R",
+    "HandRig_R",
+    "BONE",
+    [],
+    [
+     0.9999995827674866,
+     0.9999995231628418,
+     0.9999993443489075
+    ]
+   ]
+  ]
+ },
+ "LowerBody": {
+  "meshes": 25,
+  "tris": 4476880,
+  "children": [],
+  "sample": [
+   [
+    "L1",
+    null,
+    "OBJECT",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   [
+    "L2",
+    null,
+    "OBJECT",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   [
+    "L3",
+    null,
+    "OBJECT",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ]
+  ]
+ },
+ "Ribs": {
+  "meshes": 24,
+  "tris": 2905308,
+  "children": [],
+  "sample": [
+   [
+    "Rib10_L",
+    null,
+    "OBJECT",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   [
+    "Rib10_R",
+    null,
+    "OBJECT",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   [
+    "Rib11_L",
+    null,
+    "OBJECT",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ]
+  ]
+ },
+ "ShoulderGirdle": {
+  "meshes": 4,
+  "tris": 1802820,
+  "children": [],
+  "sample": [
+   [
+    "Clavicle_L",
+    null,
+    "OBJECT",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   [
+    "Clavicle_R",
+    null,
+    "OBJECT",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   [
+    "Scapula_L",
+    null,
+    "OBJECT",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ]
+  ]
+ },
+ "Skull": {
+  "meshes": 0,
+  "tris": 0,
+  "children": [
+   "Skull_Cranium",
+   "Skull_Face",
+   "Skull_Jaw",
+   "Skull_Teeth",
+   "Skull_Ossicles",
+   "Skull_HyoidBone"
+  ],
+  "sample": []
+ },
+ "Skull_Cranium": {
+  "meshes": 8,
+  "tris": 3124144,
+  "children": [],
+  "sample": [
+   [
+    "Ethmoid",
+    "SkullRig",
+    "BONE",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   [
+    "Frontal",
+    "SkullRig",
+    "BONE",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   [
+    "Parietal_L",
+    "SkullRig",
+    "BONE",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ]
+  ]
+ },
+ "Skull_Face": {
+  "meshes": 13,
+  "tris": 1670678,
+  "children": [],
+  "sample": [
+   [
+    "InfConcha_L",
+    "SkullRig",
+    "BONE",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   [
+    "InfConcha_R",
+    "SkullRig",
+    "BONE",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   [
+    "Lacrimal_L",
+    "SkullRig",
+    "BONE",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ]
+  ]
+ },
+ "Skull_HyoidBone": {
+  "meshes": 1,
+  "tris": 66252,
+  "children": [],
+  "sample": [
+   [
+    "Hyoid",
+    "SkullRig",
+    "BONE",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ]
+  ]
+ },
+ "Skull_Jaw": {
+  "meshes": 1,
+  "tris": 399998,
+  "children": [],
+  "sample": [
+   [
+    "Mandible",
+    "SkullRig",
+    "BONE",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ]
+  ]
+ },
+ "Skull_Ossicles": {
+  "meshes": 6,
+  "tris": 168888,
+  "children": [],
+  "sample": [
+   [
+    "Malleus_L",
+    "SkullRig",
+    "BONE",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   [
+    "Malleus_R",
+    "SkullRig",
+    "BONE",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   [
+    "Incus_L",
+    "SkullRig",
+    "BONE",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ]
+  ]
+ },
+ "Skull_Teeth": {
+  "meshes": 28,
+  "tris": 633220,
+  "children": [],
+  "sample": [
+   [
+    "Tooth_11",
+    "SkullRig",
+    "BONE",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   [
+    "Tooth_12",
+    "SkullRig",
+    "BONE",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   [
+    "Tooth_13",
+    "SkullRig",
+    "BONE",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ]
+  ]
+ },
+ "Spine": {
+  "meshes": 19,
+  "tris": 2434996,
+  "children": [],
+  "sample": [
+   [
+    "C1",
+    "SkullRig",
+    "BONE",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   [
+    "C2",
+    null,
+    "OBJECT",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   [
+    "C3",
+    null,
+    "OBJECT",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ]
+  ]
+ },
+ "Sternum": {
+  "meshes": 3,
+  "tris": 379836,
+  "children": [],
+  "sample": [
+   [
+    "Xiphoid",
+    null,
+    "OBJECT",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   [
+    "Manubrium",
+    null,
+    "OBJECT",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   [
+    "SternumBody",
+    null,
+    "OBJECT",
+    [],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ]
+  ]
+ },
+ "Torso": {
+  "meshes": 0,
+  "tris": 0,
+  "children": [
+   "Sternum",
+   "Spine",
+   "Cartilage",
+   "ShoulderGirdle",
+   "Discs",
+   "Ribs"
+  ],
+  "sample": []
+ },
+ "_total_mesh_objects": 287,
+ "_armatures": [
+  "ArmRig_L",
+  "ArmRig_R",
+  "FootRig_L",
+  "FootRig_R",
+  "HandRig_L",
+  "HandRig_R",
+  "LegRig_L",
+  "LegRig_R",
+  "SkullRig"
+ ],
+ "_unique_meshdata": 222,
+ "_gltf_props": [
+  "check_existing",
+  "collection",
+  "collection_center_mode",
+  "collection_center_object",
+  "export_action_filter",
+  "export_active_vertex_color_when_no_material",
+  "export_all_influences",
+  "export_all_vertex_colors",
+  "export_anim_scene_split_object",
+  "export_anim_single_armature",
+  "export_anim_slide_to_zero",
+  "export_animation_mode",
+  "export_animations",
+  "export_apply",
+  "export_armature_object_remove",
+  "export_attributes",
+  "export_bake_animation",
+  "export_cameras",
+  "export_compressed_images_fallback",
+  "export_compressed_images_type",
+  "export_convert_animation_pointer",
+  "export_copyright",
+  "export_current_frame",
+  "export_def_bones",
+  "export_draco_color_quantization",
+  "export_draco_generic_quantization",
+  "export_draco_mesh_compression_enable",
+  "export_draco_mesh_compression_level",
+  "export_draco_normal_quantization",
+  "export_draco_position_quantization",
+  "export_draco_texcoord_quantization",
+  "export_extra_animations",
+  "export_extras",
+  "export_force_sampling",
+  "export_format",
+  "export_frame_range",
+  "export_frame_step",
+  "export_gltfpack_kn",
+  "export_gltfpack_noq",
+  "export_gltfpack_sa",
+  "export_gltfpack_si",
+  "export_gltfpack_slb",
+  "export_gltfpack_tc",
+  "export_gltfpack_tq",
+  "export_gltfpack_vc",
+  "export_gltfpack_vn",
+  "export_gltfpack_vp",
+  "export_gltfpack_vpi",
+  "export_gltfpack_vt",
+  "export_gn_mesh",
+  "export_gpu_instances",
+  "export_hierarchy_flatten_bones",
+  "export_hierarchy_flatten_objs",
+  "export_hierarchy_full_collections",
+  "export_image_add_compressed_images",
+  "export_image_format",
+  "export_image_quality",
+  "export_import_convert_lighting_mode",
+  "export_influence_nb",
+  "export_jpeg_quality",
+  "export_keep_originals",
+  "export_ktx_zstd_level",
+  "export_leaf_bone",
+  "export_lights",
+  "export_loglevel",
+  "export_materials",
+  "export_merge_animation",
+  "export_meshopt_compression_enable",
+  "export_meshopt_extension",
+  "export_morph",
+  "export_morph_animation",
+  "export_morph_normal",
+  "export_morph_reset_sk_data",
+  "export_morph_tangent",
+  "export_negative_frame",
+  "export_nla_strips",
+  "export_nla_strips_merged_animation_name",
+  "export_normals",
+  "export_optimize_animation_keep_anim_armature",
+  "export_optimize_animation_keep_anim_object",
+  "export_optimize_animation_size",
+  "export_optimize_disable_viewport",
+  "export_original_specular",
+  "export_pointclouds",
+  "export_pointer_animation",
+  "export_reset_pose_bones",
+  "export_rest_position_armature",
+  "export_sampling_interpolation_fallback",
+  "export_shared_accessors",
+  "export_skins",
+  "export_tangents",
+  "export_texcoords",
+  "export_texture_dir",
+  "export_try_omit_sparse_sk",
+  "export_try_sparse_sk",
+  "export_unused_images",
+  "export_unused_textures",
+  "export_use_gltfpack",
+  "export_use_ktx_compression",
+  "export_vertex_color",
+  "export_vertex_color_name",
+  "export_yup",
+  "filepath",
+  "filter_glob",
+  "gltf_export_id",
+  "rna_type",
+  "ui_tab",
+  "use_active_collection",
+  "use_active_collection_with_nested",
+  "use_active_scene",
+  "use_mesh_edges",
+  "use_mesh_vertices",
+  "use_renderable",
+  "use_selection",
+  "use_visible",
+  "will_save_settings"
+ ]
+}

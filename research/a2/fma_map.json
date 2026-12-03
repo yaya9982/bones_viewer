@@ -1,0 +1,1201 @@
+{
+ "C1": {
+  "bp3d_name": "atlas",
+  "fma": "FMA12519",
+  "generic_fma": "FMA12519"
+ },
+ "C2": {
+  "bp3d_name": "axis",
+  "fma": "FMA12520",
+  "generic_fma": "FMA12520"
+ },
+ "C3": {
+  "bp3d_name": "third cervical vertebra",
+  "fma": "FMA12521",
+  "generic_fma": "FMA12521"
+ },
+ "C4": {
+  "bp3d_name": "fourth cervical vertebra",
+  "fma": "FMA12522",
+  "generic_fma": "FMA12522"
+ },
+ "C5": {
+  "bp3d_name": "fifth cervical vertebra",
+  "fma": "FMA12523",
+  "generic_fma": "FMA12523"
+ },
+ "C6": {
+  "bp3d_name": "sixth cervical vertebra",
+  "fma": "FMA12524",
+  "generic_fma": "FMA12524"
+ },
+ "C7": {
+  "bp3d_name": "seventh cervical vertebra",
+  "fma": "FMA12525",
+  "generic_fma": "FMA12525"
+ },
+ "Calcaneus_L": {
+  "bp3d_name": "left calcaneus",
+  "fma": "FMA24498",
+  "generic_fma": "FMA24496"
+ },
+ "Calcaneus_R": {
+  "bp3d_name": "right calcaneus",
+  "fma": "FMA24497",
+  "generic_fma": "FMA24496"
+ },
+ "CC1_L": null,
+ "CC1_R": null,
+ "CC2_L": null,
+ "CC2_R": null,
+ "CC3_L": null,
+ "CC3_R": null,
+ "CC4_L": null,
+ "CC4_R": null,
+ "CC5_L": null,
+ "CC5_R": null,
+ "CC6_L": null,
+ "CC6_R": null,
+ "CC7_L": null,
+ "CC7_R": null,
+ "CC8_10_L": null,
+ "CC8_10_R": null,
+ "Clavicle_L": {
+  "bp3d_name": "left clavicle",
+  "fma": "FMA13323",
+  "generic_fma": "FMA13321"
+ },
+ "Clavicle_R": {
+  "bp3d_name": "right clavicle",
+  "fma": "FMA13322",
+  "generic_fma": "FMA13321"
+ },
+ "Coccyx": null,
+ "Cuboid_L": {
+  "bp3d_name": "left cuboid bone",
+  "fma": "FMA24529",
+  "generic_fma": "FMA24527"
+ },
+ "Cuboid_R": {
+  "bp3d_name": "right cuboid bone",
+  "fma": "FMA24528",
+  "generic_fma": "FMA24527"
+ },
+ "Disc_C2": null,
+ "Disc_C3": null,
+ "Disc_C4": null,
+ "Disc_C5": null,
+ "Disc_C6": null,
+ "Disc_C7": null,
+ "Disc_L1": null,
+ "Disc_L2": null,
+ "Disc_L3": null,
+ "Disc_L4": null,
+ "Disc_L5": null,
+ "Disc_SacroCoccygeal": null,
+ "Disc_T1": null,
+ "Disc_T10": null,
+ "Disc_T11": null,
+ "Disc_T12": null,
+ "Disc_T2": null,
+ "Disc_T3": null,
+ "Disc_T4": null,
+ "Disc_T5": null,
+ "Disc_T6": null,
+ "Disc_T7": null,
+ "Disc_T8": null,
+ "Disc_T9": null,
+ "DP1_L": {
+  "bp3d_name": "distal phalanx of left big toe",
+  "fma": "FMA32651",
+  "generic_fma": "FMA32627"
+ },
+ "DP1_R": {
+  "bp3d_name": "distal phalanx of right big toe",
+  "fma": "FMA32650",
+  "generic_fma": "FMA32627"
+ },
+ "DP2_L": {
+  "bp3d_name": "distal phalanx of left second toe",
+  "fma": "FMA32653",
+  "generic_fma": "FMA32628"
+ },
+ "DP2_R": {
+  "bp3d_name": "distal phalanx of right second toe",
+  "fma": "FMA32652",
+  "generic_fma": "FMA32628"
+ },
+ "DP3_L": {
+  "bp3d_name": "distal phalanx of left third toe",
+  "fma": "FMA32655",
+  "generic_fma": "FMA32629"
+ },
+ "DP3_R": {
+  "bp3d_name": "distal phalanx of right third toe",
+  "fma": "FMA32654",
+  "generic_fma": "FMA32629"
+ },
+ "DP4_L": {
+  "bp3d_name": "distal phalanx of left fourth toe",
+  "fma": "FMA32657",
+  "generic_fma": "FMA32630"
+ },
+ "DP4_R": {
+  "bp3d_name": "distal phalanx of right fourth toe",
+  "fma": "FMA32656",
+  "generic_fma": "FMA32630"
+ },
+ "DP5_L": {
+  "bp3d_name": "distal phalanx of left little toe",
+  "fma": "FMA32659",
+  "generic_fma": "FMA32631"
+ },
+ "DP5_R": {
+  "bp3d_name": "distal phalanx of right little toe",
+  "fma": "FMA32658",
+  "generic_fma": "FMA32631"
+ },
+ "Ethmoid": {
+  "bp3d_name": "ethmoid",
+  "fma": "FMA52740",
+  "generic_fma": "FMA52740"
+ },
+ "Femur_L": {
+  "bp3d_name": "left femur",
+  "fma": "FMA24475",
+  "generic_fma": "FMA9611"
+ },
+ "Femur_R": {
+  "bp3d_name": "right femur",
+  "fma": "FMA24474",
+  "generic_fma": "FMA9611"
+ },
+ "Fibula_L": {
+  "bp3d_name": "left fibula",
+  "fma": "FMA24481",
+  "generic_fma": "FMA24479"
+ },
+ "Fibula_R": {
+  "bp3d_name": "right fibula",
+  "fma": "FMA24480",
+  "generic_fma": "FMA24479"
+ },
+ "Frontal": {
+  "bp3d_name": "frontal bone",
+  "fma": "FMA52734",
+  "generic_fma": "FMA52734"
+ },
+ "Hand_Capitate_L": {
+  "bp3d_name": "left capitate",
+  "fma": "FMA24447",
+  "generic_fma": "FMA23727"
+ },
+ "Hand_Capitate_R": {
+  "bp3d_name": "right capitate",
+  "fma": "FMA24446",
+  "generic_fma": "FMA23727"
+ },
+ "Hand_DP1_L": {
+  "bp3d_name": "distal phalanx of left thumb",
+  "fma": "FMA23951",
+  "generic_fma": "FMA23945"
+ },
+ "Hand_DP1_R": {
+  "bp3d_name": "distal phalanx of right thumb",
+  "fma": "FMA24459",
+  "generic_fma": "FMA23945"
+ },
+ "Hand_DP2_L": {
+  "bp3d_name": "distal phalanx of left index finger",
+  "fma": "FMA23953",
+  "generic_fma": "FMA23946"
+ },
+ "Hand_DP2_R": {
+  "bp3d_name": "distal phalanx of right index finger",
+  "fma": "FMA24460",
+  "generic_fma": "FMA23946"
+ },
+ "Hand_DP3_L": {
+  "bp3d_name": "distal phalanx of left middle finger",
+  "fma": "FMA23955",
+  "generic_fma": "FMA23947"
+ },
+ "Hand_DP3_R": {
+  "bp3d_name": "distal phalanx of right middle finger",
+  "fma": "FMA24461",
+  "generic_fma": "FMA23947"
+ },
+ "Hand_DP4_L": {
+  "bp3d_name": "distal phalanx of left ring finger",
+  "fma": "FMA23957",
+  "generic_fma": "FMA23948"
+ },
+ "Hand_DP4_R": {
+  "bp3d_name": "distal phalanx of right ring finger",
+  "fma": "FMA24462",
+  "generic_fma": "FMA23948"
+ },
+ "Hand_DP5_L": {
+  "bp3d_name": "distal phalanx of left little finger",
+  "fma": "FMA23959",
+  "generic_fma": "FMA23949"
+ },
+ "Hand_DP5_R": {
+  "bp3d_name": "distal phalanx of right little finger",
+  "fma": "FMA24463",
+  "generic_fma": "FMA23949"
+ },
+ "Hand_Hamate_L": {
+  "bp3d_name": "left hamate",
+  "fma": "FMA24449",
+  "generic_fma": "FMA23730"
+ },
+ "Hand_Hamate_R": {
+  "bp3d_name": "right hamate",
+  "fma": "FMA24448",
+  "generic_fma": "FMA23730"
+ },
+ "Hand_Lunate_L": {
+  "bp3d_name": "left lunate",
+  "fma": "FMA24438",
+  "generic_fma": "FMA23712"
+ },
+ "Hand_Lunate_R": {
+  "bp3d_name": "right lunate",
+  "fma": "FMA24437",
+  "generic_fma": "FMA23712"
+ },
+ "Hand_MC1_L": {
+  "bp3d_name": "left first metacarpal bone",
+  "fma": "FMA24465",
+  "generic_fma": "FMA23899"
+ },
+ "Hand_MC1_R": {
+  "bp3d_name": "right first metacarpal bone",
+  "fma": "FMA24464",
+  "generic_fma": "FMA23899"
+ },
+ "Hand_MC2_L": {
+  "bp3d_name": "left second metacarpal bone",
+  "fma": "FMA24467",
+  "generic_fma": "FMA23900"
+ },
+ "Hand_MC2_R": {
+  "bp3d_name": "right second metacarpal bone",
+  "fma": "FMA24466",
+  "generic_fma": "FMA23900"
+ },
+ "Hand_MC3_L": {
+  "bp3d_name": "left third metacarpal bone",
+  "fma": "FMA24469",
+  "generic_fma": "FMA23901"
+ },
+ "Hand_MC3_R": {
+  "bp3d_name": "right third metacarpal bone",
+  "fma": "FMA24468",
+  "generic_fma": "FMA23901"
+ },
+ "Hand_MC4_L": {
+  "bp3d_name": "left fourth metacarpal bone",
+  "fma": "FMA24471",
+  "generic_fma": "FMA23902"
+ },
+ "Hand_MC4_R": {
+  "bp3d_name": "right fourth metacarpal bone",
+  "fma": "FMA24470",
+  "generic_fma": "FMA23902"
+ },
+ "Hand_MC5_L": {
+  "bp3d_name": "left fifth metacarpal bone",
+  "fma": "FMA24473",
+  "generic_fma": "FMA23903"
+ },
+ "Hand_MC5_R": {
+  "bp3d_name": "right fifth metacarpal bone",
+  "fma": "FMA24472",
+  "generic_fma": "FMA23903"
+ },
+ "Hand_MP2_L": {
+  "bp3d_name": "middle phalanx of left index finger",
+  "fma": "FMA23938",
+  "generic_fma": "FMA23933"
+ },
+ "Hand_MP2_R": {
+  "bp3d_name": "middle phalanx of right index finger",
+  "fma": "FMA24455",
+  "generic_fma": "FMA23933"
+ },
+ "Hand_MP3_L": {
+  "bp3d_name": "middle phalanx of left middle finger",
+  "fma": "FMA23940",
+  "generic_fma": "FMA23934"
+ },
+ "Hand_MP3_R": {
+  "bp3d_name": "middle phalanx of right middle finger",
+  "fma": "FMA24456",
+  "generic_fma": "FMA23934"
+ },
+ "Hand_MP4_L": {
+  "bp3d_name": "middle phalanx of left ring finger",
+  "fma": "FMA23942",
+  "generic_fma": "FMA23935"
+ },
+ "Hand_MP4_R": {
+  "bp3d_name": "middle phalanx of right ring finger",
+  "fma": "FMA24457",
+  "generic_fma": "FMA23935"
+ },
+ "Hand_MP5_L": {
+  "bp3d_name": "middle phalanx of left little finger",
+  "fma": "FMA23944",
+  "generic_fma": "FMA23936"
+ },
+ "Hand_MP5_R": {
+  "bp3d_name": "middle phalanx of right little finger",
+  "fma": "FMA24458",
+  "generic_fma": "FMA23936"
+ },
+ "Hand_Pisiform_L": {
+  "bp3d_name": "left pisiform",
+  "fma": "FMA24442",
+  "generic_fma": "FMA23718"
+ },
+ "Hand_Pisiform_R": {
+  "bp3d_name": "right pisiform",
+  "fma": "FMA24441",
+  "generic_fma": "FMA23718"
+ },
+ "Hand_PP1_L": {
+  "bp3d_name": "proximal phalanx of left thumb",
+  "fma": "FMA65470",
+  "generic_fma": "FMA23918"
+ },
+ "Hand_PP1_R": {
+  "bp3d_name": "proximal phalanx of right thumb",
+  "fma": "FMA24450",
+  "generic_fma": "FMA23918"
+ },
+ "Hand_PP2_L": {
+  "bp3d_name": "proximal phalanx of left index finger",
+  "fma": "FMA71915",
+  "generic_fma": "FMA23919"
+ },
+ "Hand_PP2_R": {
+  "bp3d_name": "proximal phalanx of right index finger",
+  "fma": "FMA24451",
+  "generic_fma": "FMA23919"
+ },
+ "Hand_PP3_L": {
+  "bp3d_name": "proximal phalanx of left middle finger",
+  "fma": "FMA71908",
+  "generic_fma": "FMA23920"
+ },
+ "Hand_PP3_R": {
+  "bp3d_name": "proximal phalanx of right middle finger",
+  "fma": "FMA24452",
+  "generic_fma": "FMA23920"
+ },
+ "Hand_PP4_L": {
+  "bp3d_name": "proximal phalanx of left ring finger",
+  "fma": "FMA71916",
+  "generic_fma": "FMA23921"
+ },
+ "Hand_PP4_R": {
+  "bp3d_name": "proximal phalanx of right ring finger",
+  "fma": "FMA24453",
+  "generic_fma": "FMA23921"
+ },
+ "Hand_PP5_L": {
+  "bp3d_name": "proximal phalanx of left little finger",
+  "fma": "FMA66791",
+  "generic_fma": "FMA23922"
+ },
+ "Hand_PP5_R": {
+  "bp3d_name": "proximal phalanx of right little finger",
+  "fma": "FMA24454",
+  "generic_fma": "FMA23922"
+ },
+ "Hand_Scaphoid_L": {
+  "bp3d_name": "left scaphoid",
+  "fma": "FMA24436",
+  "generic_fma": "FMA23709"
+ },
+ "Hand_Scaphoid_R": {
+  "bp3d_name": "right scaphoid",
+  "fma": "FMA24435",
+  "generic_fma": "FMA23709"
+ },
+ "Hand_Sesamoid_MC1_a_L": null,
+ "Hand_Sesamoid_MC1_a_R": null,
+ "Hand_Sesamoid_MC1_b_L": null,
+ "Hand_Sesamoid_MC1_b_R": null,
+ "Hand_Sesamoid_MC5_a_L": null,
+ "Hand_Sesamoid_MC5_a_R": null,
+ "Hand_Trapezium_L": {
+  "bp3d_name": "left trapezium",
+  "fma": "FMA24444",
+  "generic_fma": "FMA23721"
+ },
+ "Hand_Trapezium_R": {
+  "bp3d_name": "right trapezium",
+  "fma": "FMA24443",
+  "generic_fma": "FMA23721"
+ },
+ "Hand_Trapezoid_L": {
+  "bp3d_name": "left trapezoid",
+  "fma": "FMA24445",
+  "generic_fma": "FMA23724"
+ },
+ "Hand_Trapezoid_R": {
+  "bp3d_name": "right trapezoid",
+  "fma": "FMA23725",
+  "generic_fma": "FMA23724"
+ },
+ "Hand_Triquetrum_L": {
+  "bp3d_name": "left triquetral",
+  "fma": "FMA24440",
+  "generic_fma": "FMA23715"
+ },
+ "Hand_Triquetrum_R": {
+  "bp3d_name": "right triquetral",
+  "fma": "FMA24439",
+  "generic_fma": "FMA23715"
+ },
+ "HipBone_L": {
+  "bp3d_name": "left hip bone",
+  "fma": "FMA16587",
+  "generic_fma": "FMA16585"
+ },
+ "HipBone_R": {
+  "bp3d_name": "right hip bone",
+  "fma": "FMA16586",
+  "generic_fma": "FMA16585"
+ },
+ "Humerus_L": {
+  "bp3d_name": "left humerus",
+  "fma": "FMA23131",
+  "generic_fma": "FMA13303"
+ },
+ "Humerus_R": {
+  "bp3d_name": "right humerus",
+  "fma": "FMA23130",
+  "generic_fma": "FMA13303"
+ },
+ "Hyoid": {
+  "bp3d_name": "hyoid bone",
+  "fma": "FMA52749",
+  "generic_fma": "FMA52749"
+ },
+ "Incus_L": null,
+ "Incus_R": null,
+ "InfConcha_L": {
+  "bp3d_name": "left inferior nasal concha",
+  "fma": "FMA54738",
+  "generic_fma": "FMA54736"
+ },
+ "InfConcha_R": {
+  "bp3d_name": "right inferior nasal concha",
+  "fma": "FMA54737",
+  "generic_fma": "FMA54736"
+ },
+ "IntCuneiform_L": {
+  "bp3d_name": "left intermediate cuneiform bone",
+  "fma": "FMA24524",
+  "generic_fma": "FMA24519"
+ },
+ "IntCuneiform_R": {
+  "bp3d_name": "right intermediate cuneiform bone",
+  "fma": "FMA24523",
+  "generic_fma": "FMA24519"
+ },
+ "L1": {
+  "bp3d_name": "first lumbar vertebra",
+  "fma": "FMA13072",
+  "generic_fma": "FMA13072"
+ },
+ "L2": {
+  "bp3d_name": "second lumbar vertebra",
+  "fma": "FMA13073",
+  "generic_fma": "FMA13073"
+ },
+ "L3": {
+  "bp3d_name": "third lumbar vertebra",
+  "fma": "FMA13074",
+  "generic_fma": "FMA13074"
+ },
+ "L4": {
+  "bp3d_name": "fourth lumbar vertebra",
+  "fma": "FMA13075",
+  "generic_fma": "FMA13075"
+ },
+ "L5": {
+  "bp3d_name": "fifth lumbar vertebra",
+  "fma": "FMA13076",
+  "generic_fma": "FMA13076"
+ },
+ "Lacrimal_L": {
+  "bp3d_name": "left lacrimal bone",
+  "fma": "FMA53646",
+  "generic_fma": "FMA52741"
+ },
+ "Lacrimal_R": {
+  "bp3d_name": "right lacrimal bone",
+  "fma": "FMA53645",
+  "generic_fma": "FMA52741"
+ },
+ "LatCuneiform_L": {
+  "bp3d_name": "left lateral cuneiform bone",
+  "fma": "FMA24526",
+  "generic_fma": "FMA24520"
+ },
+ "LatCuneiform_R": {
+  "bp3d_name": "right lateral cuneiform bone",
+  "fma": "FMA24525",
+  "generic_fma": "FMA24520"
+ },
+ "Malleus_L": null,
+ "Malleus_R": null,
+ "Mandible": {
+  "bp3d_name": "mandible",
+  "fma": "FMA52748",
+  "generic_fma": "FMA52748"
+ },
+ "Manubrium": null,
+ "Maxilla_L": {
+  "bp3d_name": "left maxilla",
+  "fma": "FMA53650",
+  "generic_fma": "FMA9711"
+ },
+ "Maxilla_R": {
+  "bp3d_name": "right maxilla",
+  "fma": "FMA53649",
+  "generic_fma": "FMA9711"
+ },
+ "MedCuneiform_L": {
+  "bp3d_name": "left medial cuneiform bone",
+  "fma": "FMA24522",
+  "generic_fma": "FMA24518"
+ },
+ "MedCuneiform_R": {
+  "bp3d_name": "right medial cuneiform bone",
+  "fma": "FMA24521",
+  "generic_fma": "FMA24518"
+ },
+ "MP2_L": {
+  "bp3d_name": "middle phalanx of left second toe",
+  "fma": "FMA32643",
+  "generic_fma": "FMA32623"
+ },
+ "MP2_R": {
+  "bp3d_name": "middle phalanx of right second toe",
+  "fma": "FMA32642",
+  "generic_fma": "FMA32623"
+ },
+ "MP3_L": {
+  "bp3d_name": "middle phalanx of left third toe",
+  "fma": "FMA32645",
+  "generic_fma": "FMA32624"
+ },
+ "MP3_R": {
+  "bp3d_name": "middle phalanx of right third toe",
+  "fma": "FMA32644",
+  "generic_fma": "FMA32624"
+ },
+ "MP4_L": {
+  "bp3d_name": "middle phalanx of left fourth toe",
+  "fma": "FMA32647",
+  "generic_fma": "FMA32625"
+ },
+ "MP4_R": {
+  "bp3d_name": "middle phalanx of right fourth toe",
+  "fma": "FMA32646",
+  "generic_fma": "FMA32625"
+ },
+ "MP5_L": {
+  "bp3d_name": "middle phalanx of left little toe",
+  "fma": "FMA230988",
+  "generic_fma": "FMA230984"
+ },
+ "MP5_R": {
+  "bp3d_name": "middle phalanx of right little toe",
+  "fma": "FMA230986",
+  "generic_fma": "FMA230984"
+ },
+ "MT1_L": {
+  "bp3d_name": "left first metatarsal bone",
+  "fma": "FMA24508",
+  "generic_fma": "FMA24502"
+ },
+ "MT1_R": {
+  "bp3d_name": "right first metatarsal bone",
+  "fma": "FMA24507",
+  "generic_fma": "FMA24502"
+ },
+ "MT2_L": {
+  "bp3d_name": "left second metatarsal bone",
+  "fma": "FMA24510",
+  "generic_fma": "FMA24503"
+ },
+ "MT2_R": {
+  "bp3d_name": "right second metatarsal bone",
+  "fma": "FMA24509",
+  "generic_fma": "FMA24503"
+ },
+ "MT3_L": {
+  "bp3d_name": "left third metatarsal bone",
+  "fma": "FMA24512",
+  "generic_fma": "FMA24504"
+ },
+ "MT3_R": {
+  "bp3d_name": "right third metatarsal bone",
+  "fma": "FMA24511",
+  "generic_fma": "FMA24504"
+ },
+ "MT4_L": {
+  "bp3d_name": "left fourth metatarsal bone",
+  "fma": "FMA24514",
+  "generic_fma": "FMA24505"
+ },
+ "MT4_R": {
+  "bp3d_name": "right fourth metatarsal bone",
+  "fma": "FMA24513",
+  "generic_fma": "FMA24505"
+ },
+ "MT5_L": {
+  "bp3d_name": "left fifth metatarsal bone",
+  "fma": "FMA24516",
+  "generic_fma": "FMA24506"
+ },
+ "MT5_R": {
+  "bp3d_name": "right fifth metatarsal bone",
+  "fma": "FMA24515",
+  "generic_fma": "FMA24506"
+ },
+ "Nasal_L": {
+  "bp3d_name": "left nasal bone",
+  "fma": "FMA53648",
+  "generic_fma": "FMA52745"
+ },
+ "Nasal_R": {
+  "bp3d_name": "right nasal bone",
+  "fma": "FMA53647",
+  "generic_fma": "FMA52745"
+ },
+ "Navicular_L": {
+  "bp3d_name": "navicular bone of left foot",
+  "fma": "FMA24501",
+  "generic_fma": "FMA24499"
+ },
+ "Navicular_R": {
+  "bp3d_name": "navicular bone of right foot",
+  "fma": "FMA24500",
+  "generic_fma": "FMA24499"
+ },
+ "Occipital": {
+  "bp3d_name": "occipital bone",
+  "fma": "FMA52735",
+  "generic_fma": "FMA52735"
+ },
+ "Palatine_L": {
+  "bp3d_name": "left palatine bone",
+  "fma": "FMA53656",
+  "generic_fma": "FMA52746"
+ },
+ "Palatine_R": {
+  "bp3d_name": "right palatine bone",
+  "fma": "FMA53655",
+  "generic_fma": "FMA52746"
+ },
+ "Parietal_L": {
+  "bp3d_name": "left parietal bone",
+  "fma": "FMA52789",
+  "generic_fma": "FMA9613"
+ },
+ "Parietal_R": {
+  "bp3d_name": "right parietal bone",
+  "fma": "FMA52788",
+  "generic_fma": "FMA9613"
+ },
+ "Patella_L": {
+  "bp3d_name": "left patella",
+  "fma": "FMA24487",
+  "generic_fma": "FMA24485"
+ },
+ "Patella_R": {
+  "bp3d_name": "right patella",
+  "fma": "FMA24486",
+  "generic_fma": "FMA24485"
+ },
+ "PP1_L": {
+  "bp3d_name": "proximal phalanx of left big toe",
+  "fma": "FMA43254",
+  "generic_fma": "FMA43252"
+ },
+ "PP1_R": {
+  "bp3d_name": "proximal phalanx of right big toe",
+  "fma": "FMA43253",
+  "generic_fma": "FMA43252"
+ },
+ "PP2_L": {
+  "bp3d_name": "proximal phalanx of left second toe",
+  "fma": "FMA32635",
+  "generic_fma": "FMA32618"
+ },
+ "PP2_R": {
+  "bp3d_name": "proximal phalanx of right second toe",
+  "fma": "FMA32634",
+  "generic_fma": "FMA32618"
+ },
+ "PP3_L": {
+  "bp3d_name": "proximal phalanx of left third toe",
+  "fma": "FMA32637",
+  "generic_fma": "FMA32619"
+ },
+ "PP3_R": {
+  "bp3d_name": "proximal phalanx of right third toe",
+  "fma": "FMA32636",
+  "generic_fma": "FMA32619"
+ },
+ "PP4_L": {
+  "bp3d_name": "proximal phalanx of left fourth toe",
+  "fma": "FMA32639",
+  "generic_fma": "FMA32620"
+ },
+ "PP4_R": {
+  "bp3d_name": "proximal phalanx of right fourth toe",
+  "fma": "FMA32638",
+  "generic_fma": "FMA32620"
+ },
+ "PP5_L": {
+  "bp3d_name": "proximal phalanx of left little toe",
+  "fma": "FMA32641",
+  "generic_fma": "FMA32621"
+ },
+ "PP5_R": {
+  "bp3d_name": "proximal phalanx of right little toe",
+  "fma": "FMA32640",
+  "generic_fma": "FMA32621"
+ },
+ "PubicSymphysis": null,
+ "Radius_L": {
+  "bp3d_name": "left radius",
+  "fma": "FMA23465",
+  "generic_fma": "FMA23463"
+ },
+ "Radius_R": {
+  "bp3d_name": "right radius",
+  "fma": "FMA23464",
+  "generic_fma": "FMA23463"
+ },
+ "Rib10_L": {
+  "bp3d_name": "left tenth rib",
+  "fma": "FMA8472",
+  "generic_fma": "FMA8418"
+ },
+ "Rib10_R": {
+  "bp3d_name": "right tenth rib",
+  "fma": "FMA8445",
+  "generic_fma": "FMA8418"
+ },
+ "Rib11_L": {
+  "bp3d_name": "left eleventh rib",
+  "fma": "FMA8532",
+  "generic_fma": "FMA8499"
+ },
+ "Rib11_R": {
+  "bp3d_name": "right eleventh rib",
+  "fma": "FMA8531",
+  "generic_fma": "FMA8499"
+ },
+ "Rib12_L": {
+  "bp3d_name": "left twelfth rib",
+  "fma": "FMA8534",
+  "generic_fma": "FMA8515"
+ },
+ "Rib12_R": {
+  "bp3d_name": "right twelfth rib",
+  "fma": "FMA8533",
+  "generic_fma": "FMA8515"
+ },
+ "Rib1_L": {
+  "bp3d_name": "left first rib",
+  "fma": "FMA7987",
+  "generic_fma": "FMA7597"
+ },
+ "Rib1_R": {
+  "bp3d_name": "right first rib",
+  "fma": "FMA7857",
+  "generic_fma": "FMA7597"
+ },
+ "Rib2_L": {
+  "bp3d_name": "left second rib",
+  "fma": "FMA8012",
+  "generic_fma": "FMA7620"
+ },
+ "Rib2_R": {
+  "bp3d_name": "right second rib",
+  "fma": "FMA7882",
+  "generic_fma": "FMA7620"
+ },
+ "Rib3_L": {
+  "bp3d_name": "left third rib",
+  "fma": "FMA8039",
+  "generic_fma": "FMA7638"
+ },
+ "Rib3_R": {
+  "bp3d_name": "right third rib",
+  "fma": "FMA7909",
+  "generic_fma": "FMA7638"
+ },
+ "Rib4_L": {
+  "bp3d_name": "left fourth rib",
+  "fma": "FMA8148",
+  "generic_fma": "FMA7749"
+ },
+ "Rib4_R": {
+  "bp3d_name": "right fourth rib",
+  "fma": "FMA7957",
+  "generic_fma": "FMA7749"
+ },
+ "Rib5_L": {
+  "bp3d_name": "left fifth rib",
+  "fma": "FMA8093",
+  "generic_fma": "FMA7776"
+ },
+ "Rib5_R": {
+  "bp3d_name": "right fifth rib",
+  "fma": "FMA8066",
+  "generic_fma": "FMA7776"
+ },
+ "Rib6_L": {
+  "bp3d_name": "left sixth rib",
+  "fma": "FMA8202",
+  "generic_fma": "FMA8147"
+ },
+ "Rib6_R": {
+  "bp3d_name": "right sixth rib",
+  "fma": "FMA8175",
+  "generic_fma": "FMA8147"
+ },
+ "Rib7_L": {
+  "bp3d_name": "left seventh rib",
+  "fma": "FMA8256",
+  "generic_fma": "FMA7830"
+ },
+ "Rib7_R": {
+  "bp3d_name": "right seventh rib",
+  "fma": "FMA8229",
+  "generic_fma": "FMA7830"
+ },
+ "Rib8_L": {
+  "bp3d_name": "left eighth rib",
+  "fma": "FMA8310",
+  "generic_fma": "FMA8120"
+ },
+ "Rib8_R": {
+  "bp3d_name": "right eighth rib",
+  "fma": "FMA8283",
+  "generic_fma": "FMA8120"
+ },
+ "Rib9_L": {
+  "bp3d_name": "left ninth rib",
+  "fma": "FMA8391",
+  "generic_fma": "FMA8337"
+ },
+ "Rib9_R": {
+  "bp3d_name": "right ninth rib",
+  "fma": "FMA8364",
+  "generic_fma": "FMA8337"
+ },
+ "Sacrum": {
+  "bp3d_name": "sacrum",
+  "fma": "FMA16202",
+  "generic_fma": "FMA16202"
+ },
+ "Scapula_L": {
+  "bp3d_name": "left scapula",
+  "fma": "FMA13396",
+  "generic_fma": "FMA13394"
+ },
+ "Scapula_R": {
+  "bp3d_name": "right scapula",
+  "fma": "FMA13395",
+  "generic_fma": "FMA13394"
+ },
+ "Sesamoid_lat_L": null,
+ "Sesamoid_lat_R": null,
+ "Sesamoid_med_L": null,
+ "Sesamoid_med_R": null,
+ "Sphenoid": {
+  "bp3d_name": "sphenoid bone",
+  "fma": "FMA52736",
+  "generic_fma": "FMA52736"
+ },
+ "Stapes_L": null,
+ "Stapes_R": null,
+ "SternumBody": {
+  "bp3d_name": "body of sternum",
+  "fma": "FMA7487",
+  "generic_fma": "FMA7487"
+ },
+ "T1": {
+  "bp3d_name": "first thoracic vertebra",
+  "fma": "FMA9165",
+  "generic_fma": "FMA9165"
+ },
+ "T10": {
+  "bp3d_name": "tenth thoracic vertebra",
+  "fma": "FMA10037",
+  "generic_fma": "FMA10037"
+ },
+ "T11": {
+  "bp3d_name": "eleventh thoracic vertebra",
+  "fma": "FMA10059",
+  "generic_fma": "FMA10059"
+ },
+ "T12": {
+  "bp3d_name": "twelfth thoracic vertebra",
+  "fma": "FMA10081",
+  "generic_fma": "FMA10081"
+ },
+ "T2": {
+  "bp3d_name": "second thoracic vertebra",
+  "fma": "FMA9187",
+  "generic_fma": "FMA9187"
+ },
+ "T3": {
+  "bp3d_name": "third thoracic vertebra",
+  "fma": "FMA9209",
+  "generic_fma": "FMA9209"
+ },
+ "T4": {
+  "bp3d_name": "fourth thoracic vertebra",
+  "fma": "FMA9248",
+  "generic_fma": "FMA9248"
+ },
+ "T5": {
+  "bp3d_name": "fifth thoracic vertebra",
+  "fma": "FMA9922",
+  "generic_fma": "FMA9922"
+ },
+ "T6": {
+  "bp3d_name": "sixth thoracic vertebra",
+  "fma": "FMA9945",
+  "generic_fma": "FMA9945"
+ },
+ "T7": {
+  "bp3d_name": "seventh thoracic vertebra",
+  "fma": "FMA9968",
+  "generic_fma": "FMA9968"
+ },
+ "T8": {
+  "bp3d_name": "eighth thoracic vertebra",
+  "fma": "FMA9991",
+  "generic_fma": "FMA9991"
+ },
+ "T9": {
+  "bp3d_name": "ninth thoracic vertebra",
+  "fma": "FMA10014",
+  "generic_fma": "FMA10014"
+ },
+ "Talus_L": {
+  "bp3d_name": "left talus",
+  "fma": "FMA24483",
+  "generic_fma": "FMA9708"
+ },
+ "Talus_R": {
+  "bp3d_name": "right talus",
+  "fma": "FMA24482",
+  "generic_fma": "FMA9708"
+ },
+ "Temporal_L": {
+  "bp3d_name": "left temporal bone",
+  "fma": "FMA52739",
+  "generic_fma": "FMA52737"
+ },
+ "Temporal_R": {
+  "bp3d_name": "right temporal bone",
+  "fma": "FMA52738",
+  "generic_fma": "FMA52737"
+ },
+ "Tibia_L": {
+  "bp3d_name": "left tibia",
+  "fma": "FMA24478",
+  "generic_fma": "FMA24476"
+ },
+ "Tibia_R": {
+  "bp3d_name": "right tibia",
+  "fma": "FMA24477",
+  "generic_fma": "FMA24476"
+ },
+ "Tooth_11": {
+  "bp3d_name": "right upper central secondary incisor tooth",
+  "fma": "FMA55681",
+  "generic_fma": "FMA55722"
+ },
+ "Tooth_12": {
+  "bp3d_name": "right upper lateral secondary incisor tooth",
+  "fma": "FMA55680",
+  "generic_fma": "FMA55724"
+ },
+ "Tooth_13": {
+  "bp3d_name": "right upper secondary canine tooth",
+  "fma": "FMA55798",
+  "generic_fma": "FMA55714"
+ },
+ "Tooth_14": {
+  "bp3d_name": "right upper first secondary premolar tooth",
+  "fma": "FMA55689",
+  "generic_fma": "FMA55801"
+ },
+ "Tooth_15": {
+  "bp3d_name": "right upper second secondary premolar tooth",
+  "fma": "FMA55688",
+  "generic_fma": "FMA55802"
+ },
+ "Tooth_16": {
+  "bp3d_name": "right upper first secondary molar tooth",
+  "fma": "FMA55698",
+  "generic_fma": "FMA55811"
+ },
+ "Tooth_17": {
+  "bp3d_name": "right upper second secondary molar tooth",
+  "fma": "FMA55697",
+  "generic_fma": "FMA55812"
+ },
+ "Tooth_21": {
+  "bp3d_name": "left upper central secondary incisor tooth",
+  "fma": "FMA55682",
+  "generic_fma": "FMA55722"
+ },
+ "Tooth_22": {
+  "bp3d_name": "left upper lateral secondary incisor tooth",
+  "fma": "FMA55683",
+  "generic_fma": "FMA55724"
+ },
+ "Tooth_23": {
+  "bp3d_name": "left upper secondary canine tooth",
+  "fma": "FMA55799",
+  "generic_fma": "FMA55714"
+ },
+ "Tooth_24": {
+  "bp3d_name": "left upper first secondary premolar tooth",
+  "fma": "FMA55690",
+  "generic_fma": "FMA55801"
+ },
+ "Tooth_25": {
+  "bp3d_name": "left upper second secondary premolar tooth",
+  "fma": "FMA55691",
+  "generic_fma": "FMA55802"
+ },
+ "Tooth_26": {
+  "bp3d_name": "left upper first secondary molar tooth",
+  "fma": "FMA55699",
+  "generic_fma": "FMA55811"
+ },
+ "Tooth_27": {
+  "bp3d_name": "left upper second secondary molar tooth",
+  "fma": "FMA55700",
+  "generic_fma": "FMA55812"
+ },
+ "Tooth_31": {
+  "bp3d_name": "left lower central secondary incisor tooth",
+  "fma": "FMA57143",
+  "generic_fma": "FMA55723"
+ },
+ "Tooth_32": {
+  "bp3d_name": "left lower lateral secondary incisor tooth",
+  "fma": "FMA57141",
+  "generic_fma": "FMA55725"
+ },
+ "Tooth_33": {
+  "bp3d_name": "left lower secondary canine tooth",
+  "fma": "FMA55687",
+  "generic_fma": "FMA55715"
+ },
+ "Tooth_34": {
+  "bp3d_name": "left lower first secondary premolar tooth",
+  "fma": "FMA55693",
+  "generic_fma": "FMA55803"
+ },
+ "Tooth_35": {
+  "bp3d_name": "left lower second secondary premolar tooth",
+  "fma": "FMA55692",
+  "generic_fma": "FMA55804"
+ },
+ "Tooth_36": {
+  "bp3d_name": "left lower first secondary molar tooth",
+  "fma": "FMA55704",
+  "generic_fma": "FMA55814"
+ },
+ "Tooth_37": {
+  "bp3d_name": "left lower second secondary molar tooth",
+  "fma": "FMA55703",
+  "generic_fma": "FMA55815"
+ },
+ "Tooth_41": {
+  "bp3d_name": "right lower central secondary incisor tooth",
+  "fma": "FMA57142",
+  "generic_fma": "FMA55723"
+ },
+ "Tooth_42": {
+  "bp3d_name": "right lower lateral secondary incisor tooth",
+  "fma": "FMA57140",
+  "generic_fma": "FMA55725"
+ },
+ "Tooth_43": {
+  "bp3d_name": "right lower secondary canine tooth",
+  "fma": "FMA55686",
+  "generic_fma": "FMA55715"
+ },
+ "Tooth_44": {
+  "bp3d_name": "right lower first secondary premolar tooth",
+  "fma": "FMA55694",
+  "generic_fma": "FMA55803"
+ },
+ "Tooth_45": {
+  "bp3d_name": "right lower second secondary premolar tooth",
+  "fma": "FMA55695",
+  "generic_fma": "FMA55804"
+ },
+ "Tooth_46": {
+  "bp3d_name": "right lower first secondary molar tooth",
+  "fma": "FMA55705",
+  "generic_fma": "FMA55814"
+ },
+ "Tooth_47": {
+  "bp3d_name": "right lower second secondary molar tooth",
+  "fma": "FMA55706",
+  "generic_fma": "FMA55815"
+ },
+ "Ulna_L": {
+  "bp3d_name": "left ulna",
+  "fma": "FMA23468",
+  "generic_fma": "FMA23466"
+ },
+ "Ulna_R": {
+  "bp3d_name": "right ulna",
+  "fma": "FMA23467",
+  "generic_fma": "FMA23466"
+ },
+ "Vomer": {
+  "bp3d_name": "vomer",
+  "fma": "FMA9710",
+  "generic_fma": "FMA9710"
+ },
+ "Xiphoid": {
+  "bp3d_name": "xiphoid process",
+  "fma": "FMA7488",
+  "generic_fma": "FMA7488"
+ },
+ "Zygomatic_L": {
+  "bp3d_name": "left zygomatic bone",
+  "fma": "FMA52893",
+  "generic_fma": "FMA52747"
+ },
+ "Zygomatic_R": {
+  "bp3d_name": "right zygomatic bone",
+  "fma": "FMA52892",
+  "generic_fma": "FMA52747"
+ }
+}

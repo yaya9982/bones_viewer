@@ -2,3 +2,7 @@
 *.blend1
 __pycache__/
 *.npz
+research/a1/out*/
+research/**/node_modules/
+research/a1/bundle/
+research/a1/gp/

@@ -1,0 +1,4980 @@
+{
+ "objects": [
+  {
+   "name": "C1",
+   "mesh": "C1",
+   "users": 1,
+   "tris": 152960,
+   "verts": 76476,
+   "colls": [
+    "Spine"
+   ],
+   "mods": [],
+   "dims": [
+    79.5,
+    45.7,
+    18.2
+   ],
+   "hidden": false
+  },
+  {
+   "name": "C2",
+   "mesh": "C2",
+   "users": 1,
+   "tris": 163544,
+   "verts": 81768,
+   "colls": [
+    "Spine"
+   ],
+   "mods": [],
+   "dims": [
+    49.2,
+    48.5,
+    44.0
+   ],
+   "hidden": false
+  },
+  {
+   "name": "C3",
+   "mesh": "C3",
+   "users": 1,
+   "tris": 76884,
+   "verts": 38438,
+   "colls": [
+    "Spine"
+   ],
+   "mods": [],
+   "dims": [
+    56.7,
+    48.4,
+    27.8
+   ],
+   "hidden": false
+  },
+  {
+   "name": "C4",
+   "mesh": "C4",
+   "users": 1,
+   "tris": 73840,
+   "verts": 36916,
+   "colls": [
+    "Spine"
+   ],
+   "mods": [],
+   "dims": [
+    52.3,
+    47.1,
+    26.5
+   ],
+   "hidden": false
+  },
+  {
+   "name": "C5",
+   "mesh": "C5",
+   "users": 1,
+   "tris": 87360,
+   "verts": 43676,
+   "colls": [
+    "Spine"
+   ],
+   "mods": [],
+   "dims": [
+    56.1,
+    53.2,
+    23.2
+   ],
+   "hidden": false
+  },
+  {
+   "name": "C6",
+   "mesh": "C6",
+   "users": 1,
+   "tris": 89440,
+   "verts": 44716,
+   "colls": [
+    "Spine"
+   ],
+   "mods": [],
+   "dims": [
+    59.2,
+    60.7,
+    22.3
+   ],
+   "hidden": false
+  },
+  {
+   "name": "C7",
+   "mesh": "C7",
+   "users": 1,
+   "tris": 98252,
+   "verts": 49124,
+   "colls": [
+    "Spine"
+   ],
+   "mods": [],
+   "dims": [
+    63.2,
+    67.0,
+    25.9
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Calcaneus_L",
+   "mesh": "Calcaneus",
+   "users": 2,
+   "tris": 105008,
+   "verts": 52506,
+   "colls": [
+    "Foot_L"
+   ],
+   "mods": [],
+   "dims": [
+    40.5,
+    71.1,
+    48.0
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Calcaneus_R",
+   "mesh": "Calcaneus",
+   "users": 2,
+   "tris": 105008,
+   "verts": 52506,
+   "colls": [
+    "Foot_R"
+   ],
+   "mods": [],
+   "dims": [
+    40.5,
+    71.1,
+    48.0
+   ],
+   "hidden": false
+  },
+  {
+   "name": "CC1_L",
+   "mesh": "CC1_L",
+   "users": 1,
+   "tris": 49112,
+   "verts": 24558,
+   "colls": [
+    "Cartilage"
+   ],
+   "mods": [],
+   "dims": [
+    32.9,
+    25.1,
+    22.0
+   ],
+   "hidden": false
+  },
+  {
+   "name": "CC1_R",
+   "mesh": "CC1_R",
+   "users": 1,
+   "tris": 49432,
+   "verts": 24718,
+   "colls": [
+    "Cartilage"
+   ],
+   "mods": [],
+   "dims": [
+    32.7,
+    25.9,
+    22.3
+   ],
+   "hidden": false
+  },
+  {
+   "name": "CC2_L",
+   "mesh": "CC2_L",
+   "users": 1,
+   "tris": 48560,
+   "verts": 24282,
+   "colls": [
+    "Cartilage"
+   ],
+   "mods": [],
+   "dims": [
+    36.7,
+    19.1,
+    17.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "CC2_R",
+   "mesh": "CC2_R",
+   "users": 1,
+   "tris": 49428,
+   "verts": 24716,
+   "colls": [
+    "Cartilage"
+   ],
+   "mods": [],
+   "dims": [
+    36.8,
+    19.5,
+    17.2
+   ],
+   "hidden": false
+  },
+  {
+   "name": "CC3_L",
+   "mesh": "CC3_L",
+   "users": 1,
+   "tris": 47836,
+   "verts": 23920,
+   "colls": [
+    "Cartilage"
+   ],
+   "mods": [],
+   "dims": [
+    36.0,
+    17.1,
+    17.0
+   ],
+   "hidden": false
+  },
+  {
+   "name": "CC3_R",
+   "mesh": "CC3_R",
+   "users": 1,
+   "tris": 48888,
+   "verts": 24446,
+   "colls": [
+    "Cartilage"
+   ],
+   "mods": [],
+   "dims": [
+    36.1,
+    17.9,
+    17.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "CC4_L",
+   "mesh": "CC4_L",
+   "users": 1,
+   "tris": 52676,
+   "verts": 26340,
+   "colls": [
+    "Cartilage"
+   ],
+   "mods": [],
+   "dims": [
+    43.5,
+    13.2,
+    23.5
+   ],
+   "hidden": false
+  },
+  {
+   "name": "CC4_R",
+   "mesh": "CC4_R",
+   "users": 1,
+   "tris": 53560,
+   "verts": 26782,
+   "colls": [
+    "Cartilage"
+   ],
+   "mods": [],
+   "dims": [
+    43.8,
+    13.7,
+    23.4
+   ],
+   "hidden": false
+  },
+  {
+   "name": "CC5_L",
+   "mesh": "CC5_L",
+   "users": 1,
+   "tris": 91188,
+   "verts": 45596,
+   "colls": [
+    "Cartilage"
+   ],
+   "mods": [],
+   "dims": [
+    62.0,
+    18.5,
+    42.2
+   ],
+   "hidden": false
+  },
+  {
+   "name": "CC5_R",
+   "mesh": "CC5_R",
+   "users": 1,
+   "tris": 92012,
+   "verts": 46008,
+   "colls": [
+    "Cartilage"
+   ],
+   "mods": [],
+   "dims": [
+    62.3,
+    18.9,
+    42.2
+   ],
+   "hidden": false
+  },
+  {
+   "name": "CC6_L",
+   "mesh": "CC6_L",
+   "users": 1,
+   "tris": 120448,
+   "verts": 60226,
+   "colls": [
+    "Cartilage"
+   ],
+   "mods": [],
+   "dims": [
+    73.8,
+    25.6,
+    58.0
+   ],
+   "hidden": false
+  },
+  {
+   "name": "CC6_R",
+   "mesh": "CC6_R",
+   "users": 1,
+   "tris": 124708,
+   "verts": 62356,
+   "colls": [
+    "Cartilage"
+   ],
+   "mods": [],
+   "dims": [
+    75.2,
+    26.2,
+    58.3
+   ],
+   "hidden": false
+  },
+  {
+   "name": "CC7_L",
+   "mesh": "CC7_L",
+   "users": 1,
+   "tris": 189732,
+   "verts": 94868,
+   "colls": [
+    "Cartilage"
+   ],
+   "mods": [],
+   "dims": [
+    101.3,
+    41.1,
+    81.4
+   ],
+   "hidden": false
+  },
+  {
+   "name": "CC7_R",
+   "mesh": "CC7_R",
+   "users": 1,
+   "tris": 191016,
+   "verts": 95510,
+   "colls": [
+    "Cartilage"
+   ],
+   "mods": [],
+   "dims": [
+    101.6,
+    41.1,
+    81.5
+   ],
+   "hidden": false
+  },
+  {
+   "name": "CC8_10_L",
+   "mesh": "CC8_10_L",
+   "users": 1,
+   "tris": 391040,
+   "verts": 195522,
+   "colls": [
+    "Cartilage"
+   ],
+   "mods": [],
+   "dims": [
+    79.7,
+    95.2,
+    108.7
+   ],
+   "hidden": false
+  },
+  {
+   "name": "CC8_10_R",
+   "mesh": "CC8_10_R",
+   "users": 1,
+   "tris": 384128,
+   "verts": 192066,
+   "colls": [
+    "Cartilage"
+   ],
+   "mods": [],
+   "dims": [
+    78.9,
+    94.5,
+    108.2
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Clavicle_L",
+   "mesh": "Clavicle_L",
+   "users": 1,
+   "tris": 145952,
+   "verts": 72978,
+   "colls": [
+    "ShoulderGirdle"
+   ],
+   "mods": [],
+   "dims": [
+    131.9,
+    91.4,
+    44.9
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Clavicle_R",
+   "mesh": "Clavicle_R",
+   "users": 1,
+   "tris": 146328,
+   "verts": 73166,
+   "colls": [
+    "ShoulderGirdle"
+   ],
+   "mods": [],
+   "dims": [
+    132.0,
+    91.2,
+    45.3
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Coccyx",
+   "mesh": "Coccyx",
+   "users": 1,
+   "tris": 29880,
+   "verts": 14942,
+   "colls": [
+    "LowerBody"
+   ],
+   "mods": [],
+   "dims": [
+    30.0,
+    18.4,
+    30.8
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Cuboid_L",
+   "mesh": "Cuboid",
+   "users": 2,
+   "tris": 34512,
+   "verts": 17258,
+   "colls": [
+    "Foot_L"
+   ],
+   "mods": [],
+   "dims": [
+    28.9,
+    30.9,
+    28.0
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Cuboid_R",
+   "mesh": "Cuboid",
+   "users": 2,
+   "tris": 34512,
+   "verts": 17258,
+   "colls": [
+    "Foot_R"
+   ],
+   "mods": [],
+   "dims": [
+    28.9,
+    30.9,
+    28.0
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Disc_C2",
+   "mesh": "Disc_C2",
+   "users": 1,
+   "tris": 30144,
+   "verts": 15074,
+   "colls": [
+    "Discs"
+   ],
+   "mods": [],
+   "dims": [
+    24.5,
+    17.6,
+    8.7
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Disc_C3",
+   "mesh": "Disc_C3",
+   "users": 1,
+   "tris": 21964,
+   "verts": 10984,
+   "colls": [
+    "Discs"
+   ],
+   "mods": [],
+   "dims": [
+    22.1,
+    15.6,
+    5.2
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Disc_C4",
+   "mesh": "Disc_C4",
+   "users": 1,
+   "tris": 29456,
+   "verts": 14730,
+   "colls": [
+    "Discs"
+   ],
+   "mods": [],
+   "dims": [
+    24.0,
+    16.6,
+    9.8
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Disc_C5",
+   "mesh": "Disc_C5",
+   "users": 1,
+   "tris": 31460,
+   "verts": 15732,
+   "colls": [
+    "Discs"
+   ],
+   "mods": [],
+   "dims": [
+    26.9,
+    15.9,
+    9.8
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Disc_C6",
+   "mesh": "Disc_C6",
+   "users": 1,
+   "tris": 28536,
+   "verts": 14270,
+   "colls": [
+    "Discs"
+   ],
+   "mods": [],
+   "dims": [
+    27.0,
+    16.1,
+    8.6
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Disc_C7",
+   "mesh": "Disc_C7",
+   "users": 1,
+   "tris": 36952,
+   "verts": 18478,
+   "colls": [
+    "Discs"
+   ],
+   "mods": [],
+   "dims": [
+    30.0,
+    17.4,
+    10.5
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Disc_L1",
+   "mesh": "Disc_L1.001",
+   "users": 1,
+   "tris": 42720,
+   "verts": 21362,
+   "colls": [
+    "LowerBody"
+   ],
+   "mods": [],
+   "dims": [
+    38.8,
+    35.9,
+    11.6
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Disc_L2",
+   "mesh": "Disc_L2.001",
+   "users": 1,
+   "tris": 46812,
+   "verts": 23408,
+   "colls": [
+    "LowerBody"
+   ],
+   "mods": [],
+   "dims": [
+    41.3,
+    36.5,
+    8.9
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Disc_L3",
+   "mesh": "Disc_L3.001",
+   "users": 1,
+   "tris": 50188,
+   "verts": 25096,
+   "colls": [
+    "LowerBody"
+   ],
+   "mods": [],
+   "dims": [
+    41.5,
+    36.2,
+    14.7
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Disc_L4",
+   "mesh": "Disc_L4.001",
+   "users": 1,
+   "tris": 53184,
+   "verts": 26594,
+   "colls": [
+    "LowerBody"
+   ],
+   "mods": [],
+   "dims": [
+    46.9,
+    35.1,
+    17.9
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Disc_L5",
+   "mesh": "Disc_L5.001",
+   "users": 1,
+   "tris": 63044,
+   "verts": 31524,
+   "colls": [
+    "LowerBody"
+   ],
+   "mods": [],
+   "dims": [
+    48.6,
+    35.2,
+    27.2
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Disc_SacroCoccygeal",
+   "mesh": "Disc_SacroCoccygeal",
+   "users": 1,
+   "tris": 9576,
+   "verts": 4790,
+   "colls": [
+    "LowerBody"
+   ],
+   "mods": [],
+   "dims": [
+    16.4,
+    8.7,
+    1.6
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Disc_T1",
+   "mesh": "Disc_T1",
+   "users": 1,
+   "tris": 41640,
+   "verts": 20822,
+   "colls": [
+    "Discs"
+   ],
+   "mods": [],
+   "dims": [
+    30.5,
+    19.3,
+    11.3
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Disc_T10",
+   "mesh": "Disc_T10",
+   "users": 1,
+   "tris": 89904,
+   "verts": 44954,
+   "colls": [
+    "Discs"
+   ],
+   "mods": [],
+   "dims": [
+    37.8,
+    36.8,
+    14.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Disc_T11",
+   "mesh": "Disc_T11",
+   "users": 1,
+   "tris": 96904,
+   "verts": 48454,
+   "colls": [
+    "Discs"
+   ],
+   "mods": [],
+   "dims": [
+    39.3,
+    38.6,
+    15.0
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Disc_T12",
+   "mesh": "Disc_T12.001",
+   "users": 1,
+   "tris": 45008,
+   "verts": 22506,
+   "colls": [
+    "LowerBody"
+   ],
+   "mods": [],
+   "dims": [
+    39.5,
+    37.1,
+    14.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Disc_T2",
+   "mesh": "Disc_T2",
+   "users": 1,
+   "tris": 48132,
+   "verts": 24068,
+   "colls": [
+    "Discs"
+   ],
+   "mods": [],
+   "dims": [
+    31.2,
+    22.1,
+    13.5
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Disc_T3",
+   "mesh": "Disc_T3",
+   "users": 1,
+   "tris": 49696,
+   "verts": 24850,
+   "colls": [
+    "Discs"
+   ],
+   "mods": [],
+   "dims": [
+    28.8,
+    25.1,
+    13.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Disc_T4",
+   "mesh": "Disc_T4",
+   "users": 1,
+   "tris": 52336,
+   "verts": 26170,
+   "colls": [
+    "Discs"
+   ],
+   "mods": [],
+   "dims": [
+    28.9,
+    28.3,
+    12.2
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Disc_T5",
+   "mesh": "Disc_T5",
+   "users": 1,
+   "tris": 55516,
+   "verts": 27760,
+   "colls": [
+    "Discs"
+   ],
+   "mods": [],
+   "dims": [
+    29.8,
+    31.0,
+    9.3
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Disc_T6",
+   "mesh": "Disc_T6",
+   "users": 1,
+   "tris": 70988,
+   "verts": 35492,
+   "colls": [
+    "Discs"
+   ],
+   "mods": [],
+   "dims": [
+    33.1,
+    34.7,
+    9.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Disc_T7",
+   "mesh": "Disc_T7",
+   "users": 1,
+   "tris": 72716,
+   "verts": 36360,
+   "colls": [
+    "Discs"
+   ],
+   "mods": [],
+   "dims": [
+    32.7,
+    35.7,
+    10.7
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Disc_T8",
+   "mesh": "Disc_T8",
+   "users": 1,
+   "tris": 82172,
+   "verts": 41088,
+   "colls": [
+    "Discs"
+   ],
+   "mods": [],
+   "dims": [
+    34.8,
+    35.0,
+    12.7
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Disc_T9",
+   "mesh": "Disc_T9",
+   "users": 1,
+   "tris": 85060,
+   "verts": 42532,
+   "colls": [
+    "Discs"
+   ],
+   "mods": [],
+   "dims": [
+    37.0,
+    35.2,
+    13.7
+   ],
+   "hidden": false
+  },
+  {
+   "name": "DP1_L",
+   "mesh": "DP1",
+   "users": 2,
+   "tris": 42440,
+   "verts": 21222,
+   "colls": [
+    "Foot_L"
+   ],
+   "mods": [],
+   "dims": [
+    18.4,
+    25.0,
+    10.5
+   ],
+   "hidden": false
+  },
+  {
+   "name": "DP1_R",
+   "mesh": "DP1",
+   "users": 2,
+   "tris": 42440,
+   "verts": 21222,
+   "colls": [
+    "Foot_R"
+   ],
+   "mods": [],
+   "dims": [
+    18.4,
+    25.0,
+    10.5
+   ],
+   "hidden": false
+  },
+  {
+   "name": "DP2_L",
+   "mesh": "DP2",
+   "users": 2,
+   "tris": 18868,
+   "verts": 9436,
+   "colls": [
+    "Foot_L"
+   ],
+   "mods": [],
+   "dims": [
+    8.1,
+    12.3,
+    6.7
+   ],
+   "hidden": false
+  },
+  {
+   "name": "DP2_R",
+   "mesh": "DP2",
+   "users": 2,
+   "tris": 18868,
+   "verts": 9436,
+   "colls": [
+    "Foot_R"
+   ],
+   "mods": [],
+   "dims": [
+    8.1,
+    12.3,
+    6.7
+   ],
+   "hidden": false
+  },
+  {
+   "name": "DP3_L",
+   "mesh": "DP3",
+   "users": 2,
+   "tris": 13840,
+   "verts": 6922,
+   "colls": [
+    "Foot_L"
+   ],
+   "mods": [],
+   "dims": [
+    8.0,
+    10.7,
+    5.3
+   ],
+   "hidden": false
+  },
+  {
+   "name": "DP3_R",
+   "mesh": "DP3",
+   "users": 2,
+   "tris": 13840,
+   "verts": 6922,
+   "colls": [
+    "Foot_R"
+   ],
+   "mods": [],
+   "dims": [
+    8.0,
+    10.7,
+    5.3
+   ],
+   "hidden": false
+  },
+  {
+   "name": "DP4_L",
+   "mesh": "DP4",
+   "users": 2,
+   "tris": 15024,
+   "verts": 7514,
+   "colls": [
+    "Foot_L"
+   ],
+   "mods": [],
+   "dims": [
+    8.1,
+    10.4,
+    6.6
+   ],
+   "hidden": false
+  },
+  {
+   "name": "DP4_R",
+   "mesh": "DP4",
+   "users": 2,
+   "tris": 15024,
+   "verts": 7514,
+   "colls": [
+    "Foot_R"
+   ],
+   "mods": [],
+   "dims": [
+    8.1,
+    10.4,
+    6.6
+   ],
+   "hidden": false
+  },
+  {
+   "name": "DP5_L",
+   "mesh": "DP5",
+   "users": 2,
+   "tris": 10460,
+   "verts": 5232,
+   "colls": [
+    "Foot_L"
+   ],
+   "mods": [],
+   "dims": [
+    7.0,
+    9.2,
+    4.8
+   ],
+   "hidden": false
+  },
+  {
+   "name": "DP5_R",
+   "mesh": "DP5",
+   "users": 2,
+   "tris": 10460,
+   "verts": 5232,
+   "colls": [
+    "Foot_R"
+   ],
+   "mods": [],
+   "dims": [
+    7.0,
+    9.2,
+    4.8
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Ethmoid",
+   "mesh": "Ethmoid",
+   "users": 1,
+   "tris": 324128,
+   "verts": 162062,
+   "colls": [
+    "Skull_Cranium"
+   ],
+   "mods": [],
+   "dims": [
+    40.7,
+    45.9,
+    34.2
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Femur_L",
+   "mesh": "Femur_R",
+   "users": 2,
+   "tris": 459608,
+   "verts": 229806,
+   "colls": [
+    "LowerBody"
+   ],
+   "mods": [],
+   "dims": [
+    115.7,
+    61.4,
+    456.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Femur_R",
+   "mesh": "Femur_R",
+   "users": 2,
+   "tris": 459608,
+   "verts": 229806,
+   "colls": [
+    "LowerBody"
+   ],
+   "mods": [],
+   "dims": [
+    115.7,
+    61.4,
+    456.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Fibula_L",
+   "mesh": "Fibula_R",
+   "users": 2,
+   "tris": 123056,
+   "verts": 61530,
+   "colls": [
+    "LowerBody"
+   ],
+   "mods": [],
+   "dims": [
+    34.8,
+    28.9,
+    375.7
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Fibula_R",
+   "mesh": "Fibula_R",
+   "users": 2,
+   "tris": 123056,
+   "verts": 61530,
+   "colls": [
+    "LowerBody"
+   ],
+   "mods": [],
+   "dims": [
+    34.8,
+    28.9,
+    375.7
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Frontal",
+   "mesh": "Frontal.001",
+   "users": 1,
+   "tris": 400000,
+   "verts": 200000,
+   "colls": [
+    "Skull_Cranium"
+   ],
+   "mods": [],
+   "dims": [
+    122.6,
+    69.0,
+    106.5
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_Capitate_L",
+   "mesh": "Hand_Capitate_R",
+   "users": 2,
+   "tris": 34868,
+   "verts": 17436,
+   "colls": [
+    "Hand_L"
+   ],
+   "mods": [],
+   "dims": [
+    15.5,
+    21.1,
+    18.4
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_Capitate_R",
+   "mesh": "Hand_Capitate_R",
+   "users": 2,
+   "tris": 34868,
+   "verts": 17436,
+   "colls": [
+    "Hand_R"
+   ],
+   "mods": [],
+   "dims": [
+    15.5,
+    21.1,
+    18.4
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_DP1_L",
+   "mesh": "Hand_DP1_R",
+   "users": 2,
+   "tris": 22900,
+   "verts": 11452,
+   "colls": [
+    "Hand_L"
+   ],
+   "mods": [],
+   "dims": [
+    14.8,
+    23.5,
+    18.5
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_DP1_R",
+   "mesh": "Hand_DP1_R",
+   "users": 2,
+   "tris": 22900,
+   "verts": 11452,
+   "colls": [
+    "Hand_R"
+   ],
+   "mods": [],
+   "dims": [
+    14.8,
+    23.5,
+    18.5
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_DP2_L",
+   "mesh": "Hand_DP2_R",
+   "users": 2,
+   "tris": 10272,
+   "verts": 5138,
+   "colls": [
+    "Hand_L"
+   ],
+   "mods": [],
+   "dims": [
+    9.1,
+    12.7,
+    14.8
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_DP2_R",
+   "mesh": "Hand_DP2_R",
+   "users": 2,
+   "tris": 10272,
+   "verts": 5138,
+   "colls": [
+    "Hand_R"
+   ],
+   "mods": [],
+   "dims": [
+    9.1,
+    12.7,
+    14.8
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_DP3_L",
+   "mesh": "Hand_DP3_R",
+   "users": 2,
+   "tris": 11444,
+   "verts": 5724,
+   "colls": [
+    "Hand_L"
+   ],
+   "mods": [],
+   "dims": [
+    9.2,
+    12.8,
+    16.0
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_DP3_R",
+   "mesh": "Hand_DP3_R",
+   "users": 2,
+   "tris": 11444,
+   "verts": 5724,
+   "colls": [
+    "Hand_R"
+   ],
+   "mods": [],
+   "dims": [
+    9.2,
+    12.8,
+    16.0
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_DP4_L",
+   "mesh": "Hand_DP4_R",
+   "users": 2,
+   "tris": 10924,
+   "verts": 5464,
+   "colls": [
+    "Hand_L"
+   ],
+   "mods": [],
+   "dims": [
+    9.2,
+    10.5,
+    16.9
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_DP4_R",
+   "mesh": "Hand_DP4_R",
+   "users": 2,
+   "tris": 10924,
+   "verts": 5464,
+   "colls": [
+    "Hand_R"
+   ],
+   "mods": [],
+   "dims": [
+    9.2,
+    10.5,
+    16.9
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_DP5_L",
+   "mesh": "Hand_DP5_R",
+   "users": 2,
+   "tris": 7564,
+   "verts": 3784,
+   "colls": [
+    "Hand_L"
+   ],
+   "mods": [],
+   "dims": [
+    7.5,
+    11.5,
+    12.9
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_DP5_R",
+   "mesh": "Hand_DP5_R",
+   "users": 2,
+   "tris": 7564,
+   "verts": 3784,
+   "colls": [
+    "Hand_R"
+   ],
+   "mods": [],
+   "dims": [
+    7.5,
+    11.5,
+    12.9
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_Hamate_L",
+   "mesh": "Hand_Hamate_R",
+   "users": 2,
+   "tris": 36900,
+   "verts": 18452,
+   "colls": [
+    "Hand_L"
+   ],
+   "mods": [],
+   "dims": [
+    14.8,
+    16.4,
+    29.5
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_Hamate_R",
+   "mesh": "Hand_Hamate_R",
+   "users": 2,
+   "tris": 36900,
+   "verts": 18452,
+   "colls": [
+    "Hand_R"
+   ],
+   "mods": [],
+   "dims": [
+    14.8,
+    16.4,
+    29.5
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_Lunate_L",
+   "mesh": "Hand_Lunate_R",
+   "users": 2,
+   "tris": 24948,
+   "verts": 12476,
+   "colls": [
+    "Hand_L"
+   ],
+   "mods": [],
+   "dims": [
+    15.6,
+    12.5,
+    18.5
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_Lunate_R",
+   "mesh": "Hand_Lunate_R",
+   "users": 2,
+   "tris": 24948,
+   "verts": 12476,
+   "colls": [
+    "Hand_R"
+   ],
+   "mods": [],
+   "dims": [
+    15.6,
+    12.5,
+    18.5
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_MC1_L",
+   "mesh": "Hand_MC1_R",
+   "users": 2,
+   "tris": 70772,
+   "verts": 35388,
+   "colls": [
+    "Hand_L"
+   ],
+   "mods": [],
+   "dims": [
+    37.1,
+    39.9,
+    31.8
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_MC1_R",
+   "mesh": "Hand_MC1_R",
+   "users": 2,
+   "tris": 70772,
+   "verts": 35388,
+   "colls": [
+    "Hand_R"
+   ],
+   "mods": [],
+   "dims": [
+    37.1,
+    39.9,
+    31.8
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_MC2_L",
+   "mesh": "Hand_MC2_R",
+   "users": 2,
+   "tris": 82356,
+   "verts": 41180,
+   "colls": [
+    "Hand_L"
+   ],
+   "mods": [],
+   "dims": [
+    29.2,
+    66.7,
+    28.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_MC2_R",
+   "mesh": "Hand_MC2_R",
+   "users": 2,
+   "tris": 82356,
+   "verts": 41180,
+   "colls": [
+    "Hand_R"
+   ],
+   "mods": [],
+   "dims": [
+    29.2,
+    66.7,
+    28.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_MC3_L",
+   "mesh": "Hand_MC3_R",
+   "users": 2,
+   "tris": 79496,
+   "verts": 39750,
+   "colls": [
+    "Hand_L"
+   ],
+   "mods": [],
+   "dims": [
+    19.6,
+    64.7,
+    32.6
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_MC3_R",
+   "mesh": "Hand_MC3_R",
+   "users": 2,
+   "tris": 79496,
+   "verts": 39750,
+   "colls": [
+    "Hand_R"
+   ],
+   "mods": [],
+   "dims": [
+    19.6,
+    64.7,
+    32.6
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_MC4_L",
+   "mesh": "Hand_MC4_R",
+   "users": 2,
+   "tris": 57792,
+   "verts": 28898,
+   "colls": [
+    "Hand_L"
+   ],
+   "mods": [],
+   "dims": [
+    13.2,
+    57.8,
+    26.3
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_MC4_R",
+   "mesh": "Hand_MC4_R",
+   "users": 2,
+   "tris": 57792,
+   "verts": 28898,
+   "colls": [
+    "Hand_R"
+   ],
+   "mods": [],
+   "dims": [
+    13.2,
+    57.8,
+    26.3
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_MC5_L",
+   "mesh": "Hand_MC5_R",
+   "users": 2,
+   "tris": 59340,
+   "verts": 29672,
+   "colls": [
+    "Hand_L"
+   ],
+   "mods": [],
+   "dims": [
+    20.7,
+    54.5,
+    26.6
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_MC5_R",
+   "mesh": "Hand_MC5_R",
+   "users": 2,
+   "tris": 59340,
+   "verts": 29672,
+   "colls": [
+    "Hand_R"
+   ],
+   "mods": [],
+   "dims": [
+    20.7,
+    54.5,
+    26.6
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_MP2_L",
+   "mesh": "Hand_MP2_R",
+   "users": 2,
+   "tris": 22736,
+   "verts": 11370,
+   "colls": [
+    "Hand_L"
+   ],
+   "mods": [],
+   "dims": [
+    16.2,
+    20.4,
+    21.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_MP2_R",
+   "mesh": "Hand_MP2_R",
+   "users": 2,
+   "tris": 22736,
+   "verts": 11370,
+   "colls": [
+    "Hand_R"
+   ],
+   "mods": [],
+   "dims": [
+    16.2,
+    20.4,
+    21.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_MP3_L",
+   "mesh": "Hand_MP3_R",
+   "users": 2,
+   "tris": 29100,
+   "verts": 14552,
+   "colls": [
+    "Hand_L"
+   ],
+   "mods": [],
+   "dims": [
+    14.8,
+    26.4,
+    23.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_MP3_R",
+   "mesh": "Hand_MP3_R",
+   "users": 2,
+   "tris": 29100,
+   "verts": 14552,
+   "colls": [
+    "Hand_R"
+   ],
+   "mods": [],
+   "dims": [
+    14.8,
+    26.4,
+    23.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_MP4_L",
+   "mesh": "Hand_MP4_R",
+   "users": 2,
+   "tris": 27672,
+   "verts": 13838,
+   "colls": [
+    "Hand_L"
+   ],
+   "mods": [],
+   "dims": [
+    13.5,
+    25.0,
+    23.3
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_MP4_R",
+   "mesh": "Hand_MP4_R",
+   "users": 2,
+   "tris": 27672,
+   "verts": 13838,
+   "colls": [
+    "Hand_R"
+   ],
+   "mods": [],
+   "dims": [
+    13.5,
+    25.0,
+    23.3
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_MP5_L",
+   "mesh": "Hand_MP5_R",
+   "users": 2,
+   "tris": 18464,
+   "verts": 9234,
+   "colls": [
+    "Hand_L"
+   ],
+   "mods": [],
+   "dims": [
+    14.2,
+    20.1,
+    17.2
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_MP5_R",
+   "mesh": "Hand_MP5_R",
+   "users": 2,
+   "tris": 18464,
+   "verts": 9234,
+   "colls": [
+    "Hand_R"
+   ],
+   "mods": [],
+   "dims": [
+    14.2,
+    20.1,
+    17.2
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_Pisiform_L",
+   "mesh": "Hand_Pisiform_R",
+   "users": 2,
+   "tris": 6984,
+   "verts": 3494,
+   "colls": [
+    "Hand_L"
+   ],
+   "mods": [],
+   "dims": [
+    9.8,
+    8.2,
+    6.6
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_Pisiform_R",
+   "mesh": "Hand_Pisiform_R",
+   "users": 2,
+   "tris": 6984,
+   "verts": 3494,
+   "colls": [
+    "Hand_R"
+   ],
+   "mods": [],
+   "dims": [
+    9.8,
+    8.2,
+    6.6
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_PP1_L",
+   "mesh": "Hand_PP1_R",
+   "users": 2,
+   "tris": 31648,
+   "verts": 15826,
+   "colls": [
+    "Hand_L"
+   ],
+   "mods": [],
+   "dims": [
+    17.9,
+    29.4,
+    21.4
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_PP1_R",
+   "mesh": "Hand_PP1_R",
+   "users": 2,
+   "tris": 31648,
+   "verts": 15826,
+   "colls": [
+    "Hand_R"
+   ],
+   "mods": [],
+   "dims": [
+    17.9,
+    29.4,
+    21.4
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_PP2_L",
+   "mesh": "Hand_PP2_R",
+   "users": 2,
+   "tris": 42288,
+   "verts": 21146,
+   "colls": [
+    "Hand_L"
+   ],
+   "mods": [],
+   "dims": [
+    22.9,
+    37.2,
+    23.2
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_PP2_R",
+   "mesh": "Hand_PP2_R",
+   "users": 2,
+   "tris": 42288,
+   "verts": 21146,
+   "colls": [
+    "Hand_R"
+   ],
+   "mods": [],
+   "dims": [
+    22.9,
+    37.2,
+    23.2
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_PP3_L",
+   "mesh": "Hand_PP3_R",
+   "users": 2,
+   "tris": 48820,
+   "verts": 24412,
+   "colls": [
+    "Hand_L"
+   ],
+   "mods": [],
+   "dims": [
+    18.7,
+    39.3,
+    29.2
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_PP3_R",
+   "mesh": "Hand_PP3_R",
+   "users": 2,
+   "tris": 48820,
+   "verts": 24412,
+   "colls": [
+    "Hand_R"
+   ],
+   "mods": [],
+   "dims": [
+    18.7,
+    39.3,
+    29.2
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_PP4_L",
+   "mesh": "Hand_PP4_R",
+   "users": 2,
+   "tris": 42520,
+   "verts": 21262,
+   "colls": [
+    "Hand_L"
+   ],
+   "mods": [],
+   "dims": [
+    14.4,
+    37.9,
+    25.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_PP4_R",
+   "mesh": "Hand_PP4_R",
+   "users": 2,
+   "tris": 42520,
+   "verts": 21262,
+   "colls": [
+    "Hand_R"
+   ],
+   "mods": [],
+   "dims": [
+    14.4,
+    37.9,
+    25.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_PP5_L",
+   "mesh": "Hand_PP5_R",
+   "users": 2,
+   "tris": 30640,
+   "verts": 15322,
+   "colls": [
+    "Hand_L"
+   ],
+   "mods": [],
+   "dims": [
+    14.4,
+    32.0,
+    20.0
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_PP5_R",
+   "mesh": "Hand_PP5_R",
+   "users": 2,
+   "tris": 30640,
+   "verts": 15322,
+   "colls": [
+    "Hand_R"
+   ],
+   "mods": [],
+   "dims": [
+    14.4,
+    32.0,
+    20.0
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_Scaphoid_L",
+   "mesh": "Hand_Scaphoid_R",
+   "users": 2,
+   "tris": 22776,
+   "verts": 11390,
+   "colls": [
+    "Hand_L"
+   ],
+   "mods": [],
+   "dims": [
+    21.9,
+    11.6,
+    17.3
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_Scaphoid_R",
+   "mesh": "Hand_Scaphoid_R",
+   "users": 2,
+   "tris": 22776,
+   "verts": 11390,
+   "colls": [
+    "Hand_R"
+   ],
+   "mods": [],
+   "dims": [
+    21.9,
+    11.6,
+    17.3
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_Sesamoid_MC1_a_L",
+   "mesh": "Hand_Sesamoid_MC1_a_R",
+   "users": 2,
+   "tris": 1672,
+   "verts": 838,
+   "colls": [
+    "Hand_L"
+   ],
+   "mods": [],
+   "dims": [
+    4.0,
+    4.3,
+    4.0
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_Sesamoid_MC1_a_R",
+   "mesh": "Hand_Sesamoid_MC1_a_R",
+   "users": 2,
+   "tris": 1672,
+   "verts": 838,
+   "colls": [
+    "Hand_R"
+   ],
+   "mods": [],
+   "dims": [
+    4.0,
+    4.3,
+    4.0
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_Sesamoid_MC1_b_L",
+   "mesh": "Hand_Sesamoid_MC1_b_R",
+   "users": 2,
+   "tris": 1660,
+   "verts": 832,
+   "colls": [
+    "Hand_L"
+   ],
+   "mods": [],
+   "dims": [
+    3.9,
+    4.3,
+    4.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_Sesamoid_MC1_b_R",
+   "mesh": "Hand_Sesamoid_MC1_b_R",
+   "users": 2,
+   "tris": 1660,
+   "verts": 832,
+   "colls": [
+    "Hand_R"
+   ],
+   "mods": [],
+   "dims": [
+    3.9,
+    4.3,
+    4.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_Sesamoid_MC5_a_L",
+   "mesh": "Hand_Sesamoid_MC5_a_R",
+   "users": 2,
+   "tris": 984,
+   "verts": 494,
+   "colls": [
+    "Hand_L"
+   ],
+   "mods": [],
+   "dims": [
+    3.2,
+    3.6,
+    2.5
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_Sesamoid_MC5_a_R",
+   "mesh": "Hand_Sesamoid_MC5_a_R",
+   "users": 2,
+   "tris": 984,
+   "verts": 494,
+   "colls": [
+    "Hand_R"
+   ],
+   "mods": [],
+   "dims": [
+    3.2,
+    3.6,
+    2.5
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_Trapezium_L",
+   "mesh": "Hand_Trapezium_R",
+   "users": 2,
+   "tris": 29968,
+   "verts": 14986,
+   "colls": [
+    "Hand_L"
+   ],
+   "mods": [],
+   "dims": [
+    14.8,
+    17.8,
+    19.7
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_Trapezium_R",
+   "mesh": "Hand_Trapezium_R",
+   "users": 2,
+   "tris": 29968,
+   "verts": 14986,
+   "colls": [
+    "Hand_R"
+   ],
+   "mods": [],
+   "dims": [
+    14.8,
+    17.8,
+    19.7
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_Trapezoid_L",
+   "mesh": "Hand_Trapezoid_R",
+   "users": 2,
+   "tris": 16344,
+   "verts": 8174,
+   "colls": [
+    "Hand_L"
+   ],
+   "mods": [],
+   "dims": [
+    11.7,
+    12.4,
+    15.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_Trapezoid_R",
+   "mesh": "Hand_Trapezoid_R",
+   "users": 2,
+   "tris": 16344,
+   "verts": 8174,
+   "colls": [
+    "Hand_R"
+   ],
+   "mods": [],
+   "dims": [
+    11.7,
+    12.4,
+    15.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_Triquetrum_L",
+   "mesh": "Hand_Triquetrum_R",
+   "users": 2,
+   "tris": 15848,
+   "verts": 7926,
+   "colls": [
+    "Hand_L"
+   ],
+   "mods": [],
+   "dims": [
+    10.6,
+    12.8,
+    14.6
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hand_Triquetrum_R",
+   "mesh": "Hand_Triquetrum_R",
+   "users": 2,
+   "tris": 15848,
+   "verts": 7926,
+   "colls": [
+    "Hand_R"
+   ],
+   "mods": [],
+   "dims": [
+    10.6,
+    12.8,
+    14.6
+   ],
+   "hidden": false
+  },
+  {
+   "name": "HipBone_L",
+   "mesh": "HipBone_L",
+   "users": 1,
+   "tris": 451936,
+   "verts": 225968,
+   "colls": [
+    "LowerBody"
+   ],
+   "mods": [],
+   "dims": [
+    139.2,
+    134.9,
+    201.7
+   ],
+   "hidden": false
+  },
+  {
+   "name": "HipBone_R",
+   "mesh": "HipBone_R",
+   "users": 1,
+   "tris": 451936,
+   "verts": 225968,
+   "colls": [
+    "LowerBody"
+   ],
+   "mods": [],
+   "dims": [
+    139.2,
+    134.9,
+    201.7
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Humerus_L",
+   "mesh": "Humerus_R.001",
+   "users": 2,
+   "tris": 478256,
+   "verts": 239130,
+   "colls": [
+    "Arms"
+   ],
+   "mods": [],
+   "dims": [
+    98.4,
+    44.7,
+    300.5
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Humerus_R",
+   "mesh": "Humerus_R.001",
+   "users": 2,
+   "tris": 478256,
+   "verts": 239130,
+   "colls": [
+    "Arms"
+   ],
+   "mods": [],
+   "dims": [
+    98.4,
+    44.7,
+    300.5
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Hyoid",
+   "mesh": "Hyoid",
+   "users": 1,
+   "tris": 66252,
+   "verts": 33128,
+   "colls": [
+    "Skull_HyoidBone"
+   ],
+   "mods": [],
+   "dims": [
+    46.7,
+    33.8,
+    18.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Incus_L",
+   "mesh": "Incus_L",
+   "users": 1,
+   "tris": 38672,
+   "verts": 19338,
+   "colls": [
+    "Skull_Ossicles"
+   ],
+   "mods": [],
+   "dims": [
+    5.4,
+    4.7,
+    5.3
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Incus_R",
+   "mesh": "Incus_R",
+   "users": 1,
+   "tris": 38672,
+   "verts": 19338,
+   "colls": [
+    "Skull_Ossicles"
+   ],
+   "mods": [],
+   "dims": [
+    5.4,
+    4.7,
+    5.3
+   ],
+   "hidden": false
+  },
+  {
+   "name": "InfConcha_L",
+   "mesh": "InfConcha_L",
+   "users": 1,
+   "tris": 45832,
+   "verts": 22918,
+   "colls": [
+    "Skull_Face"
+   ],
+   "mods": [],
+   "dims": [
+    10.9,
+    34.7,
+    15.0
+   ],
+   "hidden": false
+  },
+  {
+   "name": "InfConcha_R",
+   "mesh": "InfConcha_R",
+   "users": 1,
+   "tris": 49496,
+   "verts": 24750,
+   "colls": [
+    "Skull_Face"
+   ],
+   "mods": [],
+   "dims": [
+    9.6,
+    35.6,
+    19.4
+   ],
+   "hidden": false
+  },
+  {
+   "name": "IntCuneiform_L",
+   "mesh": "IntCuneiform",
+   "users": 2,
+   "tris": 13672,
+   "verts": 6838,
+   "colls": [
+    "Foot_L"
+   ],
+   "mods": [],
+   "dims": [
+    16.2,
+    20.6,
+    21.8
+   ],
+   "hidden": false
+  },
+  {
+   "name": "IntCuneiform_R",
+   "mesh": "IntCuneiform",
+   "users": 2,
+   "tris": 13672,
+   "verts": 6838,
+   "colls": [
+    "Foot_R"
+   ],
+   "mods": [],
+   "dims": [
+    16.2,
+    20.6,
+    21.8
+   ],
+   "hidden": false
+  },
+  {
+   "name": "L1",
+   "mesh": "L1",
+   "users": 1,
+   "tris": 142652,
+   "verts": 71326,
+   "colls": [
+    "LowerBody"
+   ],
+   "mods": [],
+   "dims": [
+    68.4,
+    78.2,
+    55.4
+   ],
+   "hidden": false
+  },
+  {
+   "name": "L2",
+   "mesh": "L2",
+   "users": 1,
+   "tris": 151036,
+   "verts": 75518,
+   "colls": [
+    "LowerBody"
+   ],
+   "mods": [],
+   "dims": [
+    77.2,
+    78.4,
+    46.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "L3",
+   "mesh": "L3",
+   "users": 1,
+   "tris": 154876,
+   "verts": 77438,
+   "colls": [
+    "LowerBody"
+   ],
+   "mods": [],
+   "dims": [
+    77.0,
+    83.8,
+    40.6
+   ],
+   "hidden": false
+  },
+  {
+   "name": "L4",
+   "mesh": "L4",
+   "users": 1,
+   "tris": 166564,
+   "verts": 83282,
+   "colls": [
+    "LowerBody"
+   ],
+   "mods": [],
+   "dims": [
+    81.9,
+    82.1,
+    43.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "L5",
+   "mesh": "L5",
+   "users": 1,
+   "tris": 185368,
+   "verts": 92684,
+   "colls": [
+    "LowerBody"
+   ],
+   "mods": [],
+   "dims": [
+    98.1,
+    78.8,
+    48.7
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Lacrimal_L",
+   "mesh": "Lacrimal_L",
+   "users": 1,
+   "tris": 33204,
+   "verts": 16604,
+   "colls": [
+    "Skull_Face"
+   ],
+   "mods": [],
+   "dims": [
+    10.2,
+    11.6,
+    28.0
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Lacrimal_R",
+   "mesh": "Lacrimal_R",
+   "users": 1,
+   "tris": 31416,
+   "verts": 15710,
+   "colls": [
+    "Skull_Face"
+   ],
+   "mods": [],
+   "dims": [
+    10.4,
+    12.8,
+    24.3
+   ],
+   "hidden": false
+  },
+  {
+   "name": "LatCuneiform_L",
+   "mesh": "LatCuneiform",
+   "users": 2,
+   "tris": 19144,
+   "verts": 9574,
+   "colls": [
+    "Foot_L"
+   ],
+   "mods": [],
+   "dims": [
+    20.3,
+    24.2,
+    24.5
+   ],
+   "hidden": false
+  },
+  {
+   "name": "LatCuneiform_R",
+   "mesh": "LatCuneiform",
+   "users": 2,
+   "tris": 19144,
+   "verts": 9574,
+   "colls": [
+    "Foot_R"
+   ],
+   "mods": [],
+   "dims": [
+    20.3,
+    24.2,
+    24.5
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Malleus_L",
+   "mesh": "Malleus_L",
+   "users": 1,
+   "tris": 35420,
+   "verts": 17712,
+   "colls": [
+    "Skull_Ossicles"
+   ],
+   "mods": [],
+   "dims": [
+    5.7,
+    2.6,
+    7.2
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Malleus_R",
+   "mesh": "Malleus_R",
+   "users": 1,
+   "tris": 35420,
+   "verts": 17712,
+   "colls": [
+    "Skull_Ossicles"
+   ],
+   "mods": [],
+   "dims": [
+    5.7,
+    2.6,
+    7.2
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Mandible",
+   "mesh": "Mandible.001",
+   "users": 1,
+   "tris": 399998,
+   "verts": 200001,
+   "colls": [
+    "Skull_Jaw"
+   ],
+   "mods": [],
+   "dims": [
+    111.9,
+    83.0,
+    81.6
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Manubrium",
+   "mesh": "Manubrium",
+   "users": 1,
+   "tris": 121448,
+   "verts": 60726,
+   "colls": [
+    "Sternum"
+   ],
+   "mods": [],
+   "dims": [
+    53.6,
+    46.4,
+    43.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Maxilla_L",
+   "mesh": "Maxilla_L.001",
+   "users": 1,
+   "tris": 400016,
+   "verts": 199998,
+   "colls": [
+    "Skull_Face"
+   ],
+   "mods": [],
+   "dims": [
+    45.6,
+    53.5,
+    70.4
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Maxilla_R",
+   "mesh": "Maxilla_R.001",
+   "users": 1,
+   "tris": 400014,
+   "verts": 199999,
+   "colls": [
+    "Skull_Face"
+   ],
+   "mods": [],
+   "dims": [
+    45.6,
+    53.5,
+    70.3
+   ],
+   "hidden": false
+  },
+  {
+   "name": "MedCuneiform_L",
+   "mesh": "MedCuneiform",
+   "users": 2,
+   "tris": 27744,
+   "verts": 13874,
+   "colls": [
+    "Foot_L"
+   ],
+   "mods": [],
+   "dims": [
+    21.4,
+    32.3,
+    30.0
+   ],
+   "hidden": false
+  },
+  {
+   "name": "MedCuneiform_R",
+   "mesh": "MedCuneiform",
+   "users": 2,
+   "tris": 27744,
+   "verts": 13874,
+   "colls": [
+    "Foot_R"
+   ],
+   "mods": [],
+   "dims": [
+    21.4,
+    32.3,
+    30.0
+   ],
+   "hidden": false
+  },
+  {
+   "name": "MP2_L",
+   "mesh": "MP2",
+   "users": 2,
+   "tris": 26648,
+   "verts": 13326,
+   "colls": [
+    "Foot_L"
+   ],
+   "mods": [],
+   "dims": [
+    9.7,
+    15.4,
+    8.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "MP2_R",
+   "mesh": "MP2",
+   "users": 2,
+   "tris": 26648,
+   "verts": 13326,
+   "colls": [
+    "Foot_R"
+   ],
+   "mods": [],
+   "dims": [
+    9.7,
+    15.4,
+    8.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "MP3_L",
+   "mesh": "MP3",
+   "users": 2,
+   "tris": 25088,
+   "verts": 12546,
+   "colls": [
+    "Foot_L"
+   ],
+   "mods": [],
+   "dims": [
+    8.4,
+    15.6,
+    7.5
+   ],
+   "hidden": false
+  },
+  {
+   "name": "MP3_R",
+   "mesh": "MP3",
+   "users": 2,
+   "tris": 25088,
+   "verts": 12546,
+   "colls": [
+    "Foot_R"
+   ],
+   "mods": [],
+   "dims": [
+    8.4,
+    15.6,
+    7.5
+   ],
+   "hidden": false
+  },
+  {
+   "name": "MP4_L",
+   "mesh": "MP4",
+   "users": 2,
+   "tris": 21760,
+   "verts": 10882,
+   "colls": [
+    "Foot_L"
+   ],
+   "mods": [],
+   "dims": [
+    8.9,
+    12.8,
+    7.6
+   ],
+   "hidden": false
+  },
+  {
+   "name": "MP4_R",
+   "mesh": "MP4",
+   "users": 2,
+   "tris": 21760,
+   "verts": 10882,
+   "colls": [
+    "Foot_R"
+   ],
+   "mods": [],
+   "dims": [
+    8.9,
+    12.8,
+    7.6
+   ],
+   "hidden": false
+  },
+  {
+   "name": "MP5_L",
+   "mesh": "MP5",
+   "users": 2,
+   "tris": 10860,
+   "verts": 5432,
+   "colls": [
+    "Foot_L"
+   ],
+   "mods": [],
+   "dims": [
+    7.4,
+    6.0,
+    5.9
+   ],
+   "hidden": false
+  },
+  {
+   "name": "MP5_R",
+   "mesh": "MP5",
+   "users": 2,
+   "tris": 10860,
+   "verts": 5432,
+   "colls": [
+    "Foot_R"
+   ],
+   "mods": [],
+   "dims": [
+    7.4,
+    6.0,
+    5.9
+   ],
+   "hidden": false
+  },
+  {
+   "name": "MT1_L",
+   "mesh": "MT1",
+   "users": 2,
+   "tris": 130932,
+   "verts": 65468,
+   "colls": [
+    "Foot_L"
+   ],
+   "mods": [],
+   "dims": [
+    26.5,
+    58.0,
+    41.9
+   ],
+   "hidden": false
+  },
+  {
+   "name": "MT1_R",
+   "mesh": "MT1",
+   "users": 2,
+   "tris": 130932,
+   "verts": 65468,
+   "colls": [
+    "Foot_R"
+   ],
+   "mods": [],
+   "dims": [
+    26.5,
+    58.0,
+    41.9
+   ],
+   "hidden": false
+  },
+  {
+   "name": "MT2_L",
+   "mesh": "MT2",
+   "users": 2,
+   "tris": 83752,
+   "verts": 41878,
+   "colls": [
+    "Foot_L"
+   ],
+   "mods": [],
+   "dims": [
+    17.0,
+    65.7,
+    46.5
+   ],
+   "hidden": false
+  },
+  {
+   "name": "MT2_R",
+   "mesh": "MT2",
+   "users": 2,
+   "tris": 83752,
+   "verts": 41878,
+   "colls": [
+    "Foot_R"
+   ],
+   "mods": [],
+   "dims": [
+    17.0,
+    65.7,
+    46.5
+   ],
+   "hidden": false
+  },
+  {
+   "name": "MT3_L",
+   "mesh": "MT3",
+   "users": 2,
+   "tris": 82416,
+   "verts": 41210,
+   "colls": [
+    "Foot_L"
+   ],
+   "mods": [],
+   "dims": [
+    16.4,
+    64.2,
+    41.2
+   ],
+   "hidden": false
+  },
+  {
+   "name": "MT3_R",
+   "mesh": "MT3",
+   "users": 2,
+   "tris": 82416,
+   "verts": 41210,
+   "colls": [
+    "Foot_R"
+   ],
+   "mods": [],
+   "dims": [
+    16.4,
+    64.2,
+    41.2
+   ],
+   "hidden": false
+  },
+  {
+   "name": "MT4_L",
+   "mesh": "MT4",
+   "users": 2,
+   "tris": 79032,
+   "verts": 39518,
+   "colls": [
+    "Foot_L"
+   ],
+   "mods": [],
+   "dims": [
+    20.3,
+    64.2,
+    34.2
+   ],
+   "hidden": false
+  },
+  {
+   "name": "MT4_R",
+   "mesh": "MT4",
+   "users": 2,
+   "tris": 79032,
+   "verts": 39518,
+   "colls": [
+    "Foot_R"
+   ],
+   "mods": [],
+   "dims": [
+    20.3,
+    64.2,
+    34.2
+   ],
+   "hidden": false
+  },
+  {
+   "name": "MT5_L",
+   "mesh": "MT5",
+   "users": 2,
+   "tris": 97428,
+   "verts": 48716,
+   "colls": [
+    "Foot_L"
+   ],
+   "mods": [],
+   "dims": [
+    28.1,
+    70.8,
+    28.8
+   ],
+   "hidden": false
+  },
+  {
+   "name": "MT5_R",
+   "mesh": "MT5",
+   "users": 2,
+   "tris": 97428,
+   "verts": 48716,
+   "colls": [
+    "Foot_R"
+   ],
+   "mods": [],
+   "dims": [
+    28.1,
+    70.8,
+    28.8
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Nasal_L",
+   "mesh": "Nasal_L",
+   "users": 1,
+   "tris": 36216,
+   "verts": 18110,
+   "colls": [
+    "Skull_Face"
+   ],
+   "mods": [],
+   "dims": [
+    9.9,
+    19.2,
+    30.4
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Nasal_R",
+   "mesh": "Nasal_R",
+   "users": 1,
+   "tris": 30916,
+   "verts": 15460,
+   "colls": [
+    "Skull_Face"
+   ],
+   "mods": [],
+   "dims": [
+    8.2,
+    20.7,
+    30.9
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Navicular_L",
+   "mesh": "Navicular",
+   "users": 2,
+   "tris": 28284,
+   "verts": 14144,
+   "colls": [
+    "Foot_L"
+   ],
+   "mods": [],
+   "dims": [
+    37.5,
+    21.7,
+    23.7
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Navicular_R",
+   "mesh": "Navicular",
+   "users": 2,
+   "tris": 28284,
+   "verts": 14144,
+   "colls": [
+    "Foot_R"
+   ],
+   "mods": [],
+   "dims": [
+    37.5,
+    21.7,
+    23.7
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Occipital",
+   "mesh": "Occipital.001",
+   "users": 1,
+   "tris": 400000,
+   "verts": 199996,
+   "colls": [
+    "Skull_Cranium"
+   ],
+   "mods": [],
+   "dims": [
+    119.7,
+    116.2,
+    103.8
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Palatine_L",
+   "mesh": "Palatine_L",
+   "users": 1,
+   "tris": 122420,
+   "verts": 61212,
+   "colls": [
+    "Skull_Face"
+   ],
+   "mods": [],
+   "dims": [
+    27.3,
+    35.3,
+    42.2
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Palatine_R",
+   "mesh": "Palatine_R",
+   "users": 1,
+   "tris": 123408,
+   "verts": 61706,
+   "colls": [
+    "Skull_Face"
+   ],
+   "mods": [],
+   "dims": [
+    27.3,
+    35.2,
+    42.0
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Parietal_L",
+   "mesh": "Parietal_L.001",
+   "users": 1,
+   "tris": 399998,
+   "verts": 200001,
+   "colls": [
+    "Skull_Cranium"
+   ],
+   "mods": [],
+   "dims": [
+    80.7,
+    142.5,
+    115.7
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Parietal_R",
+   "mesh": "Parietal_R.001",
+   "users": 1,
+   "tris": 399998,
+   "verts": 200001,
+   "colls": [
+    "Skull_Cranium"
+   ],
+   "mods": [],
+   "dims": [
+    79.3,
+    139.5,
+    115.7
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Patella_L",
+   "mesh": "Patella_R.001",
+   "users": 2,
+   "tris": 57184,
+   "verts": 28594,
+   "colls": [
+    "LowerBody"
+   ],
+   "mods": [],
+   "dims": [
+    40.6,
+    21.5,
+    38.4
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Patella_R",
+   "mesh": "Patella_R.001",
+   "users": 2,
+   "tris": 57184,
+   "verts": 28594,
+   "colls": [
+    "LowerBody"
+   ],
+   "mods": [],
+   "dims": [
+    40.6,
+    21.5,
+    38.4
+   ],
+   "hidden": false
+  },
+  {
+   "name": "PP1_L",
+   "mesh": "PP1",
+   "users": 2,
+   "tris": 79180,
+   "verts": 39592,
+   "colls": [
+    "Foot_L"
+   ],
+   "mods": [],
+   "dims": [
+    19.3,
+    32.7,
+    16.6
+   ],
+   "hidden": false
+  },
+  {
+   "name": "PP1_R",
+   "mesh": "PP1",
+   "users": 2,
+   "tris": 79180,
+   "verts": 39592,
+   "colls": [
+    "Foot_R"
+   ],
+   "mods": [],
+   "dims": [
+    19.3,
+    32.7,
+    16.6
+   ],
+   "hidden": false
+  },
+  {
+   "name": "PP2_L",
+   "mesh": "PP2",
+   "users": 2,
+   "tris": 36132,
+   "verts": 18068,
+   "colls": [
+    "Foot_L"
+   ],
+   "mods": [],
+   "dims": [
+    13.5,
+    26.5,
+    11.7
+   ],
+   "hidden": false
+  },
+  {
+   "name": "PP2_R",
+   "mesh": "PP2",
+   "users": 2,
+   "tris": 36132,
+   "verts": 18068,
+   "colls": [
+    "Foot_R"
+   ],
+   "mods": [],
+   "dims": [
+    13.5,
+    26.5,
+    11.7
+   ],
+   "hidden": false
+  },
+  {
+   "name": "PP3_L",
+   "mesh": "PP3",
+   "users": 2,
+   "tris": 32828,
+   "verts": 16416,
+   "colls": [
+    "Foot_L"
+   ],
+   "mods": [],
+   "dims": [
+    12.1,
+    27.8,
+    10.8
+   ],
+   "hidden": false
+  },
+  {
+   "name": "PP3_R",
+   "mesh": "PP3",
+   "users": 2,
+   "tris": 32828,
+   "verts": 16416,
+   "colls": [
+    "Foot_R"
+   ],
+   "mods": [],
+   "dims": [
+    12.1,
+    27.8,
+    10.8
+   ],
+   "hidden": false
+  },
+  {
+   "name": "PP4_L",
+   "mesh": "PP4",
+   "users": 2,
+   "tris": 30824,
+   "verts": 15414,
+   "colls": [
+    "Foot_L"
+   ],
+   "mods": [],
+   "dims": [
+    14.1,
+    23.9,
+    12.5
+   ],
+   "hidden": false
+  },
+  {
+   "name": "PP4_R",
+   "mesh": "PP4",
+   "users": 2,
+   "tris": 30824,
+   "verts": 15414,
+   "colls": [
+    "Foot_R"
+   ],
+   "mods": [],
+   "dims": [
+    14.1,
+    23.9,
+    12.5
+   ],
+   "hidden": false
+  },
+  {
+   "name": "PP5_L",
+   "mesh": "PP5",
+   "users": 2,
+   "tris": 31456,
+   "verts": 15730,
+   "colls": [
+    "Foot_L"
+   ],
+   "mods": [],
+   "dims": [
+    14.2,
+    24.6,
+    9.3
+   ],
+   "hidden": false
+  },
+  {
+   "name": "PP5_R",
+   "mesh": "PP5",
+   "users": 2,
+   "tris": 31456,
+   "verts": 15730,
+   "colls": [
+    "Foot_R"
+   ],
+   "mods": [],
+   "dims": [
+    14.2,
+    24.6,
+    9.3
+   ],
+   "hidden": false
+  },
+  {
+   "name": "PubicSymphysis",
+   "mesh": "PubicSymphysis.001",
+   "users": 1,
+   "tris": 37984,
+   "verts": 18994,
+   "colls": [
+    "LowerBody"
+   ],
+   "mods": [],
+   "dims": [
+    12.7,
+    31.4,
+    29.7
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Radius_L",
+   "mesh": "Radius_R.001",
+   "users": 2,
+   "tris": 199240,
+   "verts": 99622,
+   "colls": [
+    "Arms"
+   ],
+   "mods": [],
+   "dims": [
+    95.5,
+    31.9,
+    216.5
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Radius_R",
+   "mesh": "Radius_R.001",
+   "users": 2,
+   "tris": 199240,
+   "verts": 99622,
+   "colls": [
+    "Arms"
+   ],
+   "mods": [],
+   "dims": [
+    95.5,
+    31.9,
+    216.5
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Rib10_L",
+   "mesh": "Rib10_L",
+   "users": 1,
+   "tris": 111724,
+   "verts": 55864,
+   "colls": [
+    "Ribs"
+   ],
+   "mods": [],
+   "dims": [
+    104.4,
+    103.8,
+    132.6
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Rib10_R",
+   "mesh": "Rib10_R",
+   "users": 1,
+   "tris": 111628,
+   "verts": 55816,
+   "colls": [
+    "Ribs"
+   ],
+   "mods": [],
+   "dims": [
+    104.4,
+    103.7,
+    132.6
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Rib11_L",
+   "mesh": "Rib11_L",
+   "users": 1,
+   "tris": 81852,
+   "verts": 40928,
+   "colls": [
+    "Ribs"
+   ],
+   "mods": [],
+   "dims": [
+    91.1,
+    76.2,
+    111.0
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Rib11_R",
+   "mesh": "Rib11_R",
+   "users": 1,
+   "tris": 81824,
+   "verts": 40914,
+   "colls": [
+    "Ribs"
+   ],
+   "mods": [],
+   "dims": [
+    91.0,
+    76.2,
+    111.0
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Rib12_L",
+   "mesh": "Rib12_L",
+   "users": 1,
+   "tris": 47880,
+   "verts": 23942,
+   "colls": [
+    "Ribs"
+   ],
+   "mods": [],
+   "dims": [
+    66.3,
+    37.1,
+    75.9
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Rib12_R",
+   "mesh": "Rib12_R",
+   "users": 1,
+   "tris": 47880,
+   "verts": 23942,
+   "colls": [
+    "Ribs"
+   ],
+   "mods": [],
+   "dims": [
+    66.3,
+    37.1,
+    75.9
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Rib1_L",
+   "mesh": "Rib1_L",
+   "users": 1,
+   "tris": 58332,
+   "verts": 29168,
+   "colls": [
+    "Ribs"
+   ],
+   "mods": [],
+   "dims": [
+    52.9,
+    64.3,
+    58.7
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Rib1_R",
+   "mesh": "Rib1_R",
+   "users": 1,
+   "tris": 58332,
+   "verts": 29168,
+   "colls": [
+    "Ribs"
+   ],
+   "mods": [],
+   "dims": [
+    53.0,
+    64.3,
+    58.7
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Rib2_L",
+   "mesh": "Rib2_L",
+   "users": 1,
+   "tris": 102828,
+   "verts": 51416,
+   "colls": [
+    "Ribs"
+   ],
+   "mods": [],
+   "dims": [
+    79.1,
+    113.1,
+    83.4
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Rib2_R",
+   "mesh": "Rib2_R",
+   "users": 1,
+   "tris": 102844,
+   "verts": 51424,
+   "colls": [
+    "Ribs"
+   ],
+   "mods": [],
+   "dims": [
+    79.1,
+    113.1,
+    83.4
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Rib3_L",
+   "mesh": "Rib3_L",
+   "users": 1,
+   "tris": 123416,
+   "verts": 61710,
+   "colls": [
+    "Ribs"
+   ],
+   "mods": [],
+   "dims": [
+    92.5,
+    139.0,
+    89.9
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Rib3_R",
+   "mesh": "Rib3_R",
+   "users": 1,
+   "tris": 123248,
+   "verts": 61626,
+   "colls": [
+    "Ribs"
+   ],
+   "mods": [],
+   "dims": [
+    92.5,
+    139.0,
+    90.0
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Rib4_L",
+   "mesh": "Rib4_L",
+   "users": 1,
+   "tris": 147568,
+   "verts": 73786,
+   "colls": [
+    "Ribs"
+   ],
+   "mods": [],
+   "dims": [
+    101.0,
+    165.0,
+    101.7
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Rib4_R",
+   "mesh": "Rib4_R",
+   "users": 1,
+   "tris": 147272,
+   "verts": 73638,
+   "colls": [
+    "Ribs"
+   ],
+   "mods": [],
+   "dims": [
+    100.3,
+    165.0,
+    101.7
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Rib5_L",
+   "mesh": "Rib5_L",
+   "users": 1,
+   "tris": 164856,
+   "verts": 82430,
+   "colls": [
+    "Ribs"
+   ],
+   "mods": [],
+   "dims": [
+    109.2,
+    180.5,
+    116.2
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Rib5_R",
+   "mesh": "Rib5_R",
+   "users": 1,
+   "tris": 164952,
+   "verts": 82478,
+   "colls": [
+    "Ribs"
+   ],
+   "mods": [],
+   "dims": [
+    109.2,
+    180.5,
+    116.2
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Rib6_L",
+   "mesh": "Rib6_L",
+   "users": 1,
+   "tris": 174968,
+   "verts": 87486,
+   "colls": [
+    "Ribs"
+   ],
+   "mods": [],
+   "dims": [
+    117.6,
+    185.5,
+    125.9
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Rib6_R",
+   "mesh": "Rib6_R",
+   "users": 1,
+   "tris": 174580,
+   "verts": 87292,
+   "colls": [
+    "Ribs"
+   ],
+   "mods": [],
+   "dims": [
+    116.7,
+    185.4,
+    124.8
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Rib7_L",
+   "mesh": "Rib7_L",
+   "users": 1,
+   "tris": 171372,
+   "verts": 85688,
+   "colls": [
+    "Ribs"
+   ],
+   "mods": [],
+   "dims": [
+    120.7,
+    171.6,
+    131.6
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Rib7_R",
+   "mesh": "Rib7_R",
+   "users": 1,
+   "tris": 171480,
+   "verts": 85742,
+   "colls": [
+    "Ribs"
+   ],
+   "mods": [],
+   "dims": [
+    120.6,
+    171.6,
+    131.6
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Rib8_L",
+   "mesh": "Rib8_L",
+   "users": 1,
+   "tris": 140704,
+   "verts": 70354,
+   "colls": [
+    "Ribs"
+   ],
+   "mods": [],
+   "dims": [
+    116.6,
+    154.3,
+    133.2
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Rib8_R",
+   "mesh": "Rib8_R",
+   "users": 1,
+   "tris": 140768,
+   "verts": 70386,
+   "colls": [
+    "Ribs"
+   ],
+   "mods": [],
+   "dims": [
+    116.6,
+    154.3,
+    133.3
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Rib9_L",
+   "mesh": "Rib9_L",
+   "users": 1,
+   "tris": 127476,
+   "verts": 63740,
+   "colls": [
+    "Ribs"
+   ],
+   "mods": [],
+   "dims": [
+    110.5,
+    124.9,
+    131.8
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Rib9_R",
+   "mesh": "Rib9_R",
+   "users": 1,
+   "tris": 127524,
+   "verts": 63764,
+   "colls": [
+    "Ribs"
+   ],
+   "mods": [],
+   "dims": [
+    110.5,
+    124.9,
+    131.8
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Sacrum",
+   "mesh": "Sacrum",
+   "users": 1,
+   "tris": 499284,
+   "verts": 249614,
+   "colls": [
+    "LowerBody"
+   ],
+   "mods": [],
+   "dims": [
+    115.1,
+    86.2,
+    108.3
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Scapula_L",
+   "mesh": "Scapula_L",
+   "users": 1,
+   "tris": 755252,
+   "verts": 377628,
+   "colls": [
+    "ShoulderGirdle"
+   ],
+   "mods": [],
+   "dims": [
+    106.9,
+    105.5,
+    162.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Scapula_R",
+   "mesh": "Scapula_R",
+   "users": 1,
+   "tris": 755288,
+   "verts": 377646,
+   "colls": [
+    "ShoulderGirdle"
+   ],
+   "mods": [],
+   "dims": [
+    107.0,
+    105.5,
+    162.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Sesamoid_lat_L",
+   "mesh": "Sesamoid_lat",
+   "users": 2,
+   "tris": 13308,
+   "verts": 6656,
+   "colls": [
+    "Foot_L"
+   ],
+   "mods": [],
+   "dims": [
+    8.3,
+    11.6,
+    7.6
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Sesamoid_lat_R",
+   "mesh": "Sesamoid_lat",
+   "users": 2,
+   "tris": 13308,
+   "verts": 6656,
+   "colls": [
+    "Foot_R"
+   ],
+   "mods": [],
+   "dims": [
+    8.3,
+    11.6,
+    7.6
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Sesamoid_med_L",
+   "mesh": "Sesamoid_med",
+   "users": 2,
+   "tris": 10396,
+   "verts": 5200,
+   "colls": [
+    "Foot_L"
+   ],
+   "mods": [],
+   "dims": [
+    7.9,
+    11.0,
+    6.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Sesamoid_med_R",
+   "mesh": "Sesamoid_med",
+   "users": 2,
+   "tris": 10396,
+   "verts": 5200,
+   "colls": [
+    "Foot_R"
+   ],
+   "mods": [],
+   "dims": [
+    7.9,
+    11.0,
+    6.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Sphenoid",
+   "mesh": "Sphenoid.001",
+   "users": 1,
+   "tris": 400016,
+   "verts": 199990,
+   "colls": [
+    "Skull_Cranium"
+   ],
+   "mods": [],
+   "dims": [
+    108.9,
+    53.0,
+    67.8
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Stapes_L",
+   "mesh": "Stapes_L",
+   "users": 1,
+   "tris": 10352,
+   "verts": 5176,
+   "colls": [
+    "Skull_Ossicles"
+   ],
+   "mods": [],
+   "dims": [
+    3.3,
+    2.9,
+    2.4
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Stapes_R",
+   "mesh": "Stapes_R",
+   "users": 1,
+   "tris": 10352,
+   "verts": 5176,
+   "colls": [
+    "Skull_Ossicles"
+   ],
+   "mods": [],
+   "dims": [
+    3.3,
+    2.9,
+    2.4
+   ],
+   "hidden": false
+  },
+  {
+   "name": "SternumBody",
+   "mesh": "SternumBody",
+   "users": 1,
+   "tris": 202264,
+   "verts": 101134,
+   "colls": [
+    "Sternum"
+   ],
+   "mods": [],
+   "dims": [
+    43.8,
+    47.5,
+    106.8
+   ],
+   "hidden": false
+  },
+  {
+   "name": "T1",
+   "mesh": "T1",
+   "users": 1,
+   "tris": 106964,
+   "verts": 53482,
+   "colls": [
+    "Spine"
+   ],
+   "mods": [],
+   "dims": [
+    71.5,
+    68.1,
+    28.7
+   ],
+   "hidden": false
+  },
+  {
+   "name": "T10",
+   "mesh": "T10",
+   "users": 1,
+   "tris": 170056,
+   "verts": 85028,
+   "colls": [
+    "Spine"
+   ],
+   "mods": [],
+   "dims": [
+    63.7,
+    74.3,
+    55.7
+   ],
+   "hidden": false
+  },
+  {
+   "name": "T11",
+   "mesh": "T11",
+   "users": 1,
+   "tris": 164624,
+   "verts": 82312,
+   "colls": [
+    "Spine"
+   ],
+   "mods": [],
+   "dims": [
+    49.9,
+    77.5,
+    52.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "T12",
+   "mesh": "T12",
+   "users": 1,
+   "tris": 168592,
+   "verts": 84296,
+   "colls": [
+    "Spine"
+   ],
+   "mods": [],
+   "dims": [
+    42.1,
+    76.9,
+    50.2
+   ],
+   "hidden": false
+  },
+  {
+   "name": "T2",
+   "mesh": "T2",
+   "users": 1,
+   "tris": 116412,
+   "verts": 58206,
+   "colls": [
+    "Spine"
+   ],
+   "mods": [],
+   "dims": [
+    68.8,
+    68.7,
+    32.3
+   ],
+   "hidden": false
+  },
+  {
+   "name": "T3",
+   "mesh": "T3",
+   "users": 1,
+   "tris": 122184,
+   "verts": 61092,
+   "colls": [
+    "Spine"
+   ],
+   "mods": [],
+   "dims": [
+    63.1,
+    73.5,
+    38.2
+   ],
+   "hidden": false
+  },
+  {
+   "name": "T4",
+   "mesh": "T4",
+   "users": 1,
+   "tris": 123432,
+   "verts": 61716,
+   "colls": [
+    "Spine"
+   ],
+   "mods": [],
+   "dims": [
+    67.8,
+    67.6,
+    42.3
+   ],
+   "hidden": false
+  },
+  {
+   "name": "T5",
+   "mesh": "T5",
+   "users": 1,
+   "tris": 133284,
+   "verts": 66642,
+   "colls": [
+    "Spine"
+   ],
+   "mods": [],
+   "dims": [
+    69.1,
+    64.2,
+    55.5
+   ],
+   "hidden": false
+  },
+  {
+   "name": "T6",
+   "mesh": "T6",
+   "users": 1,
+   "tris": 137072,
+   "verts": 68536,
+   "colls": [
+    "Spine"
+   ],
+   "mods": [],
+   "dims": [
+    69.6,
+    62.2,
+    57.8
+   ],
+   "hidden": false
+  },
+  {
+   "name": "T7",
+   "mesh": "T7",
+   "users": 1,
+   "tris": 147548,
+   "verts": 73774,
+   "colls": [
+    "Spine"
+   ],
+   "mods": [],
+   "dims": [
+    70.9,
+    64.5,
+    60.5
+   ],
+   "hidden": false
+  },
+  {
+   "name": "T8",
+   "mesh": "T8",
+   "users": 1,
+   "tris": 146416,
+   "verts": 73208,
+   "colls": [
+    "Spine"
+   ],
+   "mods": [],
+   "dims": [
+    64.1,
+    69.2,
+    57.2
+   ],
+   "hidden": false
+  },
+  {
+   "name": "T9",
+   "mesh": "T9",
+   "users": 1,
+   "tris": 156132,
+   "verts": 78066,
+   "colls": [
+    "Spine"
+   ],
+   "mods": [],
+   "dims": [
+    65.6,
+    69.7,
+    56.3
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Talus_L",
+   "mesh": "Talus",
+   "users": 2,
+   "tris": 70636,
+   "verts": 35320,
+   "colls": [
+    "Foot_L"
+   ],
+   "mods": [],
+   "dims": [
+    41.3,
+    54.7,
+    32.5
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Talus_R",
+   "mesh": "Talus",
+   "users": 2,
+   "tris": 70636,
+   "verts": 35320,
+   "colls": [
+    "Foot_R"
+   ],
+   "mods": [],
+   "dims": [
+    41.3,
+    54.7,
+    32.5
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Temporal_L",
+   "mesh": "Temporal_L.001",
+   "users": 1,
+   "tris": 400002,
+   "verts": 199999,
+   "colls": [
+    "Skull_Cranium"
+   ],
+   "mods": [],
+   "dims": [
+    59.2,
+    96.2,
+    74.0
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Temporal_R",
+   "mesh": "Temporal_R.001",
+   "users": 1,
+   "tris": 400002,
+   "verts": 199999,
+   "colls": [
+    "Skull_Cranium"
+   ],
+   "mods": [],
+   "dims": [
+    59.4,
+    96.3,
+    73.9
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Tibia_L",
+   "mesh": "Tibia_R",
+   "users": 2,
+   "tris": 307568,
+   "verts": 153786,
+   "colls": [
+    "LowerBody"
+   ],
+   "mods": [],
+   "dims": [
+    72.9,
+    61.3,
+    371.3
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Tibia_R",
+   "mesh": "Tibia_R",
+   "users": 2,
+   "tris": 307568,
+   "verts": 153786,
+   "colls": [
+    "LowerBody"
+   ],
+   "mods": [],
+   "dims": [
+    72.9,
+    61.3,
+    371.3
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Tooth_11",
+   "mesh": "Tooth_11",
+   "users": 1,
+   "tris": 20220,
+   "verts": 10112,
+   "colls": [
+    "Skull_Teeth"
+   ],
+   "mods": [],
+   "dims": [
+    8.6,
+    11.2,
+    21.7
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Tooth_12",
+   "mesh": "Tooth_12",
+   "users": 1,
+   "tris": 18456,
+   "verts": 9230,
+   "colls": [
+    "Skull_Teeth"
+   ],
+   "mods": [],
+   "dims": [
+    8.8,
+    9.3,
+    20.9
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Tooth_13",
+   "mesh": "Tooth_13",
+   "users": 1,
+   "tris": 21628,
+   "verts": 10816,
+   "colls": [
+    "Skull_Teeth"
+   ],
+   "mods": [],
+   "dims": [
+    8.6,
+    8.6,
+    26.0
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Tooth_14",
+   "mesh": "Tooth_14",
+   "users": 1,
+   "tris": 22932,
+   "verts": 11468,
+   "colls": [
+    "Skull_Teeth"
+   ],
+   "mods": [],
+   "dims": [
+    9.0,
+    7.8,
+    22.2
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Tooth_15",
+   "mesh": "Tooth_15",
+   "users": 1,
+   "tris": 22444,
+   "verts": 11224,
+   "colls": [
+    "Skull_Teeth"
+   ],
+   "mods": [],
+   "dims": [
+    9.0,
+    7.4,
+    22.2
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Tooth_16",
+   "mesh": "Tooth_16",
+   "users": 1,
+   "tris": 33252,
+   "verts": 16628,
+   "colls": [
+    "Skull_Teeth"
+   ],
+   "mods": [],
+   "dims": [
+    11.3,
+    11.3,
+    20.4
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Tooth_17",
+   "mesh": "Tooth_17",
+   "users": 1,
+   "tris": 27848,
+   "verts": 13926,
+   "colls": [
+    "Skull_Teeth"
+   ],
+   "mods": [],
+   "dims": [
+    11.2,
+    9.6,
+    18.5
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Tooth_21",
+   "mesh": "Tooth_21",
+   "users": 1,
+   "tris": 20196,
+   "verts": 10100,
+   "colls": [
+    "Skull_Teeth"
+   ],
+   "mods": [],
+   "dims": [
+    8.6,
+    11.2,
+    21.7
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Tooth_22",
+   "mesh": "Tooth_22",
+   "users": 1,
+   "tris": 18708,
+   "verts": 9356,
+   "colls": [
+    "Skull_Teeth"
+   ],
+   "mods": [],
+   "dims": [
+    8.8,
+    9.6,
+    20.9
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Tooth_23",
+   "mesh": "Tooth_23",
+   "users": 1,
+   "tris": 21604,
+   "verts": 10804,
+   "colls": [
+    "Skull_Teeth"
+   ],
+   "mods": [],
+   "dims": [
+    8.6,
+    8.6,
+    26.0
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Tooth_24",
+   "mesh": "Tooth_24",
+   "users": 1,
+   "tris": 22912,
+   "verts": 11458,
+   "colls": [
+    "Skull_Teeth"
+   ],
+   "mods": [],
+   "dims": [
+    9.0,
+    7.8,
+    22.2
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Tooth_25",
+   "mesh": "Tooth_25",
+   "users": 1,
+   "tris": 22408,
+   "verts": 11206,
+   "colls": [
+    "Skull_Teeth"
+   ],
+   "mods": [],
+   "dims": [
+    9.0,
+    7.4,
+    22.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Tooth_26",
+   "mesh": "Tooth_26",
+   "users": 1,
+   "tris": 33172,
+   "verts": 16588,
+   "colls": [
+    "Skull_Teeth"
+   ],
+   "mods": [],
+   "dims": [
+    11.3,
+    11.3,
+    20.3
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Tooth_27",
+   "mesh": "Tooth_27",
+   "users": 1,
+   "tris": 27852,
+   "verts": 13928,
+   "colls": [
+    "Skull_Teeth"
+   ],
+   "mods": [],
+   "dims": [
+    11.2,
+    9.6,
+    18.6
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Tooth_31",
+   "mesh": "Tooth_31",
+   "users": 1,
+   "tris": 13440,
+   "verts": 6722,
+   "colls": [
+    "Skull_Teeth"
+   ],
+   "mods": [],
+   "dims": [
+    5.7,
+    12.7,
+    17.9
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Tooth_32",
+   "mesh": "Tooth_32",
+   "users": 1,
+   "tris": 15104,
+   "verts": 7554,
+   "colls": [
+    "Skull_Teeth"
+   ],
+   "mods": [],
+   "dims": [
+    7.0,
+    13.1,
+    19.9
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Tooth_33",
+   "mesh": "Tooth_33",
+   "users": 1,
+   "tris": 19728,
+   "verts": 9866,
+   "colls": [
+    "Skull_Teeth"
+   ],
+   "mods": [],
+   "dims": [
+    7.6,
+    13.9,
+    22.4
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Tooth_34",
+   "mesh": "Tooth_34",
+   "users": 1,
+   "tris": 20340,
+   "verts": 10172,
+   "colls": [
+    "Skull_Teeth"
+   ],
+   "mods": [],
+   "dims": [
+    7.7,
+    12.7,
+    20.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Tooth_35",
+   "mesh": "Tooth_35",
+   "users": 1,
+   "tris": 19444,
+   "verts": 9724,
+   "colls": [
+    "Skull_Teeth"
+   ],
+   "mods": [],
+   "dims": [
+    7.9,
+    11.8,
+    20.7
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Tooth_36",
+   "mesh": "Tooth_36",
+   "users": 1,
+   "tris": 31656,
+   "verts": 15830,
+   "colls": [
+    "Skull_Teeth"
+   ],
+   "mods": [],
+   "dims": [
+    12.0,
+    14.4,
+    18.9
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Tooth_37",
+   "mesh": "Tooth_37",
+   "users": 1,
+   "tris": 29928,
+   "verts": 14966,
+   "colls": [
+    "Skull_Teeth"
+   ],
+   "mods": [],
+   "dims": [
+    11.8,
+    15.8,
+    18.3
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Tooth_41",
+   "mesh": "Tooth_41",
+   "users": 1,
+   "tris": 13436,
+   "verts": 6720,
+   "colls": [
+    "Skull_Teeth"
+   ],
+   "mods": [],
+   "dims": [
+    5.7,
+    12.6,
+    17.9
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Tooth_42",
+   "mesh": "Tooth_42",
+   "users": 1,
+   "tris": 15088,
+   "verts": 7546,
+   "colls": [
+    "Skull_Teeth"
+   ],
+   "mods": [],
+   "dims": [
+    7.0,
+    13.1,
+    19.9
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Tooth_43",
+   "mesh": "Tooth_43",
+   "users": 1,
+   "tris": 19744,
+   "verts": 9874,
+   "colls": [
+    "Skull_Teeth"
+   ],
+   "mods": [],
+   "dims": [
+    7.6,
+    14.0,
+    22.4
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Tooth_44",
+   "mesh": "Tooth_44",
+   "users": 1,
+   "tris": 20372,
+   "verts": 10188,
+   "colls": [
+    "Skull_Teeth"
+   ],
+   "mods": [],
+   "dims": [
+    7.8,
+    12.7,
+    20.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Tooth_45",
+   "mesh": "Tooth_45",
+   "users": 1,
+   "tris": 19484,
+   "verts": 9744,
+   "colls": [
+    "Skull_Teeth"
+   ],
+   "mods": [],
+   "dims": [
+    7.9,
+    11.9,
+    20.7
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Tooth_46",
+   "mesh": "Tooth_46",
+   "users": 1,
+   "tris": 31912,
+   "verts": 15958,
+   "colls": [
+    "Skull_Teeth"
+   ],
+   "mods": [],
+   "dims": [
+    12.1,
+    14.4,
+    19.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Tooth_47",
+   "mesh": "Tooth_47",
+   "users": 1,
+   "tris": 29912,
+   "verts": 14958,
+   "colls": [
+    "Skull_Teeth"
+   ],
+   "mods": [],
+   "dims": [
+    11.8,
+    15.8,
+    18.3
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Ulna_L",
+   "mesh": "Ulna_R.001",
+   "users": 2,
+   "tris": 203092,
+   "verts": 101548,
+   "colls": [
+    "Arms"
+   ],
+   "mods": [],
+   "dims": [
+    88.0,
+    33.8,
+    239.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Ulna_R",
+   "mesh": "Ulna_R.001",
+   "users": 2,
+   "tris": 203092,
+   "verts": 101548,
+   "colls": [
+    "Arms"
+   ],
+   "mods": [],
+   "dims": [
+    88.0,
+    33.8,
+    239.1
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Vomer",
+   "mesh": "Vomer",
+   "users": 1,
+   "tris": 92388,
+   "verts": 46196,
+   "colls": [
+    "Skull_Face"
+   ],
+   "mods": [],
+   "dims": [
+    10.6,
+    52.1,
+    37.6
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Xiphoid",
+   "mesh": "Xiphoid",
+   "users": 1,
+   "tris": 56124,
+   "verts": 28064,
+   "colls": [
+    "Sternum"
+   ],
+   "mods": [],
+   "dims": [
+    20.2,
+    16.5,
+    38.0
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Zygomatic_L",
+   "mesh": "Zygomatic_L",
+   "users": 1,
+   "tris": 150412,
+   "verts": 75208,
+   "colls": [
+    "Skull_Face"
+   ],
+   "mods": [],
+   "dims": [
+    32.9,
+    38.8,
+    54.6
+   ],
+   "hidden": false
+  },
+  {
+   "name": "Zygomatic_R",
+   "mesh": "Zygomatic_R",
+   "users": 1,
+   "tris": 154940,
+   "verts": 77472,
+   "colls": [
+    "Skull_Face"
+   ],
+   "mods": [],
+   "dims": [
+    33.0,
+    38.7,
+    54.6
+   ],
+   "hidden": false
+  }
+ ],
+ "tree": [
+  [
+   0,
+   "Torso"
+  ],
+  [
+   1,
+   "Sternum"
+  ],
+  [
+   1,
+   "Spine"
+  ],
+  [
+   1,
+   "Cartilage"
+  ],
+  [
+   1,
+   "ShoulderGirdle"
+  ],
+  [
+   1,
+   "Discs"
+  ],
+  [
+   1,
+   "Ribs"
+  ],
+  [
+   0,
+   "LowerBody"
+  ],
+  [
+   0,
+   "Arms"
+  ],
+  [
+   0,
+   "Foot_R"
+  ],
+  [
+   0,
+   "Foot_L"
+  ],
+  [
+   0,
+   "Skull"
+  ],
+  [
+   1,
+   "Skull_Cranium"
+  ],
+  [
+   1,
+   "Skull_Face"
+  ],
+  [
+   1,
+   "Skull_Jaw"
+  ],
+  [
+   1,
+   "Skull_Teeth"
+  ],
+  [
+   1,
+   "Skull_Ossicles"
+  ],
+  [
+   1,
+   "Skull_HyoidBone"
+  ],
+  [
+   0,
+   "Hand_R"
+  ],
+  [
+   0,
+   "Hand_L"
+  ]
+ ],
+ "total_obj_tris": 26914280,
+ "total_unique_mesh_tris": 22994904,
+ "n_mesh_obj": 287,
+ "n_unique_mesh": 222,
+ "armatures": [
+  "ArmRig_L",
+  "ArmRig_R",
+  "FootRig_L",
+  "FootRig_R",
+  "HandRig_L",
+  "HandRig_R",
+  "LegRig_L",
+  "LegRig_R",
+  "SkullRig"
+ ]
+}

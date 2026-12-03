@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skeleton viewer PoC</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #1d1f24; color: #eee; font: 14px system-ui, sans-serif; overflow: hidden; }
+  canvas { display: block; touch-action: none; }
+  #bar { position: fixed; top: 8px; left: 8px; display: flex; gap: 6px; max-width: calc(100% - 16px); overflow-x: auto; }  /* one scrollable row: no wall of buttons on phones */
+  #bar button { flex: none; }
+  #bar button { background: #2f333b; color: #eee; border: 1px solid #555; border-radius: 4px; padding: 6px 10px; cursor: pointer; }
+  #bar button:hover, #bar button:focus-visible { border-color: #9cf; }
+  #info { position: fixed; bottom: 8px; left: 8px; background: #2f333bee; padding: 10px 14px; border-radius: 6px; max-width: 320px; display: none; }
+  #info h2 { margin: 0 0 4px; font-size: 16px; }
+  #stat { position: fixed; bottom: 8px; right: 8px; pointer-events: none; font: 12px monospace; opacity: .7; }
+</style>
+</head>
+<body>
+<div id="bar"><button data-region="">Show all</button></div>
+<div id="info" role="status" aria-live="polite"><h2></h2><div class="r"></div></div>
+<div id="stat">loading...</div>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
+
+const t0 = performance.now();
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setSize(innerWidth, innerHeight);
+document.body.appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x1d1f24);
+scene.add(new THREE.HemisphereLight(0xffffff, 0x444444, 2.0));
+const sun = new THREE.DirectionalLight(0xffffff, 1.5); sun.position.set(1, 2, 3);
+const camera = new THREE.PerspectiveCamera(35, innerWidth / innerHeight, 0.005, 20);
+camera.add(sun); scene.add(camera);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true;
+
+const boneMat = new THREE.MeshStandardMaterial({ color: 0xe6dcc6, roughness: 0.7 });
+const hoverMat = new THREE.MeshStandardMaterial({ color: 0xffd27a, roughness: 0.6, emissive: 0x332200 });
+const pickMat = new THREE.MeshStandardMaterial({ color: 0x6fb7ff, roughness: 0.6, emissive: 0x0a2040 });
+const meshes = [];
+let hovered = null, picked = null;
+
+const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
+const gltf = await loader.loadAsync(new URLSearchParams(location.search).get('m') || 'skull_hand.glb');
+gltf.scene.traverse(o => {
+  if (!o.isMesh) return;
+  o.material = boneMat;                       // ponytail: one material; per-layer materials when muscles/vessels arrive
+  // region extras are on the Blender object node; glTF may put the mesh on a child node
+  o.userData.region = o.userData.region || o.parent?.userData.region || '';
+  o.userData.label = o.parent?.userData.region && !o.userData.label ? o.parent.name : o.name;
+  meshes.push(o);
+});
+scene.add(gltf.scene);
+const regions = [...new Set(meshes.map(m => m.userData.region))].sort();
+const bar = document.getElementById('bar');
+for (const r of regions) {
+  const b = document.createElement('button'); b.textContent = r.replace(/_/g, ' '); b.dataset.region = r; bar.appendChild(b);
+}
+bar.addEventListener('click', e => { if (e.target.dataset.region !== undefined) isolate(e.target.dataset.region); });
+
+function frame(objs) {
+  const box = new THREE.Box3(); objs.forEach(o => box.expandByObject(o));
+  const c = box.getCenter(new THREE.Vector3()), r = box.getSize(new THREE.Vector3()).length() / 2;
+  controls.target.copy(c);
+  // exporter converts Blender Z-up/-Y-anterior to glTF Y-up/+Z-anterior, so +Z is a front view
+  const vfov = THREE.MathUtils.degToRad(camera.fov), hfov = 2 * Math.atan(Math.tan(vfov / 2) * camera.aspect);
+  const dist = r / Math.sin(Math.min(vfov, hfov) / 2);   // fit the bounding sphere in the narrower axis (portrait phones)
+  camera.position.copy(c).add(new THREE.Vector3(0, 0.15, 1).normalize().multiplyScalar(dist));
+  controls.update();
+}
+function isolate(region) {
+  meshes.forEach(m => { m.visible = !region || m.userData.region === region; });
+  frame(meshes.filter(m => m.visible));
+}
+
+const ray = new THREE.Raycaster(), ndc = new THREE.Vector2();
+let lastRayMs = 0;
+function hit(e) {
+  ndc.set(e.clientX / innerWidth * 2 - 1, -(e.clientY / innerHeight) * 2 + 1);
+  ray.setFromCamera(ndc, camera);
+  const t = performance.now();
+  const h = ray.intersectObjects(meshes.filter(m => m.visible), false)[0];
+  lastRayMs = performance.now() - t;
+  return h ? h.object : null;
+}
+function paint() { meshes.forEach(m => { m.material = m === picked ? pickMat : m === hovered ? hoverMat : boneMat; }); }
+renderer.domElement.addEventListener('pointermove', e => { if (e.buttons) return; hovered = hit(e); paint(); });
+let down = null;
+renderer.domElement.addEventListener('pointerdown', e => { down = [e.clientX, e.clientY]; });
+renderer.domElement.addEventListener('pointerup', e => {
+  if (!down || Math.hypot(e.clientX - down[0], e.clientY - down[1]) > 5) return;  // a drag is an orbit, not a click
+  picked = hit(e); paint();
+  const info = document.getElementById('info');
+  info.style.display = picked ? 'block' : 'none';
+  if (picked) {
+    info.querySelector('h2').textContent = picked.userData.label.replace(/_/g, ' ');
+    info.querySelector('.r').textContent = 'Region: ' + picked.userData.region.replace(/_/g, ' ');
+  }
+});
+addEventListener('resize', () => {
+  camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight);
+});
+isolate('');
+
+const loadMs = performance.now() - t0;
+let frames = 0, last = performance.now(), fps = 0;
+const tris = meshes.reduce((s, m) => s + (m.geometry.index ? m.geometry.index.count : m.geometry.attributes.position.count) / 3, 0);
+renderer.setAnimationLoop(() => {
+  controls.update(); renderer.render(scene, camera); frames++;
+  const now = performance.now();
+  if (now - last > 1000) { fps = frames * 1000 / (now - last); frames = 0; last = now; }
+  document.getElementById('stat').textContent =
+    `${meshes.length} meshes, ${(tris / 1e3).toFixed(0)}k tris, load ${loadMs.toFixed(0)} ms, ${fps.toFixed(0)} fps, ray ${lastRayMs.toFixed(1)} ms, calls ${renderer.info.render.calls}`;
+});
+// test hook: screen position of a mesh's bounding-box centre (used by scripts/shot.mjs)
+window.__screenOf = name => {
+  const m = meshes.find(x => x.userData.label === name); if (!m) return null;
+  const p = new THREE.Box3().setFromObject(m).getCenter(new THREE.Vector3()).project(camera);
+  return [(p.x + 1) / 2 * innerWidth, (1 - p.y) / 2 * innerHeight];
+};
+window.__poc = () => ({ meshes: meshes.length, tris, loadMs, fps, lastRayMs, calls: renderer.info.render.calls, regions });
+</script>
+</body>
+</html>

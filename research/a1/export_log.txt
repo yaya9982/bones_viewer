@@ -1,0 +1,3306 @@
+00:00.781  blend            | Read blend: "C:\Users\USER\Desktop\coding\claude_code_project\blender\testing_25_11_2026_9_full\human_skeleton_full.blend"
+BlenderMCP addon registered
+INFO Draco is available, use library at D:\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at D:\blender.shared\bf_intern_meshopt_bridge.dll
+12:34:31 | INFO: Starting glTF 2.0 export
+12:34:31 | INFO: Extracting primitive: Mandible.001
+12:34:31 | INFO: Primitives created: 1
+12:34:31 | INFO: Extracting primitive: Tooth_31
+12:34:31 | INFO: Primitives created: 1
+12:34:31 | INFO: Extracting primitive: Tooth_32
+12:34:31 | INFO: Primitives created: 1
+12:34:31 | INFO: Extracting primitive: Tooth_33
+12:34:32 | INFO: Primitives created: 1
+12:34:32 | INFO: Extracting primitive: Tooth_34
+12:34:32 | INFO: Primitives created: 1
+12:34:32 | INFO: Extracting primitive: Tooth_35
+12:34:32 | INFO: Primitives created: 1
+12:34:32 | INFO: Extracting primitive: Tooth_36
+12:34:32 | INFO: Primitives created: 1
+12:34:32 | INFO: Extracting primitive: Tooth_37
+12:34:32 | INFO: Primitives created: 1
+12:34:32 | INFO: Extracting primitive: Tooth_41
+12:34:32 | INFO: Primitives created: 1
+12:34:32 | INFO: Extracting primitive: Tooth_42
+12:34:32 | INFO: Primitives created: 1
+12:34:32 | INFO: Extracting primitive: Tooth_43
+12:34:32 | INFO: Primitives created: 1
+12:34:32 | INFO: Extracting primitive: Tooth_44
+12:34:32 | INFO: Primitives created: 1
+12:34:32 | INFO: Extracting primitive: Tooth_45
+12:34:32 | INFO: Primitives created: 1
+12:34:32 | INFO: Extracting primitive: Tooth_46
+12:34:32 | INFO: Primitives created: 1
+12:34:32 | INFO: Extracting primitive: Tooth_47
+12:34:32 | INFO: Primitives created: 1
+12:34:32 | INFO: Extracting primitive: Ethmoid
+12:34:32 | INFO: Primitives created: 1
+12:34:32 | INFO: Extracting primitive: Frontal.001
+12:34:33 | INFO: Primitives created: 1
+12:34:33 | INFO: Extracting primitive: Incus_L
+12:34:33 | INFO: Primitives created: 1
+12:34:33 | INFO: Extracting primitive: Incus_R
+12:34:33 | INFO: Primitives created: 1
+12:34:33 | INFO: Extracting primitive: InfConcha_L
+12:34:33 | INFO: Primitives created: 1
+12:34:33 | INFO: Extracting primitive: InfConcha_R
+12:34:33 | INFO: Primitives created: 1
+12:34:33 | INFO: Extracting primitive: Lacrimal_L
+12:34:33 | INFO: Primitives created: 1
+12:34:33 | INFO: Extracting primitive: Lacrimal_R
+12:34:33 | INFO: Primitives created: 1
+12:34:33 | INFO: Extracting primitive: Malleus_L
+12:34:33 | INFO: Primitives created: 1
+12:34:33 | INFO: Extracting primitive: Malleus_R
+12:34:33 | INFO: Primitives created: 1
+12:34:33 | INFO: Extracting primitive: Maxilla_L.001
+12:34:33 | INFO: Primitives created: 1
+12:34:33 | INFO: Extracting primitive: Maxilla_R.001
+12:34:34 | INFO: Primitives created: 1
+12:34:34 | INFO: Extracting primitive: Nasal_L
+12:34:34 | INFO: Primitives created: 1
+12:34:34 | INFO: Extracting primitive: Nasal_R
+12:34:34 | INFO: Primitives created: 1
+12:34:34 | INFO: Extracting primitive: Occipital.001
+12:34:34 | INFO: Primitives created: 1
+12:34:35 | INFO: Extracting primitive: Palatine_L
+12:34:35 | INFO: Primitives created: 1
+12:34:35 | INFO: Extracting primitive: Palatine_R
+12:34:35 | INFO: Primitives created: 1
+12:34:35 | INFO: Extracting primitive: Parietal_L.001
+12:34:35 | INFO: Primitives created: 1
+12:34:35 | INFO: Extracting primitive: Parietal_R.001
+12:34:36 | INFO: Primitives created: 1
+12:34:36 | INFO: Extracting primitive: Sphenoid.001
+12:34:36 | INFO: Primitives created: 1
+12:34:36 | INFO: Extracting primitive: Stapes_L
+12:34:36 | INFO: Primitives created: 1
+12:34:36 | INFO: Extracting primitive: Stapes_R
+12:34:36 | INFO: Primitives created: 1
+12:34:36 | INFO: Extracting primitive: Temporal_L.001
+12:34:37 | INFO: Primitives created: 1
+12:34:37 | INFO: Extracting primitive: Temporal_R.001
+12:34:37 | INFO: Primitives created: 1
+12:34:37 | INFO: Extracting primitive: Tooth_11
+12:34:37 | INFO: Primitives created: 1
+12:34:37 | INFO: Extracting primitive: Tooth_12
+12:34:37 | INFO: Primitives created: 1
+12:34:37 | INFO: Extracting primitive: Tooth_13
+12:34:37 | INFO: Primitives created: 1
+12:34:37 | INFO: Extracting primitive: Tooth_14
+12:34:37 | INFO: Primitives created: 1
+12:34:37 | INFO: Extracting primitive: Tooth_15
+12:34:37 | INFO: Primitives created: 1
+12:34:37 | INFO: Extracting primitive: Tooth_16
+12:34:37 | INFO: Primitives created: 1
+12:34:37 | INFO: Extracting primitive: Tooth_17
+12:34:37 | INFO: Primitives created: 1
+12:34:37 | INFO: Extracting primitive: Tooth_21
+12:34:37 | INFO: Primitives created: 1
+12:34:37 | INFO: Extracting primitive: Tooth_22
+12:34:37 | INFO: Primitives created: 1
+12:34:37 | INFO: Extracting primitive: Tooth_23
+12:34:37 | INFO: Primitives created: 1
+12:34:37 | INFO: Extracting primitive: Tooth_24
+12:34:37 | INFO: Primitives created: 1
+12:34:38 | INFO: Extracting primitive: Tooth_25
+12:34:38 | INFO: Primitives created: 1
+12:34:38 | INFO: Extracting primitive: Tooth_26
+12:34:38 | INFO: Primitives created: 1
+12:34:38 | INFO: Extracting primitive: Tooth_27
+12:34:38 | INFO: Primitives created: 1
+12:34:38 | INFO: Extracting primitive: Vomer
+12:34:38 | INFO: Primitives created: 1
+12:34:38 | INFO: Extracting primitive: Zygomatic_L
+12:34:38 | INFO: Primitives created: 1
+12:34:38 | INFO: Extracting primitive: Zygomatic_R
+12:34:38 | INFO: Primitives created: 1
+12:34:38 | INFO: Extracting primitive: Hyoid
+12:34:38 | INFO: Primitives created: 1
+12:34:39 | INFO: Finished glTF 2.0 export in 7.6901726722717285 s
+
+RESULT {"file": "skull_r1.0_none.glb", "group": "skull", "ratio": 1.0, "floor": 0, "comp": "none", "status": "ok", "objects": 57, "tris_orig": 6063180, "tris": 6063180, "min_bone_tris": 10352, "mb": 136.96, "export_s": 7.8, "decimate_eval_s": 0.0, "probe_err_mm": {}}
+12:34:39 | INFO: Starting glTF 2.0 export
+12:34:39 | INFO: Extracting primitive: Mandible.001
+12:34:39 | INFO: Primitives created: 1
+12:34:39 | INFO: Extracting primitive: Tooth_31
+12:34:39 | INFO: Primitives created: 1
+12:34:39 | INFO: Extracting primitive: Tooth_32
+12:34:39 | INFO: Primitives created: 1
+12:34:39 | INFO: Extracting primitive: Tooth_33
+12:34:39 | INFO: Primitives created: 1
+12:34:39 | INFO: Extracting primitive: Tooth_34
+12:34:39 | INFO: Primitives created: 1
+12:34:39 | INFO: Extracting primitive: Tooth_35
+12:34:39 | INFO: Primitives created: 1
+12:34:39 | INFO: Extracting primitive: Tooth_36
+12:34:39 | INFO: Primitives created: 1
+12:34:39 | INFO: Extracting primitive: Tooth_37
+12:34:39 | INFO: Primitives created: 1
+12:34:39 | INFO: Extracting primitive: Tooth_41
+12:34:39 | INFO: Primitives created: 1
+12:34:39 | INFO: Extracting primitive: Tooth_42
+12:34:39 | INFO: Primitives created: 1
+12:34:39 | INFO: Extracting primitive: Tooth_43
+12:34:39 | INFO: Primitives created: 1
+12:34:39 | INFO: Extracting primitive: Tooth_44
+12:34:39 | INFO: Primitives created: 1
+12:34:39 | INFO: Extracting primitive: Tooth_45
+12:34:39 | INFO: Primitives created: 1
+12:34:39 | INFO: Extracting primitive: Tooth_46
+12:34:39 | INFO: Primitives created: 1
+12:34:39 | INFO: Extracting primitive: Tooth_47
+12:34:39 | INFO: Primitives created: 1
+12:34:39 | INFO: Extracting primitive: Ethmoid
+12:34:40 | INFO: Primitives created: 1
+12:34:40 | INFO: Extracting primitive: Frontal.001
+12:34:40 | INFO: Primitives created: 1
+12:34:40 | INFO: Extracting primitive: Incus_L
+12:34:40 | INFO: Primitives created: 1
+12:34:40 | INFO: Extracting primitive: Incus_R
+12:34:40 | INFO: Primitives created: 1
+12:34:40 | INFO: Extracting primitive: InfConcha_L
+12:34:40 | INFO: Primitives created: 1
+12:34:40 | INFO: Extracting primitive: InfConcha_R
+12:34:40 | INFO: Primitives created: 1
+12:34:40 | INFO: Extracting primitive: Lacrimal_L
+12:34:41 | INFO: Primitives created: 1
+12:34:41 | INFO: Extracting primitive: Lacrimal_R
+12:34:41 | INFO: Primitives created: 1
+12:34:41 | INFO: Extracting primitive: Malleus_L
+12:34:41 | INFO: Primitives created: 1
+12:34:41 | INFO: Extracting primitive: Malleus_R
+12:34:41 | INFO: Primitives created: 1
+12:34:41 | INFO: Extracting primitive: Maxilla_L.001
+12:34:41 | INFO: Primitives created: 1
+12:34:41 | INFO: Extracting primitive: Maxilla_R.001
+12:34:41 | INFO: Primitives created: 1
+12:34:41 | INFO: Extracting primitive: Nasal_L
+12:34:42 | INFO: Primitives created: 1
+12:34:42 | INFO: Extracting primitive: Nasal_R
+12:34:42 | INFO: Primitives created: 1
+12:34:42 | INFO: Extracting primitive: Occipital.001
+12:34:42 | INFO: Primitives created: 1
+12:34:42 | INFO: Extracting primitive: Palatine_L
+12:34:42 | INFO: Primitives created: 1
+12:34:42 | INFO: Extracting primitive: Palatine_R
+12:34:42 | INFO: Primitives created: 1
+12:34:42 | INFO: Extracting primitive: Parietal_L.001
+12:34:43 | INFO: Primitives created: 1
+12:34:43 | INFO: Extracting primitive: Parietal_R.001
+12:34:43 | INFO: Primitives created: 1
+12:34:43 | INFO: Extracting primitive: Sphenoid.001
+12:34:44 | INFO: Primitives created: 1
+12:34:44 | INFO: Extracting primitive: Stapes_L
+12:34:44 | INFO: Primitives created: 1
+12:34:44 | INFO: Extracting primitive: Stapes_R
+12:34:44 | INFO: Primitives created: 1
+12:34:44 | INFO: Extracting primitive: Temporal_L.001
+12:34:44 | INFO: Primitives created: 1
+12:34:44 | INFO: Extracting primitive: Temporal_R.001
+12:34:45 | INFO: Primitives created: 1
+12:34:45 | INFO: Extracting primitive: Tooth_11
+12:34:45 | INFO: Primitives created: 1
+12:34:45 | INFO: Extracting primitive: Tooth_12
+12:34:45 | INFO: Primitives created: 1
+12:34:45 | INFO: Extracting primitive: Tooth_13
+12:34:45 | INFO: Primitives created: 1
+12:34:45 | INFO: Extracting primitive: Tooth_14
+12:34:45 | INFO: Primitives created: 1
+12:34:45 | INFO: Extracting primitive: Tooth_15
+12:34:45 | INFO: Primitives created: 1
+12:34:45 | INFO: Extracting primitive: Tooth_16
+12:34:45 | INFO: Primitives created: 1
+12:34:45 | INFO: Extracting primitive: Tooth_17
+12:34:45 | INFO: Primitives created: 1
+12:34:45 | INFO: Extracting primitive: Tooth_21
+12:34:45 | INFO: Primitives created: 1
+12:34:45 | INFO: Extracting primitive: Tooth_22
+12:34:45 | INFO: Primitives created: 1
+12:34:45 | INFO: Extracting primitive: Tooth_23
+12:34:45 | INFO: Primitives created: 1
+12:34:45 | INFO: Extracting primitive: Tooth_24
+12:34:45 | INFO: Primitives created: 1
+12:34:45 | INFO: Extracting primitive: Tooth_25
+12:34:45 | INFO: Primitives created: 1
+12:34:45 | INFO: Extracting primitive: Tooth_26
+12:34:45 | INFO: Primitives created: 1
+12:34:45 | INFO: Extracting primitive: Tooth_27
+12:34:45 | INFO: Primitives created: 1
+12:34:45 | INFO: Extracting primitive: Vomer
+12:34:45 | INFO: Primitives created: 1
+12:34:45 | INFO: Extracting primitive: Zygomatic_L
+12:34:45 | INFO: Primitives created: 1
+12:34:45 | INFO: Extracting primitive: Zygomatic_R
+12:34:45 | INFO: Primitives created: 1
+12:34:45 | INFO: Extracting primitive: Hyoid
+12:34:46 | INFO: Primitives created: 1
+12:34:46 | INFO: Draco encoder: Encoding mesh Mandible.
+12:34:46 | INFO: Draco encoder: Encoding mesh Tooth_31.
+12:34:46 | INFO: Draco encoder: Encoding mesh Tooth_32.
+12:34:46 | INFO: Draco encoder: Encoding mesh Tooth_33.
+12:34:46 | INFO: Draco encoder: Encoding mesh Tooth_34.
+12:34:46 | INFO: Draco encoder: Encoding mesh Tooth_35.
+12:34:46 | INFO: Draco encoder: Encoding mesh Tooth_36.
+12:34:46 | INFO: Draco encoder: Encoding mesh Tooth_37.
+12:34:46 | INFO: Draco encoder: Encoding mesh Tooth_41.
+12:34:46 | INFO: Draco encoder: Encoding mesh Tooth_42.
+12:34:46 | INFO: Draco encoder: Encoding mesh Tooth_43.
+12:34:46 | INFO: Draco encoder: Encoding mesh Tooth_44.
+12:34:46 | INFO: Draco encoder: Encoding mesh Tooth_45.
+12:34:46 | INFO: Draco encoder: Encoding mesh Tooth_46.
+12:34:46 | INFO: Draco encoder: Encoding mesh Tooth_47.
+12:34:46 | INFO: Draco encoder: Encoding mesh Ethmoid.
+12:34:46 | INFO: Draco encoder: Encoding mesh Frontal.
+12:34:47 | INFO: Draco encoder: Encoding mesh Incus_L.
+12:34:47 | INFO: Draco encoder: Encoding mesh Incus_R.
+12:34:47 | INFO: Draco encoder: Encoding mesh InfConcha_L.
+12:34:47 | INFO: Draco encoder: Encoding mesh InfConcha_R.
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+scripts disabled for "C:\Users\USER\Desktop\coding\claude_code_project\blender\testing_25_11_2026_9_full\human_skeleton_full.blend", skipping 'arm_controls_ui.py'
+scripts disabled for "C:\Users\USER\Desktop\coding\claude_code_project\blender\testing_25_11_2026_9_full\human_skeleton_full.blend", skipping 'hand_controls_L.py'
+scripts disabled for "C:\Users\USER\Desktop\coding\claude_code_project\blender\testing_25_11_2026_9_full\human_skeleton_full.blend", skipping 'hand_controls_R.py'
+scripts disabled for "C:\Users\USER\Desktop\coding\claude_code_project\blender\testing_25_11_2026_9_full\human_skeleton_full.blend", skipping 'head_controls_ui.py'
+scripts disabled for "C:\Users\USER\Desktop\coding\claude_code_project\blender\testing_25_11_2026_9_full\human_skeleton_full.blend", skipping 'leg_controls_ui.py'
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 200001 vertices, 1199994 indices, raw size: 9600000, encoded size: 806252, compression ratio: 11.91
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 6722 vertices, 40320 indices, raw size: 241968, encoded size: 32779, compression ratio: 7.38
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 7554 vertices, 45312 indices, raw size: 271920, encoded size: 35920, compression ratio: 7.57
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 9866 vertices, 59184 indices, raw size: 355152, encoded size: 46848, compression ratio: 7.58
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 10172 vertices, 61020 indices, raw size: 366168, encoded size: 47701, compression ratio: 7.68
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 9724 vertices, 58332 indices, raw size: 350040, encoded size: 46938, compression ratio: 7.46
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 15830 vertices, 94968 indices, raw size: 569856, encoded size: 74897, compression ratio: 7.61
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 14966 vertices, 89784 indices, raw size: 538752, encoded size: 70726, compression ratio: 7.62
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 6720 vertices, 40308 indices, raw size: 241896, encoded size: 33275, compression ratio: 7.27
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 7546 vertices, 45264 indices, raw size: 271632, encoded size: 36451, compression ratio: 7.45
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 9874 vertices, 59232 indices, raw size: 355440, encoded size: 46752, compression ratio: 7.60
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 10188 vertices, 61116 indices, raw size: 366744, encoded size: 47801, compression ratio: 7.67
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 9744 vertices, 58452 indices, raw size: 350760, encoded size: 46333, compression ratio: 7.57
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 15958 vertices, 95736 indices, raw size: 574464, encoded size: 75252, compression ratio: 7.63
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 14958 vertices, 89736 indices, raw size: 538464, encoded size: 71498, compression ratio: 7.53
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 162062 vertices, 972384 indices, raw size: 7779024, encoded size: 653824, compression ratio: 11.90
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 200000 vertices, 1200000 indices, raw size: 9600000, encoded size: 849285, compression ratio: 11.30
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 19338 vertices, 116016 indices, raw size: 696144, encoded size: 89884, compression ratio: 7.74
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 19338 vertices, 116016 indices, raw size: 696144, encoded size: 90235, compression ratio: 7.71
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 22918 vertices, 137496 indices, raw size: 825024, encoded size: 96262, compression ratio: 8.57
+DracoEnc12:34:47 | INFO: Draco encoder: Encoding mesh Lacrimal_L.
+12:34:47 | INFO: Draco encoder: Encoding mesh Lacrimal_R.
+12:34:47 | INFO: Draco encoder: Encoding mesh Malleus_L.
+12:34:47 | INFO: Draco encoder: Encoding mesh Malleus_R.
+12:34:47 | INFO: Draco encoder: Encoding mesh Maxilla_L.
+12:34:47 | INFO: Draco encoder: Encoding mesh Maxilla_R.
+12:34:47 | INFO: Draco encoder: Encoding mesh Nasal_L.
+12:34:47 | INFO: Draco encoder: Encoding mesh Nasal_R.
+12:34:47 | INFO: Draco encoder: Encoding mesh Occipital.
+12:34:48 | INFO: Draco encoder: Encoding mesh Palatine_L.
+12:34:48 | INFO: Draco encoder: Encoding mesh Palatine_R.
+12:34:48 | INFO: Draco encoder: Encoding mesh Parietal_L.
+12:34:48 | INFO: Draco encoder: Encoding mesh Parietal_R.
+12:34:49 | INFO: Draco encoder: Encoding mesh Sphenoid.
+12:34:49 | INFO: Draco encoder: Encoding mesh Stapes_L.
+12:34:49 | INFO: Draco encoder: Encoding mesh Stapes_R.
+12:34:49 | INFO: Draco encoder: Encoding mesh Temporal_L.
+12:34:49 | INFO: Draco encoder: Encoding mesh Temporal_R.
+12:34:50 | INFO: Draco encoder: Encoding mesh Tooth_11.
+12:34:50 | INFO: Draco encoder: Encoding mesh Tooth_12.
+12:34:50 | INFO: Draco encoder: Encoding mesh Tooth_13.
+12:34:50 | INFO: Draco encoder: Encoding mesh Tooth_14.
+12:34:50 | INFO: Draco encoder: Encoding mesh Tooth_15.
+12:34:50 | INFO: Draco encoder: Encoding mesh Tooth_16.
+12:34:50 | INFO: Draco encoder: Encoding mesh Tooth_17.
+oder | Preserve triangle order: no
+DracoEncoder | Encoded 24750 vertices, 148488 indices, raw size: 890976, encoded size: 106725, compression ratio: 8.35
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 16604 vertices, 99612 indices, raw size: 597720, encoded size: 74621, compression ratio: 8.01
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 15710 vertices, 94248 indices, raw size: 565536, encoded size: 72397, compression ratio: 7.81
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 17712 vertices, 106260 indices, raw size: 637608, encoded size: 80375, compression ratio: 7.93
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 17712 vertices, 106260 indices, raw size: 637608, encoded size: 80589, compression ratio: 7.91
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 199998 vertices, 1200048 indices, raw size: 9600144, encoded size: 783784, compression ratio: 12.25
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 199999 vertices, 1200042 indices, raw size: 9600144, encoded size: 785188, compression ratio: 12.23
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 18110 vertices, 108648 indices, raw size: 651936, encoded size: 81042, compression ratio: 8.04
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 15460 vertices, 92748 indices, raw size: 556536, encoded size: 69613, compression ratio: 7.99
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 199996 vertices, 1200000 indices, raw size: 9599904, encoded size: 849753, compression ratio: 11.30
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 61212 vertices, 367260 indices, raw size: 2203608, encoded size: 251279, compression ratio: 8.77
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 61706 vertices, 370224 indices, raw size: 2221392, encoded size: 255859, compression ratio: 8.68
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 200001 vertices, 1199994 indices, raw size: 9600000, encoded size: 818572, compression ratio: 11.73
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 200001 vertices, 1199994 indices, raw size: 9600000, encoded size: 815094, compression ratio: 11.78
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 199990 vertices, 1200048 indices, raw size: 9599952, encoded size: 834631, compression ratio: 11.50
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 5176 vertices, 31056 indices, raw size: 186336, encoded size: 28249, compression ratio: 6.60
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 5176 vertices, 31056 indices, raw size: 186336, encoded size: 28278, compression ratio: 6.59
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 199999 vertices, 1200006 indices, raw size: 9600000, encoded size: 802318, compression ratio: 11.97
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 199999 vertices, 1200006 indices, raw size: 9600000, encoded size: 802763, compression ratio: 11.96
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 10112 vertices, 60660 indices, raw size: 364008, encoded size: 47163, compression ratio: 7.72
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 9230 vertices, 55368 indices, raw size: 332256, encoded size: 43928, compression ratio: 7.56
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 10816 vertices, 64884 indices, raw size: 389352, encoded size: 49466, compression ratio: 7.87
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 11468 vertices, 68796 indices, raw size: 412824, encoded size: 54250, compression ratio: 7.61
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 11224 vertices, 67332 indices, raw size: 404040, encoded size: 51907, compression ratio: 7.78
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 16628 vertices, 99756 indices, raw size: 598584, encoded size: 78438, compression ratio: 7.63
+DracoEncoder | Preserve triangle order: no
+Draco12:34:50 | INFO: Draco encoder: Encoding mesh Tooth_21.
+12:34:50 | INFO: Draco encoder: Encoding mesh Tooth_22.
+12:34:50 | INFO: Draco encoder: Encoding mesh Tooth_23.
+12:34:50 | INFO: Draco encoder: Encoding mesh Tooth_24.
+12:34:50 | INFO: Draco encoder: Encoding mesh Tooth_25.
+12:34:50 | INFO: Draco encoder: Encoding mesh Tooth_26.
+12:34:50 | INFO: Draco encoder: Encoding mesh Tooth_27.
+12:34:50 | INFO: Draco encoder: Encoding mesh Vomer.
+12:34:50 | INFO: Draco encoder: Encoding mesh Zygomatic_L.
+12:34:50 | INFO: Draco encoder: Encoding mesh Zygomatic_R.
+12:34:50 | INFO: Draco encoder: Encoding mesh Hyoid.
+12:34:50 | INFO: Finished glTF 2.0 export in 11.666170597076416 s
+
+RESULT {"file": "skull_r1.0_draco.glb", "group": "skull", "ratio": 1.0, "floor": 0, "comp": "draco", "status": "ok", "objects": 57, "tris_orig": 6063180, "tris": 6063180, "min_bone_tris": 10352, "mb": 12.62, "export_s": 11.7, "decimate_eval_s": 0.0, "probe_err_mm": {}}
+12:34:50 | INFO: Starting glTF 2.0 export
+12:34:50 | INFO: Extracting primitive: Mandible.001
+12:34:51 | INFO: Primitives created: 1
+12:34:51 | INFO: Extracting primitive: Tooth_31
+12:34:51 | INFO: Primitives created: 1
+12:34:51 | INFO: Extracting primitive: Tooth_32
+12:34:51 | INFO: Primitives created: 1
+12:34:51 | INFO: Extracting primitive: Tooth_33
+12:34:51 | INFO: Primitives created: 1
+12:34:51 | INFO: Extracting primitive: Tooth_34
+12:34:51 | INFO: Primitives created: 1
+12:34:51 | INFO: Extracting primitive: Tooth_35
+12:34:51 | INFO: Primitives created: 1
+12:34:51 | INFO: Extracting primitive: Tooth_36
+12:34:51 | INFO: Primitives created: 1
+12:34:51 | INFO: Extracting primitive: Tooth_37
+12:34:51 | INFO: Primitives created: 1
+12:34:51 | INFO: Extracting primitive: Tooth_41
+12:34:51 | INFO: Primitives created: 1
+12:34:51 | INFO: Extracting primitive: Tooth_42
+12:34:51 | INFO: Primitives created: 1
+12:34:51 | INFO: Extracting primitive: Tooth_43
+12:34:51 | INFO: Primitives created: 1
+12:34:51 | INFO: Extracting primitive: Tooth_44
+12:34:51 | INFO: Primitives created: 1
+12:34:51 | INFO: Extracting primitive: Tooth_45
+12:34:51 | INFO: Primitives created: 1
+12:34:51 | INFO: Extracting primitive: Tooth_46
+12:34:51 | INFO: Primitives created: 1
+12:34:51 | INFO: Extracting primitive: Tooth_47
+12:34:51 | INFO: Primitives created: 1
+12:34:51 | INFO: Extracting primitive: Ethmoid
+12:34:52 | INFO: Primitives created: 1
+12:34:52 | INFO: Extracting primitive: Frontal.001
+12:34:52 | INFO: Primitives created: 1
+12:34:52 | INFO: Extracting primitive: Incus_L
+12:34:52 | INFO: Primitives created: 1
+12:34:52 | INFO: Extracting primitive: Incus_R
+12:34:53 | INFO: Primitives created: 1
+12:34:53 | INFO: Extracting primitive: InfConcha_L
+12:34:53 | INFO: Primitives created: 1
+12:34:53 | INFO: Extracting primitive: InfConcha_R
+12:34:53 | INFO: Primitives created: 1
+12:34:53 | INFO: Extracting primitive: Lacrimal_L
+12:34:53 | INFO: Primitives created: 1
+12:34:53 | INFO: Extracting primitive: Lacrimal_R
+12:34:53 | INFO: Primitives created: 1
+12:34:53 | INFO: Extracting primitive: Malleus_L
+12:34:53 | INFO: Primitives created: 1
+12:34:53 | INFO: Extracting primitive: Malleus_R
+12:34:53 | INFO: Primitives created: 1
+12:34:53 | INFO: Extracting primitive: Maxilla_L.001
+12:34:53 | INFO: Primitives created: 1
+12:34:53 | INFO: Extracting primitive: Maxilla_R.001
+12:34:54 | INFO: Primitives created: 1
+12:34:54 | INFO: Extracting primitive: Nasal_L
+12:34:54 | INFO: Primitives created: 1
+12:34:54 | INFO: Extracting primitive: Nasal_R
+12:34:54 | INFO: Primitives created: 1
+12:34:54 | INFO: Extracting primitive: Occipital.001
+12:34:55 | INFO: Primitives created: 1
+12:34:55 | INFO: Extracting primitive: Palatine_L
+12:34:55 | INFO: Primitives created: 1
+12:34:55 | INFO: Extracting primitive: Palatine_R
+12:34:55 | INFO: Primitives created: 1
+12:34:55 | INFO: Extracting primitive: Parietal_L.001
+12:34:56 | INFO: Primitives created: 1
+12:34:56 | INFO: Extracting primitive: Parietal_R.001
+12:34:56 | INFO: Primitives created: 1
+12:34:56 | INFO: Extracting primitive: Sphenoid.001
+12:34:57 | INFO: Primitives created: 1
+12:34:57 | INFO: Extracting primitive: Stapes_L
+12:34:57 | INFO: Primitives created: 1
+12:34:57 | INFO: Extracting primitive: Stapes_R
+12:34:57 | INFO: Primitives created: 1
+12:34:57 | INFO: Extracting primitive: Temporal_L.001
+12:34:58 | INFO: Primitives created: 1
+12:34:58 | INFO: Extracting primitive: Temporal_R.001
+12:34:58 | INFO: Primitives created: 1
+12:34:58 | INFO: Extracting primitive: Tooth_11
+12:34:58 | INFO: Primitives created: 1
+12:34:58 | INFO: Extracting primitive: Tooth_12
+12:34:58 | INFO: Primitives created: 1
+12:34:58 | INFO: Extracting primitive: Tooth_13
+12:34:58 | INFO: Primitives created: 1
+12:34:58 | INFO: Extracting primitive: Tooth_14
+12:34:58 | INFO: Primitives created: 1
+12:34:58 | INFO: Extracting primitive: Tooth_15
+12:34:58 | INFO: Primitives created: 1
+12:34:59 | INFO: Extracting primitive: Tooth_16
+12:34:59 | INFO: Primitives created: 1
+12:34:59 | INFO: Extracting primitive: Tooth_17
+12:34:59 | INFO: Primitives created: 1
+12:34:59 | INFO: Extracting primitive: Tooth_21
+12:34:59 | INFO: Primitives created: 1
+12:34:59 | INFO: Extracting primitive: Tooth_22
+12:34:59 | INFO: Primitives created: 1
+12:34:59 | INFO: Extracting primitive: Tooth_23
+12:34:59 | INFO: Primitives created: 1
+12:34:59 | INFO: Extracting primitive: Tooth_24
+12:34:59 | INFO: Primitives created: 1
+12:34:59 | INFO: Extracting primitive: Tooth_25
+12:34:59 | INFO: Primitives created: 1
+12:34:59 | INFO: Extracting primitive: Tooth_26
+12:34:59 | INFO: Primitives created: 1
+12:34:59 | INFO: Extracting primitive: Tooth_27
+12:34:59 | INFO: Primitives created: 1
+12:34:59 | INFO: Extracting primitive: Vomer
+12:34:59 | INFO: Primitives created: 1
+12:34:59 | INFO: Extracting primitive: Zygomatic_L
+12:34:59 | INFO: Primitives created: 1
+12:34:59 | INFO: Extracting primitive: Zygomatic_R
+12:34:59 | INFO: Primitives created: 1
+12:34:59 | INFO: Extracting primitive: Hyoid
+12:34:59 | INFO: Primitives created: 1
+12:35:00 | INFO: Finished glTF 2.0 export in 9.314497709274292 s
+
+RESULT {"file": "skull_r1.0_meshopt.glb", "group": "skull", "ratio": 1.0, "floor": 0, "comp": "meshopt", "status": "ok", "objects": 57, "tris_orig": 6063180, "tris": 6063180, "min_bone_tris": 10352, "mb": 33.65, "export_s": 9.3, "decimate_eval_s": 0.0, "probe_err_mm": {}}
+12:35:05 | INFO: Starting glTF 2.0 export
+12:35:08 | INFO: Extracting primitive: Mandible.001
+12:35:08 | INFO: Primitives created: 1
+12:35:08 | INFO: Extracting primitive: Tooth_31
+12:35:08 | INFO: Primitives created: 1
+12:35:08 | INFO: Extracting primitive: Tooth_32
+12:35:08 | INFO: Primitives created: 1
+12:35:08 | INFO: Extracting primitive: Tooth_33
+12:35:08 | INFO: Primitives created: 1
+12:35:08 | INFO: Extracting primitive: Tooth_34
+12:35:08 | INFO: Primitives created: 1
+12:35:08 | INFO: Extracting primitive: Tooth_35
+12:35:08 | INFO: Primitives created: 1
+12:35:08 | INFO: Extracting primitive: Tooth_36
+12:35:08 | INFO: Primitives created: 1
+12:35:08 | INFO: Extracting primitive: Tooth_37
+12:35:08 | INFO: Primitives created: 1
+12:35:08 | INFO: Extracting primitive: Tooth_41
+12:35:08 | INFO: Primitives created: 1
+12:35:08 | INFO: Extracting primitive: Tooth_42
+12:35:08 | INFO: Primitives created: 1
+12:35:08 | INFO: Extracting primitive: Tooth_43
+12:35:08 | INFO: Primitives created: 1
+12:35:08 | INFO: Extracting primitive: Tooth_44
+12:35:08 | INFO: Primitives created: 1
+12:35:08 | INFO: Extracting primitive: Tooth_45
+12:35:08 | INFO: Primitives created: 1
+12:35:09 | INFO: Extracting primitive: Tooth_46
+12:35:09 | INFO: Primitives created: 1
+12:35:09 | INFO: Extracting primitive: Tooth_47
+12:35:09 | INFO: Primitives created: 1
+12:35:11 | INFO: Extracting primitive: Ethmoid
+12:35:11 | INFO: Primitives created: 1
+12:35:13 | INFO: Extracting primitive: Frontal.001
+12:35:13 | INFO: Primitives created: 1
+12:35:13 | INFO: Extracting primitive: Incus_L
+12:35:13 | INFO: Primitives created: 1
+12:35:14 | INFO: Extracting primitive: Incus_R
+12:35:14 | INFO: Primitives created: 1
+12:35:14 | INFO: Extracting primitive: InfConcha_L
+12:35:14 | INFO: Primitives created: 1
+12:35:14 | INFO: Extracting primitive: InfConcha_R
+12:35:14 | INFO: Primitives created: 1
+12:35:14 | INFO: Extracting primitive: Lacrimal_L
+12:35:14 | INFO: Primitives created: 1
+12:35:14 | INFO: Extracting primitive: Lacrimal_R
+12:35:14 | INFO: Primitives created: 1
+12:35:14 | INFO: Extracting primitive: Malleus_L
+12:35:14 | INFO: Primitives created: 1
+12:35:15 | INFO: Extracting primitive: Malleus_R
+12:35:15 | INFO: Primitives created: 1
+12:35:17 | INFO: Extracting primitive: Maxilla_L.001
+12:35:17 | INFO: Primitives created: 1
+12:35:20 | INFO: Extracting primitive: Maxilla_R.001
+12:35:20 | INFO: Primitives created: 1
+12:35:20 | INFO: Extracting primitive: Nasal_L
+12:35:20 | INFO: Primitives created: 1
+12:35:20 | INFO: Extracting primitive: Nasal_R
+12:35:20 | INFO: Primitives created: 1
+12:35:23 | INFO: Extracting primitive: Occipital.001
+12:35:23 | INFO: Primitives created: 1
+12:35:23 | INFO: Extracting primitive: Palatine_L
+12:35:23 | INFO: Primitives created: 1
+12:35:24 | INFO: Extracting primitive: Palatine_R
+12:35:24 | INFO: Primitives created: 1
+12:35:27 | INFO: Extracting primitive: Parietal_L.001
+12:35:27 | INFO: Primitives created: 1
+12:35:29 | INFO: Extracting primitive: Parietal_R.001
+12:35:29 | INFO: Primitives created: 1
+12:35:32 | INFO: Extracting primitive: Sphenoid.001
+12:35:32 | INFO: Primitives created: 1
+12:35:32 | INFO: Extracting primitive: Stapes_L
+12:35:32 | INFO: Primitives created: 1
+12:35:32 | INFO: Extracting primitive: Stapes_R
+12:35:32 | INFO: Primitives created: 1
+12:35:34 | INFO: Extracting primitive: Temporal_L.001
+12:35:34 | INFO: Primitives created: 1
+12:35:37 | INFO: Extracting primitive: Temporal_R.001
+12:35:37 | INFO: Primitives created: 1
+12:35:37 | INFO: Extracting primitive: Tooth_11
+12:35:37 | INFO: Primitives created: 1
+12:35:37 | INFO: Extracting primitive: Tooth_12
+12:35:37 | INFO: Primitives created: 1
+12:35:37 | INFO: Extracting primitive: Tooth_13
+12:35:37 | INFO: Primitives created: 1
+12:35:37 | INFO: Extracting primitive: Tooth_14
+12:35:37 | INFO: Primitives created: 1
+12:35:37 | INFO: Extracting primitive: Tooth_15
+12:35:37 | INFO: Primitives created: 1
+12:35:37 | INFO: Extracting primitive: Tooth_16
+12:35:37 | INFO: Primitives created: 1
+12:35:37 | INFO: Extracting primitive: Tooth_17
+12:35:37 | INFO: Primitives created: 1
+12:35:37 | INFO: Extracting primitive: Tooth_21
+12:35:37 | INFO: Primitives created: 1
+12:35:38 | INFO: Extracting primitive: Tooth_22
+12:35:38 | INFO: Primitives created: 1
+12:35:38 | INFO: Extracting primitive: Tooth_23
+12:35:38 | INFO: Primitives created: 1
+12:35:38 | INFO: Extracting primitive: Tooth_24
+12:35:38 | INFO: Primitives created: 1
+12:35:38 | INFO: Extracting primitive: Tooth_25
+12:35:38 | INFO: Primitives created: 1
+12:35:38 | INFO: Extracting primitive: Tooth_26
+12:35:38 | INFO: Primitives created: 1
+12:35:38 | INFO: Extracting primitive: Tooth_27
+12:35:38 | INFO: Primitives created: 1
+12:35:38 | INFO: Extracting primitive: Vomer
+12:35:38 | INFO: Primitives created: 1
+12:35:39 | INFO: Extracting primitive: Zygomatic_L
+12:35:39 | INFO: Primitives created: 1
+12:35:40 | INFO: Extracting primitive: Zygomatic_R
+12:35:40 | INFO: Primitives created: 1
+12:35:40 | INFO: Extracting primitive: Hyoid
+12:35:40 | INFO: Primitives created: 1
+12:35:40 | INFO: Finished glTF 2.0 export in 35.20106840133667 s
+
+RESULT {"file": "skull_r0.1_none.glb", "group": "skull", "ratio": 0.1, "floor": 0, "comp": "none", "status": "ok", "objects": 57, "tris_orig": 6063180, "tris": 606266, "min_bone_tris": 1034, "mb": 10.96, "export_s": 35.2, "decimate_eval_s": 4.8, "probe_err_mm": {"Frontal": {"mean": 0.007, "p99": 0.024, "max": 0.063, "tris": 40000, "orig": 400000}, "Mandible": {"mean": 0.005, "p99": 0.018, "max": 0.039, "tris": 39998, "orig": 399998}, "Stapes_R": {"mean": 0.003, "p99": 0.009, "max": 0.015, "tris": 1034, "orig": 10352}, "Tooth_11": {"mean": 0.005, "p99": 0.015, "max": 0.027, "tris": 2022, "orig": 20220}}}
+12:35:40 | INFO: Starting glTF 2.0 export
+12:35:43 | INFO: Extracting primitive: Mandible.001
+12:35:43 | INFO: Primitives created: 1
+12:35:43 | INFO: Extracting primitive: Tooth_31
+12:35:43 | INFO: Primitives created: 1
+12:35:43 | INFO: Extracting primitive: Tooth_32
+12:35:43 | INFO: Primitives created: 1
+12:35:43 | INFO: Extracting primitive: Tooth_33
+12:35:43 | INFO: Primitives created: 1
+12:35:43 | INFO: Extracting primitive: Tooth_34
+12:35:43 | INFO: Primitives created: 1
+12:35:43 | INFO: Extracting primitive: Tooth_35
+12:35:43 | INFO: Primitives created: 1
+12:35:43 | INFO: Extracting primitive: Tooth_36
+12:35:43 | INFO: Primitives created: 1
+12:35:43 | INFO: Extracting primitive: Tooth_37
+12:35:43 | INFO: Primitives created: 1
+12:35:43 | INFO: Extracting primitive: Tooth_41
+12:35:43 | INFO: Primitives created: 1
+12:35:43 | INFO: Extracting primitive: Tooth_42
+12:35:43 | INFO: Primitives created: 1
+12:35:43 | INFO: Extracting primitive: Tooth_43
+12:35:43 | INFO: Primitives created: 1
+12:35:43 | INFO: Extracting primitive: Tooth_44
+12:35:43 | INFO: Primitives created: 1
+12:35:43 | INFO: Extracting primitive: Tooth_45
+12:35:43 | INFO: Primitives created: 1
+12:35:44 | INFO: Extracting primitive: Tooth_46
+12:35:44 | INFO: Primitives created: 1
+12:35:44 | INFO: Extracting primitive: Tooth_47
+12:35:44 | INFO: Primitives created: 1
+12:35:46 | INFO: Extracting primitive: Ethmoid
+12:35:46 | INFO: Primitives created: 1
+12:35:48 | INFO: Extracting primitive: Frontal.001
+12:35:48 | INFO: Primitives created: 1
+12:35:48 | INFO: Extracting primitive: Incus_L
+12:35:48 | INFO: Primitives created: 1
+12:35:48 | INFO: Extracting primitive: Incus_R
+12:35:48 | INFO: Primitives created: 1
+12:35:49 | INFO: Extracting primitive: InfConcha_L
+12:35:49 | INFO: Primitives created: 1
+12:35:49 | INFO: Extracting primitive: InfConcha_R
+12:35:49 | INFO: Primitives created: 1
+12:35:49 | INFO: Extracting primitive: Lacrimal_L
+12:35:49 | INFO: Primitives created: 1
+12:35:49 | INFO: Extracting primitive: Lacrimal_R
+12:35:49 | INFO: Primitives created: 1
+12:35:49 | INFO: Extracting primitive: Malleus_L
+12:35:49 | INFO: Primitives created: 1
+12:35:49 | INFO: Extracting primitive: Malleus_R
+12:35:49 | INFO: Primitives created: 1
+12:35:52 | INFO: Extracting primitive: Maxilla_L.001
+12:35:52 | INFO: Primitives created: 1
+12:35:54 | INFO: Extracting primitive: Maxilla_R.001
+12:35:54 | INFO: Primitives created: 1
+12:35:54 | INFO: Extracting primitive: Nasal_L
+12:35:54 | INFO: Primitives created: 1
+12:35:54 | INFO: Extracting primitive: Nasal_R
+12:35:54 | INFO: Primitives created: 1
+12:35:57 | INFO: Extracting primitive: Occipital.001
+12:35:57 | INFO: Primitives created: 1
+12:35:58 | INFO: Extracting primitive: Palatine_L
+12:35:58 | INFO: Primitives created: 1
+12:35:58 | INFO: Extracting primitive: Palatine_R
+12:35:58 | INFO: Primitives created: 1
+12:36:01 | INFO: Extracting primitive: Parietal_L.001
+12:36:01 | INFO: Primitives created: 1
+12:36:03 | INFO: Extracting primitive: Parietal_R.001
+12:36:03 | INFO: Primitives created: 1
+12:36:06 | INFO: Extracting primitive: Sphenoid.001
+12:36:06 | INFO: Primitives created: 1
+12:36:06 | INFO: Extracting primitive: Stapes_L
+12:36:06 | INFO: Primitives created: 1
+12:36:06 | INFO: Extracting primitive: Stapes_R
+12:36:06 | INFO: Primitives created: 1
+12:36:08 | INFO: Extracting primitive: Temporal_L.001
+12:36:08 | INFO: Primitives created: 1
+12:36:11 | INFO: Extracting primitive: Temporal_R.001
+12:36:11 | INFO: Primitives created: 1
+12:36:11 | INFO: Extracting primitive: Tooth_11
+12:36:11 | INFO: Primitives created: 1
+12:36:11 | INFO: Extracting primitive: Tooth_12
+12:36:11 | INFO: Primitives created: 1
+12:36:11 | INFO: Extracting primitive: Tooth_13
+12:36:11 | INFO: Primitives created: 1
+12:36:11 | INFO: Extracting primitive: Tooth_14
+12:36:11 | INFO: Primitives created: 1
+12:36:11 | INFO: Extracting primitive: Tooth_15
+12:36:11 | INFO: Primitives created: 1
+12:36:11 | INFO: Extracting primitive: Tooth_16
+12:36:11 | INFO: Primitives created: 1
+12:36:11 | INFO: Extracting primitive: Tooth_17
+12:36:11 | INFO: Primitives created: 1
+12:36:11 | INFO: Extracting primitive: Tooth_21
+12:36:11 | INFO: Primitives created: 1
+12:36:12 | INFO: Extracting primitive: Tooth_22
+12:36:12 | INFO: Primitives created: 1
+12:36:12 | INFO: Extracting primitive: Tooth_23
+12:36:12 | INFO: Primitives created: 1
+12:36:12 | INFO: Extracting primitive: Tooth_24
+12:36:12 | INFO: Primitives created: 1
+12:36:12 | INFO: Extracting primitive: Tooth_25
+12:36:12 | INFO: Primitives created: 1
+12:36:12 | INFO: Extracting primitive: Tooth_26
+12:36:12 | INFO: Primitives created: 1
+12:36:12 | INFO: Extracting primitive: Tooth_27
+12:36:12 | INFO: Primitives created: 1
+12:36:12 | INFO: Extracting primitive: Vomer
+12:36:12 | INFO: Primitives created: 1
+12:36:13 | INFO: Extracting primitive: Zygomatic_L
+12:36:13 | INFO: Primitives created: 1
+12:36:14 | INFO: Extracting primitive: Zygomatic_R
+12:36:14 | INFO: Primitives created: 1
+12:36:14 | INFO: Extracting primitive: Hyoid
+12:36:14 | INFO: Primitives created: 1
+12:36:14 | INFO: Draco encoder: Encoding mesh Mandible.
+12:36:14 | INFO: Draco encoder: Encoding mesh Tooth_31.
+12:36:14 | INFO: Draco encoder: Encoding mesh Tooth_32.
+12:36:14 | INFO: Draco encoder: Encoding mesh Tooth_33.
+12:36:14 | INFO: Draco encoder: Encoding mesh Tooth_34.
+12:36:14 | INFO: Draco encoder: Encoding mesh Tooth_35.
+12:36:14 | INFO: Draco encoder: Encoding mesh Tooth_36.
+12:36:14 | INFO: Draco encoder: Encoding mesh Tooth_37.
+12:36:14 | INFO: Draco encoder: Encoding mesh Tooth_41.
+12:36:14 | INFO: Draco encoder: Encoding mesh Tooth_42.
+12:36:14 | INFO: Draco encoder: Encoding mesh Tooth_43.
+12:36:14 | INFO: Draco encoder: Encoding mesh Tooth_44.
+12:36:14 | INFO: Draco encoder: Encoding mesh Tooth_45.
+12:36:14 | INFO: Draco encoder: Encoding mesh Tooth_46.
+12:36:14 | INFO: Draco encoder: Encoding mesh Tooth_47.
+Encoder | Encoded 13926 vertices, 83544 indices, raw size: 501312, encoded size: 67238, compression ratio: 7.46
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 10100 vertices, 60588 indices, raw size: 363576, encoded size: 47324, compression ratio: 7.68
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 9356 vertices, 56124 indices, raw size: 336792, encoded size: 44143, compression ratio: 7.63
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 10804 vertices, 64812 indices, raw size: 388920, encoded size: 50120, compression ratio: 7.76
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 11458 vertices, 68736 indices, raw size: 412464, encoded size: 54113, compression ratio: 7.62
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 11206 vertices, 67224 indices, raw size: 403392, encoded size: 51458, compression ratio: 7.84
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 16588 vertices, 99516 indices, raw size: 597144, encoded size: 77622, compression ratio: 7.69
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 13928 vertices, 83556 indices, raw size: 501384, encoded size: 67044, compression ratio: 7.48
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 46196 vertices, 277164 indices, raw size: 1663032, encoded size: 148344, compression ratio: 11.21
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 75208 vertices, 451236 indices, raw size: 3609936, encoded size: 286216, compression ratio: 12.61
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 77472 vertices, 464820 indices, raw size: 3718608, encoded size: 297272, compression ratio: 12.51
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 33128 vertices, 198756 indices, raw size: 1192584, encoded size: 142523, compression ratio: 8.37
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 20001 vertices, 119994 indices, raw size: 720012, encoded size: 104585, compression ratio: 6.88
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 674 vertices, 4032 indices, raw size: 24240, encoded size: 4624, compression ratio: 5.24
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 757 vertices, 4530 indices, raw size: 27228, encoded size: 5146, compression ratio: 5.29
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 988 vertices, 5916 indices, raw size: 35544, encoded size: 6199, compression ratio: 5.73
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1019 vertices, 6102 indices, raw size: 36660, encoded size: 6487, compression ratio: 5.65
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 974 vertices, 5832 indices, raw size: 35040, encoded size: 6232, compression ratio: 5.62
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1584 vertices, 9492 indices, raw size: 57000, encoded size: 10028, compression ratio: 5.68
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1498 vertices, 8976 indices, raw size: 53904, encoded size: 9531, compression ratio: 5.66
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 673 vertices, 4026 indices, raw size: 24204, encoded size: 4635, compression ratio: 5.22
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 756 vertices, 4524 indices, raw size: 27192, encoded size: 5114, compression ratio: 5.32
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 989 vertices, 5922 indices, raw size: 35580, encoded size: 6244, compression ratio: 5.70
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1020 vertices, 6108 indices, raw size: 36696, encoded size: 6510, compression ratio: 5.64
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 976 vertices, 5844 indices, raw size: 35112, encoded size: 6240, compression ratio: 5.63
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1597 vertices, 9570 indices, raw size: 57468, encoded size: 10062, compression ratio: 5.71
+DracoEncoder | Preserve tr12:36:14 | INFO: Draco encoder: Encoding mesh Ethmoid.
+12:36:14 | INFO: Draco encoder: Encoding mesh Frontal.
+12:36:15 | INFO: Draco encoder: Encoding mesh Incus_L.
+12:36:15 | INFO: Draco encoder: Encoding mesh Incus_R.
+12:36:15 | INFO: Draco encoder: Encoding mesh InfConcha_L.
+12:36:15 | INFO: Draco encoder: Encoding mesh InfConcha_R.
+12:36:15 | INFO: Draco encoder: Encoding mesh Lacrimal_L.
+12:36:15 | INFO: Draco encoder: Encoding mesh Lacrimal_R.
+12:36:15 | INFO: Draco encoder: Encoding mesh Malleus_L.
+12:36:15 | INFO: Draco encoder: Encoding mesh Malleus_R.
+12:36:15 | INFO: Draco encoder: Encoding mesh Maxilla_L.
+12:36:15 | INFO: Draco encoder: Encoding mesh Maxilla_R.
+12:36:15 | INFO: Draco encoder: Encoding mesh Nasal_L.
+12:36:15 | INFO: Draco encoder: Encoding mesh Nasal_R.
+12:36:15 | INFO: Draco encoder: Encoding mesh Occipital.
+12:36:15 | INFO: Draco encoder: Encoding mesh Palatine_L.
+12:36:15 | INFO: Draco encoder: Encoding mesh Palatine_R.
+12:36:15 | INFO: Draco encoder: Encoding mesh Parietal_L.
+12:36:15 | INFO: Draco encoder: Encoding mesh Parietal_R.
+12:36:15 | INFO: Draco encoder: Encoding mesh Sphenoid.
+12:36:15 | INFO: Draco encoder: Encoding mesh Stapes_L.
+12:36:15 | INFO: Draco encoder: Encoding mesh Stapes_R.
+12:36:15 | INFO: Draco encoder: Encoding mesh Temporal_L.
+12:36:15 | INFO: Draco encoder: Encoding mesh Temporal_R.
+12:36:15 | INFO: Draco encoder: Encoding mesh Tooth_11.
+iangle order: no
+DracoEncoder | Encoded 1497 vertices, 8970 indices, raw size: 53868, encoded size: 9505, compression ratio: 5.67
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 16204 vertices, 97236 indices, raw size: 583368, encoded size: 93343, compression ratio: 6.25
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 20000 vertices, 120000 indices, raw size: 720000, encoded size: 107686, compression ratio: 6.69
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1935 vertices, 11598 indices, raw size: 69636, encoded size: 11792, compression ratio: 5.91
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1935 vertices, 11598 indices, raw size: 69636, encoded size: 11838, compression ratio: 5.88
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 2293 vertices, 13746 indices, raw size: 82524, encoded size: 13713, compression ratio: 6.02
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 2476 vertices, 14844 indices, raw size: 89112, encoded size: 14691, compression ratio: 6.07
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1662 vertices, 9960 indices, raw size: 59808, encoded size: 10441, compression ratio: 5.73
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1572 vertices, 9420 indices, raw size: 56568, encoded size: 10131, compression ratio: 5.58
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1773 vertices, 10626 indices, raw size: 63804, encoded size: 10553, compression ratio: 6.05
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1773 vertices, 10626 indices, raw size: 63804, encoded size: 10532, compression ratio: 6.06
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 19990 vertices, 120000 indices, raw size: 719760, encoded size: 108429, compression ratio: 6.64
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 19992 vertices, 120000 indices, raw size: 719808, encoded size: 108335, compression ratio: 6.64
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1812 vertices, 10860 indices, raw size: 65208, encoded size: 10838, compression ratio: 6.02
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1547 vertices, 9270 indices, raw size: 55668, encoded size: 9449, compression ratio: 5.89
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 19996 vertices, 120000 indices, raw size: 719904, encoded size: 107556, compression ratio: 6.69
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 6123 vertices, 36726 indices, raw size: 220404, encoded size: 34990, compression ratio: 6.30
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 6172 vertices, 37020 indices, raw size: 222168, encoded size: 35352, compression ratio: 6.28
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 20001 vertices, 119994 indices, raw size: 720012, encoded size: 104750, compression ratio: 6.87
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 20001 vertices, 119994 indices, raw size: 720012, encoded size: 104637, compression ratio: 6.88
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 19982 vertices, 120000 indices, raw size: 719568, encoded size: 107292, compression ratio: 6.71
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 517 vertices, 3102 indices, raw size: 18612, encoded size: 3745, compression ratio: 4.97
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 517 vertices, 3102 indices, raw size: 18612, encoded size: 3743, compression ratio: 4.97
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 19998 vertices, 120000 indices, raw size: 719952, encoded size: 105478, compression ratio: 6.83
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 19998 vertices, 120000 indices, raw size: 719952, encoded size: 105657, compression ratio: 6.81
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1013 vertices, 6066 indices, raw size: 36444, encoded size: 6409, compression 12:36:15 | INFO: Draco encoder: Encoding mesh Tooth_12.
+12:36:15 | INFO: Draco encoder: Encoding mesh Tooth_13.
+12:36:15 | INFO: Draco encoder: Encoding mesh Tooth_14.
+12:36:15 | INFO: Draco encoder: Encoding mesh Tooth_15.
+12:36:15 | INFO: Draco encoder: Encoding mesh Tooth_16.
+12:36:15 | INFO: Draco encoder: Encoding mesh Tooth_17.
+12:36:15 | INFO: Draco encoder: Encoding mesh Tooth_21.
+12:36:15 | INFO: Draco encoder: Encoding mesh Tooth_22.
+12:36:15 | INFO: Draco encoder: Encoding mesh Tooth_23.
+12:36:15 | INFO: Draco encoder: Encoding mesh Tooth_24.
+12:36:15 | INFO: Draco encoder: Encoding mesh Tooth_25.
+12:36:15 | INFO: Draco encoder: Encoding mesh Tooth_26.
+12:36:15 | INFO: Draco encoder: Encoding mesh Tooth_27.
+12:36:15 | INFO: Draco encoder: Encoding mesh Vomer.
+12:36:15 | INFO: Draco encoder: Encoding mesh Zygomatic_L.
+12:36:15 | INFO: Draco encoder: Encoding mesh Zygomatic_R.
+12:36:15 | INFO: Draco encoder: Encoding mesh Hyoid.
+12:36:15 | INFO: Finished glTF 2.0 export in 34.81145238876343 s
+
+RESULT {"file": "skull_r0.1_draco.glb", "group": "skull", "ratio": 0.1, "floor": 0, "comp": "draco", "status": "ok", "objects": 57, "tris_orig": 6063180, "tris": 606266, "min_bone_tris": 1034, "mb": 1.72, "export_s": 34.8, "decimate_eval_s": 4.8, "probe_err_mm": {"Frontal": {"mean": 0.007, "p99": 0.024, "max": 0.063, "tris": 40000, "orig": 400000}, "Mandible": {"mean": 0.005, "p99": 0.018, "max": 0.039, "tris": 39998, "orig": 399998}, "Stapes_R": {"mean": 0.003, "p99": 0.009, "max": 0.015, "tris": 1034, "orig": 10352}, "Tooth_11": {"mean": 0.005, "p99": 0.015, "max": 0.027, "tris": 2022, "orig": 20220}}}
+12:36:15 | INFO: Starting glTF 2.0 export
+12:36:17 | INFO: Extracting primitive: Mandible.001
+12:36:17 | INFO: Primitives created: 1
+12:36:18 | INFO: Extracting primitive: Tooth_31
+12:36:18 | INFO: Primitives created: 1
+12:36:18 | INFO: Extracting primitive: Tooth_32
+12:36:18 | INFO: Primitives created: 1
+12:36:18 | INFO: Extracting primitive: Tooth_33
+12:36:18 | INFO: Primitives created: 1
+12:36:18 | INFO: Extracting primitive: Tooth_34
+12:36:18 | INFO: Primitives created: 1
+12:36:18 | INFO: Extracting primitive: Tooth_35
+12:36:18 | INFO: Primitives created: 1
+12:36:18 | INFO: Extracting primitive: Tooth_36
+12:36:18 | INFO: Primitives created: 1
+12:36:18 | INFO: Extracting primitive: Tooth_37
+12:36:18 | INFO: Primitives created: 1
+12:36:18 | INFO: Extracting primitive: Tooth_41
+12:36:18 | INFO: Primitives created: 1
+12:36:18 | INFO: Extracting primitive: Tooth_42
+12:36:18 | INFO: Primitives created: 1
+12:36:18 | INFO: Extracting primitive: Tooth_43
+12:36:18 | INFO: Primitives created: 1
+12:36:18 | INFO: Extracting primitive: Tooth_44
+12:36:18 | INFO: Primitives created: 1
+12:36:18 | INFO: Extracting primitive: Tooth_45
+12:36:18 | INFO: Primitives created: 1
+12:36:18 | INFO: Extracting primitive: Tooth_46
+12:36:18 | INFO: Primitives created: 1
+12:36:19 | INFO: Extracting primitive: Tooth_47
+12:36:19 | INFO: Primitives created: 1
+12:36:20 | INFO: Extracting primitive: Ethmoid
+12:36:20 | INFO: Primitives created: 1
+12:36:23 | INFO: Extracting primitive: Frontal.001
+12:36:23 | INFO: Primitives created: 1
+12:36:23 | INFO: Extracting primitive: Incus_L
+12:36:23 | INFO: Primitives created: 1
+12:36:23 | INFO: Extracting primitive: Incus_R
+12:36:23 | INFO: Primitives created: 1
+12:36:24 | INFO: Extracting primitive: InfConcha_L
+12:36:24 | INFO: Primitives created: 1
+12:36:24 | INFO: Extracting primitive: InfConcha_R
+12:36:24 | INFO: Primitives created: 1
+12:36:24 | INFO: Extracting primitive: Lacrimal_L
+12:36:24 | INFO: Primitives created: 1
+12:36:24 | INFO: Extracting primitive: Lacrimal_R
+12:36:24 | INFO: Primitives created: 1
+12:36:24 | INFO: Extracting primitive: Malleus_L
+12:36:24 | INFO: Primitives created: 1
+12:36:24 | INFO: Extracting primitive: Malleus_R
+12:36:24 | INFO: Primitives created: 1
+12:36:27 | INFO: Extracting primitive: Maxilla_L.001
+12:36:27 | INFO: Primitives created: 1
+12:36:29 | INFO: Extracting primitive: Maxilla_R.001
+12:36:29 | INFO: Primitives created: 1
+12:36:29 | INFO: Extracting primitive: Nasal_L
+12:36:29 | INFO: Primitives created: 1
+12:36:29 | INFO: Extracting primitive: Nasal_R
+12:36:29 | INFO: Primitives created: 1
+12:36:32 | INFO: Extracting primitive: Occipital.001
+12:36:32 | INFO: Primitives created: 1
+12:36:33 | INFO: Extracting primitive: Palatine_L
+12:36:33 | INFO: Primitives created: 1
+12:36:33 | INFO: Extracting primitive: Palatine_R
+12:36:33 | INFO: Primitives created: 1
+12:36:36 | INFO: Extracting primitive: Parietal_L.001
+12:36:36 | INFO: Primitives created: 1
+12:36:38 | INFO: Extracting primitive: Parietal_R.001
+12:36:38 | INFO: Primitives created: 1
+12:36:41 | INFO: Extracting primitive: Sphenoid.001
+12:36:41 | INFO: Primitives created: 1
+12:36:41 | INFO: Extracting primitive: Stapes_L
+12:36:41 | INFO: Primitives created: 1
+12:36:41 | INFO: Extracting primitive: Stapes_R
+12:36:41 | INFO: Primitives created: 1
+12:36:43 | INFO: Extracting primitive: Temporal_L.001
+12:36:43 | INFO: Primitives created: 1
+12:36:46 | INFO: Extracting primitive: Temporal_R.001
+12:36:46 | INFO: Primitives created: 1
+12:36:46 | INFO: Extracting primitive: Tooth_11
+12:36:46 | INFO: Primitives created: 1
+12:36:46 | INFO: Extracting primitive: Tooth_12
+12:36:46 | INFO: Primitives created: 1
+12:36:46 | INFO: Extracting primitive: Tooth_13
+12:36:46 | INFO: Primitives created: 1
+12:36:46 | INFO: Extracting primitive: Tooth_14
+12:36:46 | INFO: Primitives created: 1
+12:36:46 | INFO: Extracting primitive: Tooth_15
+12:36:46 | INFO: Primitives created: 1
+12:36:46 | INFO: Extracting primitive: Tooth_16
+12:36:46 | INFO: Primitives created: 1
+12:36:46 | INFO: Extracting primitive: Tooth_17
+12:36:46 | INFO: Primitives created: 1
+12:36:46 | INFO: Extracting primitive: Tooth_21
+12:36:46 | INFO: Primitives created: 1
+12:36:47 | INFO: Extracting primitive: Tooth_22
+12:36:47 | INFO: Primitives created: 1
+12:36:47 | INFO: Extracting primitive: Tooth_23
+12:36:47 | INFO: Primitives created: 1
+12:36:47 | INFO: Extracting primitive: Tooth_24
+12:36:47 | INFO: Primitives created: 1
+12:36:47 | INFO: Extracting primitive: Tooth_25
+12:36:47 | INFO: Primitives created: 1
+12:36:47 | INFO: Extracting primitive: Tooth_26
+12:36:47 | INFO: Primitives created: 1
+12:36:47 | INFO: Extracting primitive: Tooth_27
+12:36:47 | INFO: Primitives created: 1
+12:36:47 | INFO: Extracting primitive: Vomer
+12:36:47 | INFO: Primitives created: 1
+12:36:48 | INFO: Extracting primitive: Zygomatic_L
+12:36:48 | INFO: Primitives created: 1
+12:36:49 | INFO: Extracting primitive: Zygomatic_R
+12:36:49 | INFO: Primitives created: 1
+12:36:49 | INFO: Extracting primitive: Hyoid
+12:36:49 | INFO: Primitives created: 1
+12:36:50 | INFO: Finished glTF 2.0 export in 34.58105945587158 s
+
+RESULT {"file": "skull_r0.1_meshopt.glb", "group": "skull", "ratio": 0.1, "floor": 0, "comp": "meshopt", "status": "ok", "objects": 57, "tris_orig": 6063180, "tris": 606266, "min_bone_tris": 1034, "mb": 4.52, "export_s": 34.6, "decimate_eval_s": 4.8, "probe_err_mm": {"Frontal": {"mean": 0.007, "p99": 0.024, "max": 0.063, "tris": 40000, "orig": 400000}, "Mandible": {"mean": 0.005, "p99": 0.018, "max": 0.039, "tris": 39998, "orig": 399998}, "Stapes_R": {"mean": 0.003, "p99": 0.009, "max": 0.015, "tris": 1034, "orig": 10352}, "Tooth_11": {"mean": 0.005, "p99": 0.015, "max": 0.027, "tris": 2022, "orig": 20220}}}
+12:36:55 | INFO: Starting glTF 2.0 export
+12:36:58 | INFO: Extracting primitive: Mandible.001
+12:36:58 | INFO: Primitives created: 1
+12:36:58 | INFO: Extracting primitive: Tooth_31
+12:36:58 | INFO: Primitives created: 1
+12:36:58 | INFO: Extracting primitive: Tooth_32
+12:36:58 | INFO: Primitives created: 1
+12:36:58 | INFO: Extracting primitive: Tooth_33
+12:36:58 | INFO: Primitives created: 1
+12:36:58 | INFO: Extracting primitive: Tooth_34
+12:36:58 | INFO: Primitives created: 1
+12:36:58 | INFO: Extracting primitive: Tooth_35
+12:36:58 | INFO: Primitives created: 1
+12:36:58 | INFO: Extracting primitive: Tooth_36
+12:36:58 | INFO: Primitives created: 1
+12:36:58 | INFO: Extracting primitive: Tooth_37
+12:36:58 | INFO: Primitives created: 1
+12:36:58 | INFO: Extracting primitive: Tooth_41
+12:36:58 | INFO: Primitives created: 1
+12:36:59 | INFO: Extracting primitive: Tooth_42
+12:36:59 | INFO: Primitives created: 1
+12:36:59 | INFO: Extracting primitive: Tooth_43
+12:36:59 | INFO: Primitives created: 1
+12:36:59 | INFO: Extracting primitive: Tooth_44
+12:36:59 | INFO: Primitives created: 1
+12:36:59 | INFO: Extracting primitive: Tooth_45
+12:36:59 | INFO: Primitives created: 1
+12:36:59 | INFO: Extracting primitive: Tooth_46
+12:36:59 | INFO: Primitives created: 1
+12:36:59 | INFO: Extracting primitive: Tooth_47
+12:36:59 | INFO: Primitives created: 1
+12:37:01 | INFO: Extracting primitive: Ethmoid
+12:37:01 | INFO: Primitives created: 1
+12:37:04 | INFO: Extracting primitive: Frontal.001
+12:37:04 | INFO: Primitives created: 1
+12:37:04 | INFO: Extracting primitive: Incus_L
+12:37:04 | INFO: Primitives created: 1
+12:37:04 | INFO: Extracting primitive: Incus_R
+12:37:04 | INFO: Primitives created: 1
+12:37:04 | INFO: Extracting primitive: InfConcha_L
+12:37:04 | INFO: Primitives created: 1
+12:37:04 | INFO: Extracting primitive: InfConcha_R
+12:37:04 | INFO: Primitives created: 1
+12:37:04 | INFO: Extracting primitive: Lacrimal_L
+12:37:04 | INFO: Primitives created: 1
+12:37:05 | INFO: Extracting primitive: Lacrimal_R
+12:37:05 | INFO: Primitives created: 1
+12:37:05 | INFO: Extracting primitive: Malleus_L
+12:37:05 | INFO: Primitives created: 1
+12:37:05 | INFO: Extracting primitive: Malleus_R
+12:37:05 | INFO: Primitives created: 1
+12:37:07 | INFO: Extracting primitive: Maxilla_L.001
+12:37:08 | INFO: Primitives created: 1
+12:37:10 | INFO: Extracting primitive: Maxilla_R.001
+12:37:10 | INFO: Primitives created: 1
+12:37:10 | INFO: Extracting primitive: Nasal_L
+12:37:10 | INFO: Primitives created: 1
+12:37:10 | INFO: Extracting primitive: Nasal_R
+12:37:10 | INFO: Primitives created: 1
+12:37:13 | INFO: Extracting primitive: Occipital.001
+12:37:13 | INFO: Primitives created: 1
+12:37:14 | INFO: Extracting primitive: Palatine_L
+12:37:14 | INFO: Primitives created: 1
+12:37:14 | INFO: Extracting primitive: Palatine_R
+12:37:14 | INFO: Primitives created: 1
+12:37:17 | INFO: Extracting primitive: Parietal_L.001
+12:37:17 | INFO: Primitives created: 1
+12:37:20 | INFO: Extracting primitive: Parietal_R.001
+12:37:20 | INFO: Primitives created: 1
+12:37:22 | INFO: Extracting primitive: Sphenoid.001
+12:37:22 | INFO: Primitives created: 1
+12:37:22 | INFO: Extracting primitive: Stapes_L
+12:37:22 | INFO: Primitives created: 1
+12:37:22 | INFO: Extracting primitive: Stapes_R
+12:37:22 | INFO: Primitives created: 1
+12:37:25 | INFO: Extracting primitive: Temporal_L.001
+12:37:25 | INFO: Primitives created: 1
+12:37:28 | INFO: Extracting primitive: Temporal_R.001
+12:37:28 | INFO: Primitives created: 1
+12:37:28 | INFO: Extracting primitive: Tooth_11
+12:37:28 | INFO: Primitives created: 1
+12:37:28 | INFO: Extracting primitive: Tooth_12
+12:37:28 | INFO: Primitives created: 1
+12:37:28 | INFO: Extracting primitive: Tooth_13
+12:37:28 | INFO: Primitives created: 1
+12:37:28 | INFO: Extracting primitive: Tooth_14
+12:37:28 | INFO: Primitives created: 1
+12:37:28 | INFO: Extracting primitive: Tooth_15
+12:37:28 | INFO: Primitives created: 1
+12:37:28 | INFO: Extracting primitive: Tooth_16
+12:37:28 | INFO: Primitives created: 1
+12:37:28 | INFO: Extracting primitive: Tooth_17
+12:37:28 | INFO: Primitives created: 1
+12:37:28 | INFO: Extracting primitive: Tooth_21
+12:37:28 | INFO: Primitives created: 1
+12:37:29 | INFO: Extracting primitive: Tooth_22
+12:37:29 | INFO: Primitives created: 1
+12:37:29 | INFO: Extracting primitive: Tooth_23
+12:37:29 | INFO: Primitives created: 1
+12:37:29 | INFO: Extracting primitive: Tooth_24
+12:37:29 | INFO: Primitives created: 1
+12:37:29 | INFO: Extracting primitive: Tooth_25
+12:37:29 | INFO: Primitives created: 1
+12:37:29 | INFO: Extracting primitive: Tooth_26
+12:37:29 | INFO: Primitives created: 1
+12:37:29 | INFO: Extracting primitive: Tooth_27
+12:37:29 | INFO: Primitives created: 1
+12:37:29 | INFO: Extracting primitive: Vomer
+12:37:29 | INFO: Primitives created: 1
+12:37:30 | INFO: Extracting primitive: Zygomatic_L
+12:37:30 | INFO: Primitives created: 1
+12:37:31 | INFO: Extracting primitive: Zygomatic_R
+12:37:31 | INFO: Primitives created: 1
+12:37:32 | INFO: Extracting primitive: Hyoid
+12:37:32 | INFO: Primitives created: 1
+12:37:32 | INFO: Finished glTF 2.0 export in 36.519572257995605 s
+
+RESULT {"file": "skull_r0.03_none.glb", "group": "skull", "ratio": 0.03, "floor": 0, "comp": "none", "status": "ok", "objects": 57, "tris_orig": 6063180, "tris": 181842, "min_bone_tris": 310, "mb": 3.32, "export_s": 36.5, "decimate_eval_s": 5.2, "probe_err_mm": {"Frontal": {"mean": 0.019, "p99": 0.066, "max": 0.144, "tris": 12000, "orig": 400000}, "Mandible": {"mean": 0.014, "p99": 0.051, "max": 0.111, "tris": 11998, "orig": 399998}, "Stapes_R": {"mean": 0.009, "p99": 0.028, "max": 0.039, "tris": 310, "orig": 10352}, "Tooth_11": {"mean": 0.014, "p99": 0.044, "max": 0.08, "tris": 606, "orig": 20220}}}
+12:37:32 | INFO: Starting glTF 2.0 export
+12:37:34 | INFO: Extracting primitive: Mandible.001
+12:37:34 | INFO: Primitives created: 1
+12:37:34 | INFO: Extracting primitive: Tooth_31
+12:37:34 | INFO: Primitives created: 1
+12:37:34 | INFO: Extracting primitive: Tooth_32
+12:37:34 | INFO: Primitives created: 1
+12:37:34 | INFO: Extracting primitive: Tooth_33
+12:37:34 | INFO: Primitives created: 1
+12:37:34 | INFO: Extracting primitive: Tooth_34
+12:37:34 | INFO: Primitives created: 1
+12:37:34 | INFO: Extracting primitive: Tooth_35
+12:37:34 | INFO: Primitives created: 1
+12:37:35 | INFO: Extracting primitive: Tooth_36
+12:37:35 | INFO: Primitives created: 1
+12:37:35 | INFO: Extracting primitive: Tooth_37
+12:37:35 | INFO: Primitives created: 1
+12:37:35 | INFO: Extracting primitive: Tooth_41
+12:37:35 | INFO: Primitives created: 1
+12:37:35 | INFO: Extracting primitive: Tooth_42
+12:37:35 | INFO: Primitives created: 1
+12:37:35 | INFO: Extracting primitive: Tooth_43
+12:37:35 | INFO: Primitives created: 1
+12:37:35 | INFO: Extracting primitive: Tooth_44
+12:37:35 | INFO: Primitives created: 1
+12:37:35 | INFO: Extracting primitive: Tooth_45
+12:37:35 | INFO: Primitives created: 1
+12:37:35 | INFO: Extracting primitive: Tooth_46
+12:37:35 | INFO: Primitives created: 1
+12:37:35 | INFO: Extracting primitive: Tooth_47
+12:37:35 | INFO: Primitives created: 1
+12:37:37 | INFO: Extracting primitive: Ethmoid
+12:37:37 | INFO: Primitives created: 1
+12:37:40 | INFO: Extracting primitive: Frontal.001
+12:37:40 | INFO: Primitives created: 1
+12:37:40 | INFO: Extracting primitive: Incus_L
+12:37:40 | INFO: Primitives created: 1
+12:37:40 | INFO: Extracting primitive: Incus_R
+12:37:40 | INFO: Primitives created: 1
+12:37:41 | INFO: Extracting primitive: InfConcha_L
+12:37:41 | INFO: Primitives created: 1
+12:37:41 | INFO: Extracting primitive: InfConcha_R
+12:37:41 | INFO: Primitives created: 1
+12:37:41 | INFO: Extracting primitive: Lacrimal_L
+12:37:41 | INFO: Primitives created: 1
+12:37:41 | INFO: Extracting primitive: Lacrimal_R
+12:37:41 | INFO: Primitives created: 1
+12:37:41 | INFO: Extracting primitive: Malleus_L
+12:37:41 | INFO: Primitives created: 1
+12:37:41 | INFO: Extracting primitive: Malleus_R
+12:37:41 | INFO: Primitives created: 1
+12:37:44 | INFO: Extracting primitive: Maxilla_L.001
+12:37:44 | INFO: Primitives created: 1
+12:37:46 | INFO: Extracting primitive: Maxilla_R.001
+12:37:46 | INFO: Primitives created: 1
+12:37:47 | INFO: Extracting primitive: Nasal_L
+12:37:47 | INFO: Primitives created: 1
+12:37:47 | INFO: Extracting primitive: Nasal_R
+12:37:47 | INFO: Primitives created: 1
+12:37:49 | INFO: Extracting primitive: Occipital.001
+12:37:49 | INFO: Primitives created: 1
+12:37:50 | INFO: Extracting primitive: Palatine_L
+12:37:50 | INFO: Primitives created: 1
+12:37:51 | INFO: Extracting primitive: Palatine_R
+12:37:51 | INFO: Primitives created: 1
+12:37:53 | INFO: Extracting primitive: Parietal_L.001
+12:37:53 | INFO: Primitives created: 1
+12:37:56 | INFO: Extracting primitive: Parietal_R.001
+12:37:56 | INFO: Primitives created: 1
+12:37:59 | INFO: Extracting primitive: Sphenoid.001
+12:37:59 | INFO: Primitives created: 1
+12:37:59 | INFO: Extracting primitive: Stapes_L
+12:37:59 | INFO: Primitives created: 1
+12:37:59 | INFO: Extracting primitive: Stapes_R
+12:37:59 | INFO: Primitives created: 1
+12:38:01 | INFO: Extracting primitive: Temporal_L.001
+12:38:01 | INFO: Primitives created: 1
+12:38:04 | INFO: Extracting primitive: Temporal_R.001
+12:38:04 | INFO: Primitives created: 1
+12:38:04 | INFO: Extracting primitive: Tooth_11
+12:38:04 | INFO: Primitives created: 1
+12:38:04 | INFO: Extracting primitive: Tooth_12
+12:38:04 | INFO: Primitives created: 1
+12:38:04 | INFO: Extracting primitive: Tooth_13
+12:38:04 | INFO: Primitives created: 1
+12:38:04 | INFO: Extracting primitive: Tooth_14
+12:38:04 | INFO: Primitives created: 1
+12:38:04 | INFO: Extracting primitive: Tooth_15
+12:38:04 | INFO: Primitives created: 1
+12:38:04 | INFO: Extracting primitive: Tooth_16
+12:38:04 | INFO: Primitives created: 1
+12:38:05 | INFO: Extracting primitive: Tooth_17
+12:38:05 | INFO: Primitives created: 1
+12:38:05 | INFO: Extracting primitive: Tooth_21
+12:38:05 | INFO: Primitives created: 1
+12:38:05 | INFO: Extracting primitive: Tooth_22
+12:38:05 | INFO: Primitives created: 1
+12:38:05 | INFO: Extracting primitive: Tooth_23
+12:38:05 | INFO: Primitives created: 1
+12:38:05 | INFO: Extracting primitive: Tooth_24
+12:38:05 | INFO: Primitives created: 1
+12:38:05 | INFO: Extracting primitive: Tooth_25
+12:38:05 | INFO: Primitives created: 1
+12:38:05 | INFO: Extracting primitive: Tooth_26
+12:38:05 | INFO: Primitives created: 1
+12:38:05 | INFO: Extracting primitive: Tooth_27
+12:38:05 | INFO: Primitives created: 1
+12:38:06 | INFO: Extracting primitive: Vomer
+12:38:06 | INFO: Primitives created: 1
+12:38:07 | INFO: Extracting primitive: Zygomatic_L
+12:38:07 | INFO: Primitives created: 1
+12:38:07 | INFO: Extracting primitive: Zygomatic_R
+12:38:07 | INFO: Primitives created: 1
+12:38:08 | INFO: Extracting primitive: Hyoid
+12:38:08 | INFO: Primitives created: 1
+12:38:08 | INFO: Draco encoder: Encoding mesh Mandible.
+12:38:08 | INFO: Draco encoder: Encoding mesh Tooth_31.
+12:38:08 | INFO: Draco encoder: Encoding mesh Tooth_32.
+12:38:08 | INFO: Draco encoder: Encoding mesh Tooth_33.
+12:38:08 | INFO: Draco encoder: Encoding mesh Tooth_34.
+12:38:08 | INFO: Draco encoder: Encoding mesh Tooth_35.
+12:38:08 | INFO: Draco encoder: Encoding mesh Tooth_36.
+12:38:08 | INFO: Draco encoder: Encoding mesh Tooth_37.
+12:38:08 | INFO: Draco encoder: Encoding mesh Tooth_41.
+12:38:08 | INFO: Draco encoder: Encoding mesh Tooth_42.
+ratio: 5.69
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 924 vertices, 5532 indices, raw size: 33240, encoded size: 5920, compression ratio: 5.61
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1083 vertices, 6486 indices, raw size: 38964, encoded size: 6770, compression ratio: 5.76
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1148 vertices, 6876 indices, raw size: 41304, encoded size: 7416, compression ratio: 5.57
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1124 vertices, 6732 indices, raw size: 40440, encoded size: 7263, compression ratio: 5.57
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1664 vertices, 9972 indices, raw size: 59880, encoded size: 10474, compression ratio: 5.72
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1394 vertices, 8352 indices, raw size: 50160, encoded size: 9006, compression ratio: 5.57
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1011 vertices, 6054 indices, raw size: 36372, encoded size: 6370, compression ratio: 5.71
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 937 vertices, 5610 indices, raw size: 33708, encoded size: 5991, compression ratio: 5.63
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1082 vertices, 6480 indices, raw size: 38928, encoded size: 6764, compression ratio: 5.76
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1147 vertices, 6870 indices, raw size: 41268, encoded size: 7408, compression ratio: 5.57
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1122 vertices, 6720 indices, raw size: 40368, encoded size: 7237, compression ratio: 5.58
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1660 vertices, 9948 indices, raw size: 59736, encoded size: 10520, compression ratio: 5.68
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1394 vertices, 8352 indices, raw size: 50160, encoded size: 9050, compression ratio: 5.54
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 4621 vertices, 27714 indices, raw size: 166332, encoded size: 26075, compression ratio: 6.38
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 7522 vertices, 45120 indices, raw size: 270768, encoded size: 40505, compression ratio: 6.68
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 7749 vertices, 46482 indices, raw size: 278940, encoded size: 41516, compression ratio: 6.72
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 3314 vertices, 19872 indices, raw size: 119280, encoded size: 18986, compression ratio: 6.28
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 6001 vertices, 35994 indices, raw size: 216012, encoded size: 35621, compression ratio: 6.06
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 203 vertices, 1206 indices, raw size: 7284, encoded size: 1591, compression ratio: 4.58
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 228 vertices, 1356 indices, raw size: 8184, encoded size: 1758, compression ratio: 4.66
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 297 vertices, 1770 indices, raw size: 10668, encoded size: 2223, compression ratio: 4.80
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 307 vertices, 1830 indices, raw size: 11028, encoded size: 2313, compression ratio: 4.77
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 293 vertices, 1746 indices, raw size: 10524, encoded size: 2207, compression ratio: 4.77
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 476 vertices, 2844 indices, raw size: 17112, encoded size: 3541, compression ratio: 4.83
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 450 vertices, 2688 indices, raw size: 16176, encoded size: 3340, compression ratio: 4.84
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 203 vertices, 1206 indices, raw size: 7284, encoded size: 1600, compression ratio: 4.55
+DracoEncoder | Preserve 12:38:08 | INFO: Draco encoder: Encoding mesh Tooth_43.
+12:38:08 | INFO: Draco encoder: Encoding mesh Tooth_44.
+12:38:08 | INFO: Draco encoder: Encoding mesh Tooth_45.
+12:38:08 | INFO: Draco encoder: Encoding mesh Tooth_46.
+12:38:08 | INFO: Draco encoder: Encoding mesh Tooth_47.
+12:38:08 | INFO: Draco encoder: Encoding mesh Ethmoid.
+12:38:08 | INFO: Draco encoder: Encoding mesh Frontal.
+12:38:08 | INFO: Draco encoder: Encoding mesh Incus_L.
+12:38:08 | INFO: Draco encoder: Encoding mesh Incus_R.
+12:38:08 | INFO: Draco encoder: Encoding mesh InfConcha_L.
+12:38:08 | INFO: Draco encoder: Encoding mesh InfConcha_R.
+12:38:08 | INFO: Draco encoder: Encoding mesh Lacrimal_L.
+12:38:08 | INFO: Draco encoder: Encoding mesh Lacrimal_R.
+12:38:08 | INFO: Draco encoder: Encoding mesh Malleus_L.
+12:38:08 | INFO: Draco encoder: Encoding mesh Malleus_R.
+12:38:08 | INFO: Draco encoder: Encoding mesh Maxilla_L.
+12:38:08 | INFO: Draco encoder: Encoding mesh Maxilla_R.
+12:38:08 | INFO: Draco encoder: Encoding mesh Nasal_L.
+12:38:08 | INFO: Draco encoder: Encoding mesh Nasal_R.
+12:38:08 | INFO: Draco encoder: Encoding mesh Occipital.
+12:38:08 | INFO: Draco encoder: Encoding mesh Palatine_L.
+12:38:08 | INFO: Draco encoder: Encoding mesh Palatine_R.
+12:38:08 | INFO: Draco encoder: Encoding mesh Parietal_L.
+12:38:08 | INFO: Draco encoder: Encoding mesh Parietal_R.
+12:38:08 | INFO: Draco encoder: Encoding mesh Sphenoid.
+12:38:08 | INFO: Draco encoder: Encoding mesh Stapes_L.
+triangle order: no
+DracoEncoder | Encoded 228 vertices, 1356 indices, raw size: 8184, encoded size: 1763, compression ratio: 4.64
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 298 vertices, 1776 indices, raw size: 10704, encoded size: 2241, compression ratio: 4.78
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 307 vertices, 1830 indices, raw size: 11028, encoded size: 2312, compression ratio: 4.77
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 294 vertices, 1752 indices, raw size: 10560, encoded size: 2217, compression ratio: 4.76
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 480 vertices, 2868 indices, raw size: 17256, encoded size: 3559, compression ratio: 4.85
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 450 vertices, 2688 indices, raw size: 16176, encoded size: 3336, compression ratio: 4.85
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 4859 vertices, 29166 indices, raw size: 174948, encoded size: 31243, compression ratio: 5.60
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 6000 vertices, 36000 indices, raw size: 216000, encoded size: 36452, compression ratio: 5.93
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 582 vertices, 3480 indices, raw size: 20928, encoded size: 4186, compression ratio: 5.00
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 582 vertices, 3480 indices, raw size: 20928, encoded size: 4199, compression ratio: 4.98
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 689 vertices, 4122 indices, raw size: 24780, encoded size: 4827, compression ratio: 5.13
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 744 vertices, 4452 indices, raw size: 26760, encoded size: 5142, compression ratio: 5.20
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 500 vertices, 2988 indices, raw size: 17976, encoded size: 3630, compression ratio: 4.95
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 473 vertices, 2826 indices, raw size: 17004, encoded size: 3517, compression ratio: 4.83
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 533 vertices, 3186 indices, raw size: 19164, encoded size: 3768, compression ratio: 5.09
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 533 vertices, 3186 indices, raw size: 19164, encoded size: 3790, compression ratio: 5.06
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 5990 vertices, 36000 indices, raw size: 215760, encoded size: 36707, compression ratio: 5.88
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 5992 vertices, 36000 indices, raw size: 215808, encoded size: 36656, compression ratio: 5.89
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 545 vertices, 3258 indices, raw size: 19596, encoded size: 3840, compression ratio: 5.10
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 465 vertices, 2778 indices, raw size: 16716, encoded size: 3301, compression ratio: 5.06
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 5996 vertices, 36000 indices, raw size: 215904, encoded size: 36628, compression ratio: 5.89
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1838 vertices, 11016 indices, raw size: 66144, encoded size: 12301, compression ratio: 5.38
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1853 vertices, 11106 indices, raw size: 66684, encoded size: 12414, compression ratio: 5.37
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 6001 vertices, 35994 indices, raw size: 216012, encoded size: 35867, compression ratio: 6.02
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 6001 vertices, 35994 indices, raw size: 216012, encoded size: 35587, compression ratio: 6.07
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 5982 vertices, 36000 indices, raw size: 215568, encoded size: 36440, compression ratio: 5.92
+DracoEncoder | Preserve triangle order: no
+DracoEncod12:38:08 | INFO: Draco encoder: Encoding mesh Stapes_R.
+12:38:08 | INFO: Draco encoder: Encoding mesh Temporal_L.
+12:38:08 | INFO: Draco encoder: Encoding mesh Temporal_R.
+12:38:08 | INFO: Draco encoder: Encoding mesh Tooth_11.
+12:38:08 | INFO: Draco encoder: Encoding mesh Tooth_12.
+12:38:08 | INFO: Draco encoder: Encoding mesh Tooth_13.
+12:38:08 | INFO: Draco encoder: Encoding mesh Tooth_14.
+12:38:08 | INFO: Draco encoder: Encoding mesh Tooth_15.
+12:38:08 | INFO: Draco encoder: Encoding mesh Tooth_16.
+12:38:08 | INFO: Draco encoder: Encoding mesh Tooth_17.
+12:38:08 | INFO: Draco encoder: Encoding mesh Tooth_21.
+12:38:08 | INFO: Draco encoder: Encoding mesh Tooth_22.
+12:38:08 | INFO: Draco encoder: Encoding mesh Tooth_23.
+12:38:08 | INFO: Draco encoder: Encoding mesh Tooth_24.
+12:38:08 | INFO: Draco encoder: Encoding mesh Tooth_25.
+12:38:08 | INFO: Draco encoder: Encoding mesh Tooth_26.
+12:38:08 | INFO: Draco encoder: Encoding mesh Tooth_27.
+12:38:08 | INFO: Draco encoder: Encoding mesh Vomer.
+12:38:08 | INFO: Draco encoder: Encoding mesh Zygomatic_L.
+12:38:08 | INFO: Draco encoder: Encoding mesh Zygomatic_R.
+12:38:08 | INFO: Draco encoder: Encoding mesh Hyoid.
+12:38:08 | INFO: Finished glTF 2.0 export in 36.40254187583923 s
+
+RESULT {"file": "skull_r0.03_draco.glb", "group": "skull", "ratio": 0.03, "floor": 0, "comp": "draco", "status": "ok", "objects": 57, "tris_orig": 6063180, "tris": 181842, "min_bone_tris": 310, "mb": 0.61, "export_s": 36.4, "decimate_eval_s": 5.2, "probe_err_mm": {"Frontal": {"mean": 0.019, "p99": 0.066, "max": 0.144, "tris": 12000, "orig": 400000}, "Mandible": {"mean": 0.014, "p99": 0.051, "max": 0.111, "tris": 11998, "orig": 399998}, "Stapes_R": {"mean": 0.009, "p99": 0.028, "max": 0.039, "tris": 310, "orig": 10352}, "Tooth_11": {"mean": 0.014, "p99": 0.044, "max": 0.08, "tris": 606, "orig": 20220}}}
+12:38:08 | INFO: Starting glTF 2.0 export
+12:38:11 | INFO: Extracting primitive: Mandible.001
+12:38:11 | INFO: Primitives created: 1
+12:38:11 | INFO: Extracting primitive: Tooth_31
+12:38:11 | INFO: Primitives created: 1
+12:38:11 | INFO: Extracting primitive: Tooth_32
+12:38:11 | INFO: Primitives created: 1
+12:38:11 | INFO: Extracting primitive: Tooth_33
+12:38:11 | INFO: Primitives created: 1
+12:38:11 | INFO: Extracting primitive: Tooth_34
+12:38:11 | INFO: Primitives created: 1
+12:38:11 | INFO: Extracting primitive: Tooth_35
+12:38:11 | INFO: Primitives created: 1
+12:38:11 | INFO: Extracting primitive: Tooth_36
+12:38:11 | INFO: Primitives created: 1
+12:38:11 | INFO: Extracting primitive: Tooth_37
+12:38:11 | INFO: Primitives created: 1
+12:38:11 | INFO: Extracting primitive: Tooth_41
+12:38:11 | INFO: Primitives created: 1
+12:38:11 | INFO: Extracting primitive: Tooth_42
+12:38:11 | INFO: Primitives created: 1
+12:38:12 | INFO: Extracting primitive: Tooth_43
+12:38:12 | INFO: Primitives created: 1
+12:38:12 | INFO: Extracting primitive: Tooth_44
+12:38:12 | INFO: Primitives created: 1
+12:38:12 | INFO: Extracting primitive: Tooth_45
+12:38:12 | INFO: Primitives created: 1
+12:38:12 | INFO: Extracting primitive: Tooth_46
+12:38:12 | INFO: Primitives created: 1
+12:38:12 | INFO: Extracting primitive: Tooth_47
+12:38:12 | INFO: Primitives created: 1
+12:38:14 | INFO: Extracting primitive: Ethmoid
+12:38:14 | INFO: Primitives created: 1
+12:38:17 | INFO: Extracting primitive: Frontal.001
+12:38:17 | INFO: Primitives created: 1
+12:38:17 | INFO: Extracting primitive: Incus_L
+12:38:17 | INFO: Primitives created: 1
+12:38:17 | INFO: Extracting primitive: Incus_R
+12:38:17 | INFO: Primitives created: 1
+12:38:17 | INFO: Extracting primitive: InfConcha_L
+12:38:17 | INFO: Primitives created: 1
+12:38:18 | INFO: Extracting primitive: InfConcha_R
+12:38:18 | INFO: Primitives created: 1
+12:38:18 | INFO: Extracting primitive: Lacrimal_L
+12:38:18 | INFO: Primitives created: 1
+12:38:18 | INFO: Extracting primitive: Lacrimal_R
+12:38:18 | INFO: Primitives created: 1
+12:38:18 | INFO: Extracting primitive: Malleus_L
+12:38:18 | INFO: Primitives created: 1
+12:38:18 | INFO: Extracting primitive: Malleus_R
+12:38:18 | INFO: Primitives created: 1
+12:38:21 | INFO: Extracting primitive: Maxilla_L.001
+12:38:21 | INFO: Primitives created: 1
+12:38:23 | INFO: Extracting primitive: Maxilla_R.001
+12:38:23 | INFO: Primitives created: 1
+12:38:24 | INFO: Extracting primitive: Nasal_L
+12:38:24 | INFO: Primitives created: 1
+12:38:24 | INFO: Extracting primitive: Nasal_R
+12:38:24 | INFO: Primitives created: 1
+12:38:27 | INFO: Extracting primitive: Occipital.001
+12:38:27 | INFO: Primitives created: 1
+12:38:28 | INFO: Extracting primitive: Palatine_L
+12:38:28 | INFO: Primitives created: 1
+12:38:28 | INFO: Extracting primitive: Palatine_R
+12:38:28 | INFO: Primitives created: 1
+12:38:31 | INFO: Extracting primitive: Parietal_L.001
+12:38:31 | INFO: Primitives created: 1
+12:38:34 | INFO: Extracting primitive: Parietal_R.001
+12:38:34 | INFO: Primitives created: 1
+12:38:37 | INFO: Extracting primitive: Sphenoid.001
+12:38:37 | INFO: Primitives created: 1
+12:38:37 | INFO: Extracting primitive: Stapes_L
+12:38:37 | INFO: Primitives created: 1
+12:38:37 | INFO: Extracting primitive: Stapes_R
+12:38:37 | INFO: Primitives created: 1
+12:38:40 | INFO: Extracting primitive: Temporal_L.001
+12:38:40 | INFO: Primitives created: 1
+12:38:42 | INFO: Extracting primitive: Temporal_R.001
+12:38:42 | INFO: Primitives created: 1
+12:38:42 | INFO: Extracting primitive: Tooth_11
+12:38:42 | INFO: Primitives created: 1
+12:38:42 | INFO: Extracting primitive: Tooth_12
+12:38:42 | INFO: Primitives created: 1
+12:38:42 | INFO: Extracting primitive: Tooth_13
+12:38:42 | INFO: Primitives created: 1
+12:38:42 | INFO: Extracting primitive: Tooth_14
+12:38:42 | INFO: Primitives created: 1
+12:38:43 | INFO: Extracting primitive: Tooth_15
+12:38:43 | INFO: Primitives created: 1
+12:38:43 | INFO: Extracting primitive: Tooth_16
+12:38:43 | INFO: Primitives created: 1
+12:38:43 | INFO: Extracting primitive: Tooth_17
+12:38:43 | INFO: Primitives created: 1
+12:38:43 | INFO: Extracting primitive: Tooth_21
+12:38:43 | INFO: Primitives created: 1
+12:38:43 | INFO: Extracting primitive: Tooth_22
+12:38:43 | INFO: Primitives created: 1
+12:38:43 | INFO: Extracting primitive: Tooth_23
+12:38:43 | INFO: Primitives created: 1
+12:38:43 | INFO: Extracting primitive: Tooth_24
+12:38:43 | INFO: Primitives created: 1
+12:38:43 | INFO: Extracting primitive: Tooth_25
+12:38:43 | INFO: Primitives created: 1
+12:38:43 | INFO: Extracting primitive: Tooth_26
+12:38:43 | INFO: Primitives created: 1
+12:38:43 | INFO: Extracting primitive: Tooth_27
+12:38:43 | INFO: Primitives created: 1
+12:38:44 | INFO: Extracting primitive: Vomer
+12:38:44 | INFO: Primitives created: 1
+12:38:45 | INFO: Extracting primitive: Zygomatic_L
+12:38:45 | INFO: Primitives created: 1
+12:38:46 | INFO: Extracting primitive: Zygomatic_R
+12:38:46 | INFO: Primitives created: 1
+12:38:46 | INFO: Extracting primitive: Hyoid
+12:38:46 | INFO: Primitives created: 1
+12:38:46 | INFO: Finished glTF 2.0 export in 37.98233890533447 s
+
+RESULT {"file": "skull_r0.03_meshopt.glb", "group": "skull", "ratio": 0.03, "floor": 0, "comp": "meshopt", "status": "ok", "objects": 57, "tris_orig": 6063180, "tris": 181842, "min_bone_tris": 310, "mb": 1.49, "export_s": 38.0, "decimate_eval_s": 5.2, "probe_err_mm": {"Frontal": {"mean": 0.019, "p99": 0.066, "max": 0.144, "tris": 12000, "orig": 400000}, "Mandible": {"mean": 0.014, "p99": 0.051, "max": 0.111, "tris": 11998, "orig": 399998}, "Stapes_R": {"mean": 0.009, "p99": 0.028, "max": 0.039, "tris": 310, "orig": 10352}, "Tooth_11": {"mean": 0.014, "p99": 0.044, "max": 0.08, "tris": 606, "orig": 20220}}}
+12:38:52 | INFO: Starting glTF 2.0 export
+12:38:55 | INFO: Extracting primitive: Mandible.001
+12:38:55 | INFO: Primitives created: 1
+12:38:55 | INFO: Extracting primitive: Tooth_31
+12:38:55 | INFO: Primitives created: 1
+12:38:55 | INFO: Extracting primitive: Tooth_32
+12:38:55 | INFO: Primitives created: 1
+12:38:55 | INFO: Extracting primitive: Tooth_33
+12:38:55 | INFO: Primitives created: 1
+12:38:55 | INFO: Extracting primitive: Tooth_34
+12:38:55 | INFO: Primitives created: 1
+12:38:55 | INFO: Extracting primitive: Tooth_35
+12:38:55 | INFO: Primitives created: 1
+12:38:55 | INFO: Extracting primitive: Tooth_36
+12:38:55 | INFO: Primitives created: 1
+12:38:55 | INFO: Extracting primitive: Tooth_37
+12:38:55 | INFO: Primitives created: 1
+12:38:55 | INFO: Extracting primitive: Tooth_41
+12:38:55 | INFO: Primitives created: 1
+12:38:55 | INFO: Extracting primitive: Tooth_42
+12:38:55 | INFO: Primitives created: 1
+12:38:56 | INFO: Extracting primitive: Tooth_43
+12:38:56 | INFO: Primitives created: 1
+12:38:56 | INFO: Extracting primitive: Tooth_44
+12:38:56 | INFO: Primitives created: 1
+12:38:56 | INFO: Extracting primitive: Tooth_45
+12:38:56 | INFO: Primitives created: 1
+12:38:56 | INFO: Extracting primitive: Tooth_46
+12:38:56 | INFO: Primitives created: 1
+12:38:56 | INFO: Extracting primitive: Tooth_47
+12:38:56 | INFO: Primitives created: 1
+12:38:58 | INFO: Extracting primitive: Ethmoid
+12:38:58 | INFO: Primitives created: 1
+12:39:01 | INFO: Extracting primitive: Frontal.001
+12:39:01 | INFO: Primitives created: 1
+12:39:01 | INFO: Extracting primitive: Incus_L
+12:39:01 | INFO: Primitives created: 1
+12:39:02 | INFO: Extracting primitive: Incus_R
+12:39:02 | INFO: Primitives created: 1
+12:39:02 | INFO: Extracting primitive: InfConcha_L
+12:39:02 | INFO: Primitives created: 1
+12:39:02 | INFO: Extracting primitive: InfConcha_R
+12:39:02 | INFO: Primitives created: 1
+12:39:02 | INFO: Extracting primitive: Lacrimal_L
+12:39:02 | INFO: Primitives created: 1
+12:39:02 | INFO: Extracting primitive: Lacrimal_R
+12:39:02 | INFO: Primitives created: 1
+12:39:02 | INFO: Extracting primitive: Malleus_L
+12:39:02 | INFO: Primitives created: 1
+12:39:03 | INFO: Extracting primitive: Malleus_R
+12:39:03 | INFO: Primitives created: 1
+12:39:05 | INFO: Extracting primitive: Maxilla_L.001
+12:39:05 | INFO: Primitives created: 1
+12:39:08 | INFO: Extracting primitive: Maxilla_R.001
+12:39:08 | INFO: Primitives created: 1
+12:39:08 | INFO: Extracting primitive: Nasal_L
+12:39:08 | INFO: Primitives created: 1
+12:39:08 | INFO: Extracting primitive: Nasal_R
+12:39:08 | INFO: Primitives created: 1
+12:39:11 | INFO: Extracting primitive: Occipital.001
+12:39:11 | INFO: Primitives created: 1
+12:39:11 | INFO: Extracting primitive: Palatine_L
+12:39:11 | INFO: Primitives created: 1
+12:39:12 | INFO: Extracting primitive: Palatine_R
+12:39:12 | INFO: Primitives created: 1
+12:39:15 | INFO: Extracting primitive: Parietal_L.001
+12:39:15 | INFO: Primitives created: 1
+12:39:18 | INFO: Extracting primitive: Parietal_R.001
+12:39:18 | INFO: Primitives created: 1
+12:39:20 | INFO: Extracting primitive: Sphenoid.001
+12:39:20 | INFO: Primitives created: 1
+12:39:20 | INFO: Extracting primitive: Stapes_L
+12:39:20 | INFO: Primitives created: 1
+12:39:20 | INFO: Extracting primitive: Stapes_R
+12:39:20 | INFO: Primitives created: 1
+12:39:23 | INFO: Extracting primitive: Temporal_L.001
+12:39:23 | INFO: Primitives created: 1
+12:39:25 | INFO: Extracting primitive: Temporal_R.001
+12:39:25 | INFO: Primitives created: 1
+12:39:25 | INFO: Extracting primitive: Tooth_11
+12:39:25 | INFO: Primitives created: 1
+12:39:26 | INFO: Extracting primitive: Tooth_12
+12:39:26 | INFO: Primitives created: 1
+12:39:26 | INFO: Extracting primitive: Tooth_13
+12:39:26 | INFO: Primitives created: 1
+12:39:26 | INFO: Extracting primitive: Tooth_14
+12:39:26 | INFO: Primitives created: 1
+12:39:26 | INFO: Extracting primitive: Tooth_15
+12:39:26 | INFO: Primitives created: 1
+12:39:26 | INFO: Extracting primitive: Tooth_16
+12:39:26 | INFO: Primitives created: 1
+12:39:26 | INFO: Extracting primitive: Tooth_17
+12:39:26 | INFO: Primitives created: 1
+12:39:26 | INFO: Extracting primitive: Tooth_21
+12:39:26 | INFO: Primitives created: 1
+12:39:26 | INFO: Extracting primitive: Tooth_22
+12:39:26 | INFO: Primitives created: 1
+12:39:26 | INFO: Extracting primitive: Tooth_23
+12:39:26 | INFO: Primitives created: 1
+12:39:26 | INFO: Extracting primitive: Tooth_24
+12:39:26 | INFO: Primitives created: 1
+12:39:26 | INFO: Extracting primitive: Tooth_25
+12:39:26 | INFO: Primitives created: 1
+12:39:26 | INFO: Extracting primitive: Tooth_26
+12:39:26 | INFO: Primitives created: 1
+12:39:26 | INFO: Extracting primitive: Tooth_27
+12:39:26 | INFO: Primitives created: 1
+12:39:27 | INFO: Extracting primitive: Vomer
+12:39:27 | INFO: Primitives created: 1
+12:39:28 | INFO: Extracting primitive: Zygomatic_L
+12:39:28 | INFO: Primitives created: 1
+12:39:28 | INFO: Extracting primitive: Zygomatic_R
+12:39:28 | INFO: Primitives created: 1
+12:39:29 | INFO: Extracting primitive: Hyoid
+12:39:29 | INFO: Primitives created: 1
+12:39:29 | INFO: Finished glTF 2.0 export in 37.201932191848755 s
+
+RESULT {"file": "skull_r0.03_f2000_none.glb", "group": "skull", "ratio": 0.03, "floor": 2000, "comp": "none", "status": "ok", "objects": 57, "tris_orig": 6063180, "tris": 231006, "min_bone_tris": 1998, "mb": 4.2, "export_s": 37.2, "decimate_eval_s": 5.2, "probe_err_mm": {"Frontal": {"mean": 0.019, "p99": 0.066, "max": 0.144, "tris": 12000, "orig": 400000}, "Mandible": {"mean": 0.014, "p99": 0.051, "max": 0.111, "tris": 11998, "orig": 399998}, "Stapes_R": {"mean": 0.002, "p99": 0.005, "max": 0.011, "tris": 2000, "orig": 10352}, "Tooth_11": {"mean": 0.005, "p99": 0.015, "max": 0.027, "tris": 2000, "orig": 20220}}}
+12:39:29 | INFO: Starting glTF 2.0 export
+12:39:31 | INFO: Extracting primitive: Mandible.001
+12:39:31 | INFO: Primitives created: 1
+12:39:31 | INFO: Extracting primitive: Tooth_31
+12:39:31 | INFO: Primitives created: 1
+12:39:31 | INFO: Extracting primitive: Tooth_32
+12:39:31 | INFO: Primitives created: 1
+12:39:31 | INFO: Extracting primitive: Tooth_33
+12:39:31 | INFO: Primitives created: 1
+12:39:31 | INFO: Extracting primitive: Tooth_34
+12:39:31 | INFO: Primitives created: 1
+12:39:31 | INFO: Extracting primitive: Tooth_35
+12:39:31 | INFO: Primitives created: 1
+12:39:31 | INFO: Extracting primitive: Tooth_36
+12:39:32 | INFO: Primitives created: 1
+12:39:32 | INFO: Extracting primitive: Tooth_37
+12:39:32 | INFO: Primitives created: 1
+12:39:32 | INFO: Extracting primitive: Tooth_41
+12:39:32 | INFO: Primitives created: 1
+12:39:32 | INFO: Extracting primitive: Tooth_42
+12:39:32 | INFO: Primitives created: 1
+12:39:32 | INFO: Extracting primitive: Tooth_43
+12:39:32 | INFO: Primitives created: 1
+12:39:32 | INFO: Extracting primitive: Tooth_44
+12:39:32 | INFO: Primitives created: 1
+12:39:32 | INFO: Extracting primitive: Tooth_45
+12:39:32 | INFO: Primitives created: 1
+12:39:32 | INFO: Extracting primitive: Tooth_46
+12:39:32 | INFO: Primitives created: 1
+12:39:32 | INFO: Extracting primitive: Tooth_47
+12:39:32 | INFO: Primitives created: 1
+12:39:34 | INFO: Extracting primitive: Ethmoid
+12:39:34 | INFO: Primitives created: 1
+12:39:36 | INFO: Extracting primitive: Frontal.001
+12:39:36 | INFO: Primitives created: 1
+12:39:36 | INFO: Extracting primitive: Incus_L
+12:39:36 | INFO: Primitives created: 1
+12:39:37 | INFO: Extracting primitive: Incus_R
+12:39:37 | INFO: Primitives created: 1
+12:39:37 | INFO: Extracting primitive: InfConcha_L
+12:39:37 | INFO: Primitives created: 1
+12:39:37 | INFO: Extracting primitive: InfConcha_R
+12:39:37 | INFO: Primitives created: 1
+12:39:37 | INFO: Extracting primitive: Lacrimal_L
+12:39:37 | INFO: Primitives created: 1
+12:39:37 | INFO: Extracting primitive: Lacrimal_R
+12:39:37 | INFO: Primitives created: 1
+12:39:37 | INFO: Extracting primitive: Malleus_L
+12:39:37 | INFO: Primitives created: 1
+12:39:38 | INFO: Extracting primitive: Malleus_R
+12:39:38 | INFO: Primitives created: 1
+12:39:40 | INFO: Extracting primitive: Maxilla_L.001
+12:39:40 | INFO: Primitives created: 1
+12:39:42 | INFO: Extracting primitive: Maxilla_R.001
+12:39:42 | INFO: Primitives created: 1
+12:39:42 | INFO: Extracting primitive: Nasal_L
+12:39:42 | INFO: Primitives created: 1
+12:39:42 | INFO: Extracting primitive: Nasal_R
+12:39:42 | INFO: Primitives created: 1
+12:39:45 | INFO: Extracting primitive: Occipital.001
+12:39:45 | INFO: Primitives created: 1
+12:39:46 | INFO: Extracting primitive: Palatine_L
+12:39:46 | INFO: Primitives created: 1
+12:39:47 | INFO: Extracting primitive: Palatine_R
+12:39:47 | INFO: Primitives created: 1
+12:39:50 | INFO: Extracting primitive: Parietal_L.001
+12:39:50 | INFO: Primitives created: 1
+12:39:53 | INFO: Extracting primitive: Parietal_R.001
+12:39:53 | INFO: Primitives created: 1
+12:39:57 | INFO: Extracting primitive: Sphenoid.001
+12:39:57 | INFO: Primitives created: 1
+12:39:57 | INFO: Extracting primitive: Stapes_L
+12:39:57 | INFO: Primitives created: 1
+12:39:57 | INFO: Extracting primitive: Stapes_R
+12:39:57 | INFO: Primitives created: 1
+12:40:00 | INFO: Extracting primitive: Temporal_L.001
+12:40:00 | INFO: Primitives created: 1
+12:40:03 | INFO: Extracting primitive: Temporal_R.001
+12:40:03 | INFO: Primitives created: 1
+12:40:03 | INFO: Extracting primitive: Tooth_11
+12:40:03 | INFO: Primitives created: 1
+12:40:03 | INFO: Extracting primitive: Tooth_12
+12:40:03 | INFO: Primitives created: 1
+12:40:03 | INFO: Extracting primitive: Tooth_13
+12:40:03 | INFO: Primitives created: 1
+12:40:04 | INFO: Extracting primitive: Tooth_14
+12:40:04 | INFO: Primitives created: 1
+12:40:04 | INFO: Extracting primitive: Tooth_15
+12:40:04 | INFO: Primitives created: 1
+12:40:04 | INFO: Extracting primitive: Tooth_16
+12:40:04 | INFO: Primitives created: 1
+12:40:04 | INFO: Extracting primitive: Tooth_17
+12:40:04 | INFO: Primitives created: 1
+12:40:04 | INFO: Extracting primitive: Tooth_21
+12:40:04 | INFO: Primitives created: 1
+12:40:04 | INFO: Extracting primitive: Tooth_22
+12:40:04 | INFO: Primitives created: 1
+12:40:04 | INFO: Extracting primitive: Tooth_23
+12:40:04 | INFO: Primitives created: 1
+12:40:04 | INFO: Extracting primitive: Tooth_24
+12:40:04 | INFO: Primitives created: 1
+12:40:04 | INFO: Extracting primitive: Tooth_25
+12:40:04 | INFO: Primitives created: 1
+12:40:04 | INFO: Extracting primitive: Tooth_26
+12:40:04 | INFO: Primitives created: 1
+12:40:05 | INFO: Extracting primitive: Tooth_27
+12:40:05 | INFO: Primitives created: 1
+12:40:05 | INFO: Extracting primitive: Vomer
+12:40:05 | INFO: Primitives created: 1
+12:40:06 | INFO: Extracting primitive: Zygomatic_L
+12:40:06 | INFO: Primitives created: 1
+12:40:08 | INFO: Extracting primitive: Zygomatic_R
+12:40:08 | INFO: Primitives created: 1
+12:40:08 | INFO: Extracting primitive: Hyoid
+12:40:08 | INFO: Primitives created: 1
+12:40:08 | INFO: Draco encoder: Encoding mesh Mandible.
+12:40:08 | INFO: Draco encoder: Encoding mesh Tooth_31.
+12:40:08 | INFO: Draco encoder: Encoding mesh Tooth_32.
+12:40:08 | INFO: Draco encoder: Encoding mesh Tooth_33.
+12:40:08 | INFO: Draco encoder: Encoding mesh Tooth_34.
+er | Encoded 155 vertices, 930 indices, raw size: 5580, encoded size: 1301, compression ratio: 4.29
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 155 vertices, 930 indices, raw size: 5580, encoded size: 1300, compression ratio: 4.29
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 5998 vertices, 36000 indices, raw size: 215952, encoded size: 35789, compression ratio: 6.03
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 5998 vertices, 36000 indices, raw size: 215952, encoded size: 35817, compression ratio: 6.03
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 305 vertices, 1818 indices, raw size: 10956, encoded size: 2299, compression ratio: 4.77
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 278 vertices, 1656 indices, raw size: 9984, encoded size: 2116, compression ratio: 4.72
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 326 vertices, 1944 indices, raw size: 11712, encoded size: 2426, compression ratio: 4.83
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 345 vertices, 2058 indices, raw size: 12396, encoded size: 2599, compression ratio: 4.77
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 338 vertices, 2016 indices, raw size: 12144, encoded size: 2547, compression ratio: 4.77
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 500 vertices, 2988 indices, raw size: 17976, encoded size: 3691, compression ratio: 4.87
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 419 vertices, 2502 indices, raw size: 15060, encoded size: 3146, compression ratio: 4.79
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 304 vertices, 1812 indices, raw size: 10920, encoded size: 2281, compression ratio: 4.79
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 282 vertices, 1680 indices, raw size: 10128, encoded size: 2144, compression ratio: 4.72
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 326 vertices, 1944 indices, raw size: 11712, encoded size: 2420, compression ratio: 4.84
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 345 vertices, 2058 indices, raw size: 12396, encoded size: 2590, compression ratio: 4.79
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 338 vertices, 2016 indices, raw size: 12144, encoded size: 2550, compression ratio: 4.76
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 499 vertices, 2982 indices, raw size: 17940, encoded size: 3708, compression ratio: 4.84
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 419 vertices, 2502 indices, raw size: 15060, encoded size: 3144, compression ratio: 4.79
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1387 vertices, 8310 indices, raw size: 49908, encoded size: 9171, compression ratio: 5.44
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 2258 vertices, 13536 indices, raw size: 81264, encoded size: 13766, compression ratio: 5.90
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 2326 vertices, 13944 indices, raw size: 83712, encoded size: 14103, compression ratio: 5.94
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 995 vertices, 5958 indices, raw size: 35796, encoded size: 6683, compression ratio: 5.36
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 6001 vertices, 35994 indices, raw size: 216012, encoded size: 35621, compression ratio: 6.06
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6346, compression ratio: 5.68
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1001 vertices, 5994 indices, raw size: 36012, encoded size: 6384, compression ratio: 5.64
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6278, compression ratio: 5.74
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw siz12:40:08 | INFO: Draco encoder: Encoding mesh Tooth_35.
+12:40:08 | INFO: Draco encoder: Encoding mesh Tooth_36.
+12:40:08 | INFO: Draco encoder: Encoding mesh Tooth_37.
+12:40:08 | INFO: Draco encoder: Encoding mesh Tooth_41.
+12:40:08 | INFO: Draco encoder: Encoding mesh Tooth_42.
+12:40:08 | INFO: Draco encoder: Encoding mesh Tooth_43.
+12:40:08 | INFO: Draco encoder: Encoding mesh Tooth_44.
+12:40:08 | INFO: Draco encoder: Encoding mesh Tooth_45.
+12:40:08 | INFO: Draco encoder: Encoding mesh Tooth_46.
+12:40:08 | INFO: Draco encoder: Encoding mesh Tooth_47.
+12:40:08 | INFO: Draco encoder: Encoding mesh Ethmoid.
+12:40:08 | INFO: Draco encoder: Encoding mesh Frontal.
+12:40:08 | INFO: Draco encoder: Encoding mesh Incus_L.
+12:40:08 | INFO: Draco encoder: Encoding mesh Incus_R.
+12:40:08 | INFO: Draco encoder: Encoding mesh InfConcha_L.
+12:40:08 | INFO: Draco encoder: Encoding mesh InfConcha_R.
+12:40:08 | INFO: Draco encoder: Encoding mesh Lacrimal_L.
+12:40:08 | INFO: Draco encoder: Encoding mesh Lacrimal_R.
+12:40:08 | INFO: Draco encoder: Encoding mesh Malleus_L.
+12:40:08 | INFO: Draco encoder: Encoding mesh Malleus_R.
+12:40:08 | INFO: Draco encoder: Encoding mesh Maxilla_L.
+12:40:08 | INFO: Draco encoder: Encoding mesh Maxilla_R.
+12:40:08 | INFO: Draco encoder: Encoding mesh Nasal_L.
+12:40:08 | INFO: Draco encoder: Encoding mesh Nasal_R.
+12:40:08 | INFO: Draco encoder: Encoding mesh Occipital.
+12:40:08 | INFO: Draco encoder: Encoding mesh Palatine_L.
+e: 36048, encoded size: 6370, compression ratio: 5.66
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6357, compression ratio: 5.67
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1001 vertices, 5994 indices, raw size: 36012, encoded size: 6910, compression ratio: 5.21
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6905, compression ratio: 5.22
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6387, compression ratio: 5.64
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6310, compression ratio: 5.71
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6319, compression ratio: 5.70
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1001 vertices, 5994 indices, raw size: 36012, encoded size: 6402, compression ratio: 5.63
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6384, compression ratio: 5.65
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1001 vertices, 5994 indices, raw size: 36012, encoded size: 6929, compression ratio: 5.20
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6904, compression ratio: 5.22
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 4859 vertices, 29166 indices, raw size: 174948, encoded size: 31243, compression ratio: 5.60
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 6000 vertices, 36000 indices, raw size: 216000, encoded size: 36452, compression ratio: 5.93
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6836, compression ratio: 5.27
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6870, compression ratio: 5.25
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6732, compression ratio: 5.35
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6752, compression ratio: 5.34
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6835, compression ratio: 5.27
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6921, compression ratio: 5.21
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6674, compression ratio: 5.40
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6693, compression ratio: 5.39
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 5990 vertices, 36000 indices, raw size: 215760, encoded size: 36707, compression ratio: 5.88
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 5992 vertices, 36000 indices, raw size: 215808, encoded size: 36656, compression ratio: 5.89
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6456, compression ratio: 5.58
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6567, compression ratio: 5.49
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 5996 vertices, 36000 indices, raw size: 215904, encoded size: 36628, compression ratio: 5.89
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1838 vertices, 11016 indices, raw size: 66144, encoded size: 12:40:08 | INFO: Draco encoder: Encoding mesh Palatine_R.
+12:40:08 | INFO: Draco encoder: Encoding mesh Parietal_L.
+12:40:08 | INFO: Draco encoder: Encoding mesh Parietal_R.
+12:40:08 | INFO: Draco encoder: Encoding mesh Sphenoid.
+12:40:08 | INFO: Draco encoder: Encoding mesh Stapes_L.
+12:40:08 | INFO: Draco encoder: Encoding mesh Stapes_R.
+12:40:08 | INFO: Draco encoder: Encoding mesh Temporal_L.
+12:40:08 | INFO: Draco encoder: Encoding mesh Temporal_R.
+12:40:08 | INFO: Draco encoder: Encoding mesh Tooth_11.
+12:40:08 | INFO: Draco encoder: Encoding mesh Tooth_12.
+12:40:08 | INFO: Draco encoder: Encoding mesh Tooth_13.
+12:40:08 | INFO: Draco encoder: Encoding mesh Tooth_14.
+12:40:08 | INFO: Draco encoder: Encoding mesh Tooth_15.
+12:40:08 | INFO: Draco encoder: Encoding mesh Tooth_16.
+12:40:08 | INFO: Draco encoder: Encoding mesh Tooth_17.
+12:40:08 | INFO: Draco encoder: Encoding mesh Tooth_21.
+12:40:08 | INFO: Draco encoder: Encoding mesh Tooth_22.
+12:40:08 | INFO: Draco encoder: Encoding mesh Tooth_23.
+12:40:08 | INFO: Draco encoder: Encoding mesh Tooth_24.
+12:40:08 | INFO: Draco encoder: Encoding mesh Tooth_25.
+12:40:08 | INFO: Draco encoder: Encoding mesh Tooth_26.
+12:40:08 | INFO: Draco encoder: Encoding mesh Tooth_27.
+12:40:08 | INFO: Draco encoder: Encoding mesh Vomer.
+12:40:08 | INFO: Draco encoder: Encoding mesh Zygomatic_L.
+12:40:08 | INFO: Draco encoder: Encoding mesh Zygomatic_R.
+12:40:08 | INFO: Draco encoder: Encoding mesh Hyoid.
+12301, compression ratio: 5.38
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1853 vertices, 11106 indices, raw size: 66684, encoded size: 12414, compression ratio: 5.37
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 6001 vertices, 35994 indices, raw size: 216012, encoded size: 35867, compression ratio: 6.02
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 6001 vertices, 35994 indices, raw size: 216012, encoded size: 35587, compression ratio: 6.07
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 5982 vertices, 36000 indices, raw size: 215568, encoded size: 36440, compression ratio: 5.92
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1000 vertices, 6000 indices, raw size: 36000, encoded size: 6825, compression ratio: 5.27
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1000 vertices, 6000 indices, raw size: 36000, encoded size: 6820, compression ratio: 5.28
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 5998 vertices, 36000 indices, raw size: 215952, encoded size: 35789, compression ratio: 6.03
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 5998 vertices, 36000 indices, raw size: 215952, encoded size: 35817, compression ratio: 6.03
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6337, compression ratio: 5.69
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6350, compression ratio: 5.68
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1001 vertices, 5994 indices, raw size: 36012, encoded size: 6343, compression ratio: 5.68
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6794, compression ratio: 5.31
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1001 vertices, 5994 indices, raw size: 36012, encoded size: 6547, compression ratio: 5.50
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6923, compression ratio: 5.21
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6878, compression ratio: 5.24
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6319, compression ratio: 5.70
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6334, compression ratio: 5.69
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1001 vertices, 5994 indices, raw size: 36012, encoded size: 6353, compression ratio: 5.67
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6783, compression ratio: 5.31
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6571, compression ratio: 5.49
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6902, compression ratio: 5.22
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6915, compression ratio: 5.21
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1387 vertices, 8310 indices, raw size: 49908, encoded size: 9171, compression ratio: 5.44
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 2258 vertices, 13536 indices, raw size: 81264, encoded size: 13766, compression ratio: 5.90
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 2326 vertices, 13944 indices, raw size: 83712, encoded size: 14103, compression ratio: 5.94
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6727, compression 12:40:08 | INFO: Finished glTF 2.0 export in 39.485076665878296 s
+
+RESULT {"file": "skull_r0.03_f2000_draco.glb", "group": "skull", "ratio": 0.03, "floor": 2000, "comp": "draco", "status": "ok", "objects": 57, "tris_orig": 6063180, "tris": 231006, "min_bone_tris": 1998, "mb": 0.76, "export_s": 39.5, "decimate_eval_s": 5.2, "probe_err_mm": {"Frontal": {"mean": 0.019, "p99": 0.066, "max": 0.144, "tris": 12000, "orig": 400000}, "Mandible": {"mean": 0.014, "p99": 0.051, "max": 0.111, "tris": 11998, "orig": 399998}, "Stapes_R": {"mean": 0.002, "p99": 0.005, "max": 0.011, "tris": 2000, "orig": 10352}, "Tooth_11": {"mean": 0.005, "p99": 0.015, "max": 0.027, "tris": 2000, "orig": 20220}}}
+12:40:08 | INFO: Starting glTF 2.0 export
+12:40:12 | INFO: Extracting primitive: Mandible.001
+12:40:12 | INFO: Primitives created: 1
+12:40:12 | INFO: Extracting primitive: Tooth_31
+12:40:12 | INFO: Primitives created: 1
+12:40:12 | INFO: Extracting primitive: Tooth_32
+12:40:12 | INFO: Primitives created: 1
+12:40:12 | INFO: Extracting primitive: Tooth_33
+12:40:12 | INFO: Primitives created: 1
+12:40:12 | INFO: Extracting primitive: Tooth_34
+12:40:12 | INFO: Primitives created: 1
+12:40:12 | INFO: Extracting primitive: Tooth_35
+12:40:13 | INFO: Primitives created: 1
+12:40:13 | INFO: Extracting primitive: Tooth_36
+12:40:13 | INFO: Primitives created: 1
+12:40:13 | INFO: Extracting primitive: Tooth_37
+12:40:13 | INFO: Primitives created: 1
+12:40:13 | INFO: Extracting primitive: Tooth_41
+12:40:13 | INFO: Primitives created: 1
+12:40:13 | INFO: Extracting primitive: Tooth_42
+12:40:13 | INFO: Primitives created: 1
+12:40:13 | INFO: Extracting primitive: Tooth_43
+12:40:13 | INFO: Primitives created: 1
+12:40:13 | INFO: Extracting primitive: Tooth_44
+12:40:13 | INFO: Primitives created: 1
+12:40:13 | INFO: Extracting primitive: Tooth_45
+12:40:13 | INFO: Primitives created: 1
+12:40:14 | INFO: Extracting primitive: Tooth_46
+12:40:14 | INFO: Primitives created: 1
+12:40:14 | INFO: Extracting primitive: Tooth_47
+12:40:14 | INFO: Primitives created: 1
+12:40:17 | INFO: Extracting primitive: Ethmoid
+12:40:17 | INFO: Primitives created: 1
+12:40:21 | INFO: Extracting primitive: Frontal.001
+12:40:21 | INFO: Primitives created: 1
+12:40:21 | INFO: Extracting primitive: Incus_L
+12:40:21 | INFO: Primitives created: 1
+12:40:22 | INFO: Extracting primitive: Incus_R
+12:40:22 | INFO: Primitives created: 1
+12:40:22 | INFO: Extracting primitive: InfConcha_L
+12:40:22 | INFO: Primitives created: 1
+12:40:22 | INFO: Extracting primitive: InfConcha_R
+12:40:22 | INFO: Primitives created: 1
+12:40:23 | INFO: Extracting primitive: Lacrimal_L
+12:40:23 | INFO: Primitives created: 1
+12:40:23 | INFO: Extracting primitive: Lacrimal_R
+12:40:23 | INFO: Primitives created: 1
+12:40:23 | INFO: Extracting primitive: Malleus_L
+12:40:23 | INFO: Primitives created: 1
+12:40:23 | INFO: Extracting primitive: Malleus_R
+12:40:23 | INFO: Primitives created: 1
+12:40:27 | INFO: Extracting primitive: Maxilla_L.001
+12:40:27 | INFO: Primitives created: 1
+12:40:32 | INFO: Extracting primitive: Maxilla_R.001
+12:40:32 | INFO: Primitives created: 1
+12:40:32 | INFO: Extracting primitive: Nasal_L
+12:40:32 | INFO: Primitives created: 1
+12:40:32 | INFO: Extracting primitive: Nasal_R
+12:40:32 | INFO: Primitives created: 1
+12:40:37 | INFO: Extracting primitive: Occipital.001
+12:40:37 | INFO: Primitives created: 1
+12:40:38 | INFO: Extracting primitive: Palatine_L
+12:40:38 | INFO: Primitives created: 1
+12:40:39 | INFO: Extracting primitive: Palatine_R
+12:40:39 | INFO: Primitives created: 1
+12:40:42 | INFO: Extracting primitive: Parietal_L.001
+12:40:42 | INFO: Primitives created: 1
+12:40:45 | INFO: Extracting primitive: Parietal_R.001
+12:40:45 | INFO: Primitives created: 1
+12:40:49 | INFO: Extracting primitive: Sphenoid.001
+12:40:49 | INFO: Primitives created: 1
+12:40:49 | INFO: Extracting primitive: Stapes_L
+12:40:49 | INFO: Primitives created: 1
+12:40:49 | INFO: Extracting primitive: Stapes_R
+12:40:49 | INFO: Primitives created: 1
+12:40:52 | INFO: Extracting primitive: Temporal_L.001
+12:40:52 | INFO: Primitives created: 1
+12:40:56 | INFO: Extracting primitive: Temporal_R.001
+12:40:56 | INFO: Primitives created: 1
+12:40:56 | INFO: Extracting primitive: Tooth_11
+12:40:56 | INFO: Primitives created: 1
+12:40:56 | INFO: Extracting primitive: Tooth_12
+12:40:56 | INFO: Primitives created: 1
+12:40:56 | INFO: Extracting primitive: Tooth_13
+12:40:56 | INFO: Primitives created: 1
+12:40:56 | INFO: Extracting primitive: Tooth_14
+12:40:56 | INFO: Primitives created: 1
+12:40:56 | INFO: Extracting primitive: Tooth_15
+12:40:56 | INFO: Primitives created: 1
+12:40:56 | INFO: Extracting primitive: Tooth_16
+12:40:56 | INFO: Primitives created: 1
+12:40:57 | INFO: Extracting primitive: Tooth_17
+12:40:57 | INFO: Primitives created: 1
+12:40:57 | INFO: Extracting primitive: Tooth_21
+12:40:57 | INFO: Primitives created: 1
+12:40:57 | INFO: Extracting primitive: Tooth_22
+12:40:57 | INFO: Primitives created: 1
+12:40:57 | INFO: Extracting primitive: Tooth_23
+12:40:57 | INFO: Primitives created: 1
+12:40:57 | INFO: Extracting primitive: Tooth_24
+12:40:57 | INFO: Primitives created: 1
+12:40:57 | INFO: Extracting primitive: Tooth_25
+12:40:57 | INFO: Primitives created: 1
+12:40:57 | INFO: Extracting primitive: Tooth_26
+12:40:57 | INFO: Primitives created: 1
+12:40:57 | INFO: Extracting primitive: Tooth_27
+12:40:57 | INFO: Primitives created: 1
+12:40:58 | INFO: Extracting primitive: Vomer
+12:40:58 | INFO: Primitives created: 1
+12:40:58 | INFO: Extracting primitive: Zygomatic_L
+12:40:58 | INFO: Primitives created: 1
+12:40:59 | INFO: Extracting primitive: Zygomatic_R
+12:40:59 | INFO: Primitives created: 1
+12:40:59 | INFO: Extracting primitive: Hyoid
+12:40:59 | INFO: Primitives created: 1
+12:40:59 | INFO: Finished glTF 2.0 export in 51.1869432926178 s
+
+RESULT {"file": "skull_r0.03_f2000_meshopt.glb", "group": "skull", "ratio": 0.03, "floor": 2000, "comp": "meshopt", "status": "ok", "objects": 57, "tris_orig": 6063180, "tris": 231006, "min_bone_tris": 1998, "mb": 1.83, "export_s": 51.2, "decimate_eval_s": 5.2, "probe_err_mm": {"Frontal": {"mean": 0.019, "p99": 0.066, "max": 0.144, "tris": 12000, "orig": 400000}, "Mandible": {"mean": 0.014, "p99": 0.051, "max": 0.111, "tris": 11998, "orig": 399998}, "Stapes_R": {"mean": 0.002, "p99": 0.005, "max": 0.011, "tris": 2000, "orig": 10352}, "Tooth_11": {"mean": 0.005, "p99": 0.015, "max": 0.027, "tris": 2000, "orig": 20220}}}
+12:40:59 | INFO: Starting glTF 2.0 export
+12:40:59 | INFO: Extracting primitive: Hand_DP1_R
+12:41:00 | INFO: Primitives created: 1
+12:41:00 | INFO: Extracting primitive: Hand_PP1_R
+12:41:00 | INFO: Primitives created: 1
+12:41:00 | INFO: Extracting primitive: Hand_Sesamoid_MC1_a_R
+12:41:00 | INFO: Primitives created: 1
+12:41:00 | INFO: Extracting primitive: Hand_Sesamoid_MC1_b_R
+12:41:00 | INFO: Primitives created: 1
+12:41:00 | INFO: Extracting primitive: Hand_MC1_R
+12:41:00 | INFO: Primitives created: 1
+12:41:00 | INFO: Extracting primitive: Hand_DP2_R
+12:41:00 | INFO: Primitives created: 1
+12:41:00 | INFO: Extracting primitive: Hand_MP2_R
+12:41:00 | INFO: Primitives created: 1
+12:41:00 | INFO: Extracting primitive: Hand_PP2_R
+12:41:00 | INFO: Primitives created: 1
+12:41:00 | INFO: Extracting primitive: Hand_MC2_R
+12:41:00 | INFO: Primitives created: 1
+12:41:00 | INFO: Extracting primitive: Hand_DP3_R
+12:41:00 | INFO: Primitives created: 1
+12:41:00 | INFO: Extracting primitive: Hand_MP3_R
+12:41:00 | INFO: Primitives created: 1
+12:41:00 | INFO: Extracting primitive: Hand_PP3_R
+12:41:00 | INFO: Primitives created: 1
+12:41:00 | INFO: Extracting primitive: Hand_MC3_R
+12:41:00 | INFO: Primitives created: 1
+12:41:00 | INFO: Extracting primitive: Hand_DP4_R
+12:41:00 | INFO: Primitives created: 1
+12:41:00 | INFO: Extracting primitive: Hand_MP4_R
+12:41:00 | INFO: Primitives created: 1
+12:41:00 | INFO: Extracting primitive: Hand_PP4_R
+12:41:00 | INFO: Primitives created: 1
+12:41:00 | INFO: Extracting primitive: Hand_MC4_R
+12:41:00 | INFO: Primitives created: 1
+12:41:00 | INFO: Extracting primitive: Hand_DP5_R
+12:41:00 | INFO: Primitives created: 1
+12:41:00 | INFO: Extracting primitive: Hand_MP5_R
+12:41:00 | INFO: Primitives created: 1
+12:41:00 | INFO: Extracting primitive: Hand_PP5_R
+12:41:00 | INFO: Primitives created: 1
+12:41:00 | INFO: Extracting primitive: Hand_Sesamoid_MC5_a_R
+12:41:00 | INFO: Primitives created: 1
+12:41:00 | INFO: Extracting primitive: Hand_MC5_R
+12:41:00 | INFO: Primitives created: 1
+12:41:00 | INFO: Extracting primitive: Hand_Capitate_R
+12:41:00 | INFO: Primitives created: 1
+12:41:00 | INFO: Extracting primitive: Hand_Hamate_R
+12:41:00 | INFO: Primitives created: 1
+12:41:00 | INFO: Extracting primitive: Hand_Lunate_R
+12:41:00 | INFO: Primitives created: 1
+12:41:00 | INFO: Extracting primitive: Hand_Pisiform_R
+12:41:00 | INFO: Primitives created: 1
+12:41:00 | INFO: Extracting primitive: Hand_Scaphoid_R
+12:41:00 | INFO: Primitives created: 1
+12:41:00 | INFO: Extracting primitive: Hand_Trapezium_R
+12:41:00 | INFO: Primitives created: 1
+12:41:00 | INFO: Extracting primitive: Hand_Trapezoid_R
+12:41:00 | INFO: Primitives created: 1
+12:41:00 | INFO: Extracting primitive: Hand_Triquetrum_R
+12:41:00 | INFO: Primitives created: 1
+12:41:00 | INFO: Finished glTF 2.0 export in 1.0032997131347656 s
+
+RESULT {"file": "hand_r_r1.0_none.glb", "group": "hand_r", "ratio": 1.0, "floor": 0, "comp": "none", "status": "ok", "objects": 30, "tris_orig": 899700, "tris": 899700, "min_bone_tris": 984, "mb": 16.22, "export_s": 1.0, "decimate_eval_s": 0.0, "probe_err_mm": {}}
+12:41:00 | INFO: Starting glTF 2.0 export
+12:41:00 | INFO: Extracting primitive: Hand_DP1_R
+12:41:01 | INFO: Primitives created: 1
+12:41:01 | INFO: Extracting primitive: Hand_PP1_R
+12:41:01 | INFO: Primitives created: 1
+12:41:01 | INFO: Extracting primitive: Hand_Sesamoid_MC1_a_R
+12:41:01 | INFO: Primitives created: 1
+12:41:01 | INFO: Extracting primitive: Hand_Sesamoid_MC1_b_R
+12:41:01 | INFO: Primitives created: 1
+12:41:01 | INFO: Extracting primitive: Hand_MC1_R
+12:41:01 | INFO: Primitives created: 1
+12:41:01 | INFO: Extracting primitive: Hand_DP2_R
+12:41:01 | INFO: Primitives created: 1
+12:41:01 | INFO: Extracting primitive: Hand_MP2_R
+12:41:01 | INFO: Primitives created: 1
+12:41:01 | INFO: Extracting primitive: Hand_PP2_R
+12:41:01 | INFO: Primitives created: 1
+12:41:01 | INFO: Extracting primitive: Hand_MC2_R
+12:41:01 | INFO: Primitives created: 1
+12:41:01 | INFO: Extracting primitive: Hand_DP3_R
+12:41:01 | INFO: Primitives created: 1
+12:41:01 | INFO: Extracting primitive: Hand_MP3_R
+12:41:01 | INFO: Primitives created: 1
+12:41:01 | INFO: Extracting primitive: Hand_PP3_R
+12:41:01 | INFO: Primitives created: 1
+12:41:01 | INFO: Extracting primitive: Hand_MC3_R
+12:41:01 | INFO: Primitives created: 1
+12:41:01 | INFO: Extracting primitive: Hand_DP4_R
+12:41:01 | INFO: Primitives created: 1
+12:41:01 | INFO: Extracting primitive: Hand_MP4_R
+12:41:01 | INFO: Primitives created: 1
+12:41:01 | INFO: Extracting primitive: Hand_PP4_R
+12:41:01 | INFO: Primitives created: 1
+12:41:01 | INFO: Extracting primitive: Hand_MC4_R
+12:41:01 | INFO: Primitives created: 1
+12:41:01 | INFO: Extracting primitive: Hand_DP5_R
+12:41:01 | INFO: Primitives created: 1
+12:41:01 | INFO: Extracting primitive: Hand_MP5_R
+12:41:01 | INFO: Primitives created: 1
+12:41:01 | INFO: Extracting primitive: Hand_PP5_R
+12:41:01 | INFO: Primitives created: 1
+12:41:01 | INFO: Extracting primitive: Hand_Sesamoid_MC5_a_R
+12:41:01 | INFO: Primitives created: 1
+12:41:01 | INFO: Extracting primitive: Hand_MC5_R
+12:41:01 | INFO: Primitives created: 1
+12:41:01 | INFO: Extracting primitive: Hand_Capitate_R
+12:41:01 | INFO: Primitives created: 1
+12:41:01 | INFO: Extracting primitive: Hand_Hamate_R
+12:41:01 | INFO: Primitives created: 1
+12:41:01 | INFO: Extracting primitive: Hand_Lunate_R
+12:41:01 | INFO: Primitives created: 1
+12:41:01 | INFO: Extracting primitive: Hand_Pisiform_R
+12:41:01 | INFO: Primitives created: 1
+12:41:01 | INFO: Extracting primitive: Hand_Scaphoid_R
+12:41:01 | INFO: Primitives created: 1
+12:41:01 | INFO: Extracting primitive: Hand_Trapezium_R
+12:41:01 | INFO: Primitives created: 1
+12:41:01 | INFO: Extracting primitive: Hand_Trapezoid_R
+12:41:01 | INFO: Primitives created: 1
+12:41:01 | INFO: Extracting primitive: Hand_Triquetrum_R
+12:41:01 | INFO: Primitives created: 1
+12:41:01 | INFO: Draco encoder: Encoding mesh Hand_DP1_R.
+12:41:01 | INFO: Draco encoder: Encoding mesh Hand_PP1_R.
+12:41:01 | INFO: Draco encoder: Encoding mesh Hand_Sesamoid_MC1_a_R.
+12:41:01 | INFO: Draco encoder: Encoding mesh Hand_Sesamoid_MC1_b_R.
+12:41:01 | INFO: Draco encoder: Encoding mesh Hand_MC1_R.
+12:41:01 | INFO: Draco encoder: Encoding mesh Hand_DP2_R.
+12:41:01 | INFO: Draco encoder: Encoding mesh Hand_MP2_R.
+12:41:01 | INFO: Draco encoder: Encoding mesh Hand_PP2_R.
+12:41:02 | INFO: Draco encoder: Encoding mesh Hand_MC2_R.
+12:41:02 | INFO: Draco encoder: Encoding mesh Hand_DP3_R.
+12:41:02 | INFO: Draco encoder: Encoding mesh Hand_MP3_R.
+12:41:02 | INFO: Draco encoder: Encoding mesh Hand_PP3_R.
+12:41:02 | INFO: Draco encoder: Encoding mesh Hand_MC3_R.
+12:41:02 | INFO: Draco encoder: Encoding mesh Hand_DP4_R.
+12:41:02 | INFO: Draco encoder: Encoding mesh Hand_MP4_R.
+12:41:02 | INFO: Draco encoder: Encoding mesh Hand_PP4_R.
+12:41:02 | INFO: Draco encoder: Encoding mesh Hand_MC4_R.
+12:41:02 | INFO: Draco encoder: Encoding mesh Hand_DP5_R.
+12:41:02 | INFO: Draco encoder: Encoding mesh Hand_MP5_R.
+12:41:02 | INFO: Draco encoder: Encoding mesh Hand_PP5_R.
+12:41:02 | INFO: Draco encoder: Encoding mesh Hand_Sesamoid_MC5_a_R.
+12:41:02 | INFO: Draco encoder: Encoding mesh Hand_MC5_R.
+12:41:02 | INFO: Draco encoder: Encoding mesh Hand_Capitate_R.
+12:41:02 | INFO: Draco encoder: Encoding mesh Hand_Hamate_R.
+12:41:02 | INFO: Draco encoder: Encoding mesh Hand_Lunate_R.
+12:41:02 | INFO: Draco encoder: Encoding mesh Hand_Pisiform_R.
+ratio: 5.36
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 11452 vertices, 68700 indices, raw size: 412248, encoded size: 53662, compression ratio: 7.68
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 15826 vertices, 94944 indices, raw size: 569712, encoded size: 71750, compression ratio: 7.94
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 838 vertices, 5016 indices, raw size: 30144, encoded size: 5332, compression ratio: 5.65
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 832 vertices, 4980 indices, raw size: 29928, encoded size: 5433, compression ratio: 5.51
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 35388 vertices, 212316 indices, raw size: 1273944, encoded size: 149513, compression ratio: 8.52
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 5138 vertices, 30816 indices, raw size: 184944, encoded size: 26449, compression ratio: 6.99
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 11370 vertices, 68208 indices, raw size: 409296, encoded size: 55476, compression ratio: 7.38
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 21146 vertices, 126864 indices, raw size: 761232, encoded size: 91969, compression ratio: 8.28
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 41180 vertices, 247068 indices, raw size: 1482456, encoded size: 159068, compression ratio: 9.32
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 5724 vertices, 34332 indices, raw size: 206040, encoded size: 29265, compression ratio: 7.04
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 14552 vertices, 87300 indices, raw size: 523848, encoded size: 67290, compression ratio: 7.78
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 24412 vertices, 146460 indices, raw size: 878808, encoded size: 104657, compression ratio: 8.40
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 39750 vertices, 238488 indices, raw size: 1430976, encoded size: 152247, compression ratio: 9.40
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 5464 vertices, 32772 indices, raw size: 196680, encoded size: 27971, compression ratio: 7.03
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 13838 vertices, 83016 indices, raw size: 498144, encoded size: 64332, compression ratio: 7.74
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 21262 vertices, 127560 indices, raw size: 765408, encoded size: 91957, compression ratio: 8.32
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 28898 vertices, 173376 indices, raw size: 1040304, encoded size: 112437, compression ratio: 9.25
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 3784 vertices, 22692 indices, raw size: 136200, encoded size: 20366, compression ratio: 6.69
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 9234 vertices, 55392 indices, raw size: 332400, encoded size: 45371, compression ratio: 7.33
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 15322 vertices, 91920 indices, raw size: 551568, encoded size: 68149, compression ratio: 8.09
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 494 vertices, 2952 indices, raw size: 17760, encoded size: 3559, compression ratio: 4.99
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 29672 vertices, 178020 indices, raw size: 1068168, encoded size: 119389, compression ratio: 8.95
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 17436 vertices, 104604 indices, raw size: 627672, encoded size: 78003, compression ratio: 8.05
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 18452 vertices, 110700 indices, raw size: 664248, encoded size: 79847, compression ratio: 8.32
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 12476 vertices, 74844 indices, raw size: 449112, encoded size: 57902, compression ratio: 7.76
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 3494 vertices, 2012:41:02 | INFO: Draco encoder: Encoding mesh Hand_Scaphoid_R.
+12:41:02 | INFO: Draco encoder: Encoding mesh Hand_Trapezium_R.
+12:41:02 | INFO: Draco encoder: Encoding mesh Hand_Trapezoid_R.
+12:41:02 | INFO: Draco encoder: Encoding mesh Hand_Triquetrum_R.
+12:41:02 | INFO: Finished glTF 2.0 export in 1.4708020687103271 s
+
+RESULT {"file": "hand_r_r1.0_draco.glb", "group": "hand_r", "ratio": 1.0, "floor": 0, "comp": "draco", "status": "ok", "objects": 30, "tris_orig": 899700, "tris": 899700, "min_bone_tris": 984, "mb": 1.99, "export_s": 1.5, "decimate_eval_s": 0.0, "probe_err_mm": {}}
+12:41:02 | INFO: Starting glTF 2.0 export
+12:41:02 | INFO: Extracting primitive: Hand_DP1_R
+12:41:02 | INFO: Primitives created: 1
+12:41:02 | INFO: Extracting primitive: Hand_PP1_R
+12:41:02 | INFO: Primitives created: 1
+12:41:02 | INFO: Extracting primitive: Hand_Sesamoid_MC1_a_R
+12:41:02 | INFO: Primitives created: 1
+12:41:02 | INFO: Extracting primitive: Hand_Sesamoid_MC1_b_R
+12:41:02 | INFO: Primitives created: 1
+12:41:02 | INFO: Extracting primitive: Hand_MC1_R
+12:41:02 | INFO: Primitives created: 1
+12:41:02 | INFO: Extracting primitive: Hand_DP2_R
+12:41:02 | INFO: Primitives created: 1
+12:41:02 | INFO: Extracting primitive: Hand_MP2_R
+12:41:02 | INFO: Primitives created: 1
+12:41:02 | INFO: Extracting primitive: Hand_PP2_R
+12:41:02 | INFO: Primitives created: 1
+12:41:02 | INFO: Extracting primitive: Hand_MC2_R
+12:41:02 | INFO: Primitives created: 1
+12:41:02 | INFO: Extracting primitive: Hand_DP3_R
+12:41:02 | INFO: Primitives created: 1
+12:41:02 | INFO: Extracting primitive: Hand_MP3_R
+12:41:02 | INFO: Primitives created: 1
+12:41:02 | INFO: Extracting primitive: Hand_PP3_R
+12:41:02 | INFO: Primitives created: 1
+12:41:02 | INFO: Extracting primitive: Hand_MC3_R
+12:41:03 | INFO: Primitives created: 1
+12:41:03 | INFO: Extracting primitive: Hand_DP4_R
+12:41:03 | INFO: Primitives created: 1
+12:41:03 | INFO: Extracting primitive: Hand_MP4_R
+12:41:03 | INFO: Primitives created: 1
+12:41:03 | INFO: Extracting primitive: Hand_PP4_R
+12:41:03 | INFO: Primitives created: 1
+12:41:03 | INFO: Extracting primitive: Hand_MC4_R
+12:41:03 | INFO: Primitives created: 1
+12:41:03 | INFO: Extracting primitive: Hand_DP5_R
+12:41:03 | INFO: Primitives created: 1
+12:41:03 | INFO: Extracting primitive: Hand_MP5_R
+12:41:03 | INFO: Primitives created: 1
+12:41:03 | INFO: Extracting primitive: Hand_PP5_R
+12:41:03 | INFO: Primitives created: 1
+12:41:03 | INFO: Extracting primitive: Hand_Sesamoid_MC5_a_R
+12:41:03 | INFO: Primitives created: 1
+12:41:03 | INFO: Extracting primitive: Hand_MC5_R
+12:41:03 | INFO: Primitives created: 1
+12:41:03 | INFO: Extracting primitive: Hand_Capitate_R
+12:41:03 | INFO: Primitives created: 1
+12:41:03 | INFO: Extracting primitive: Hand_Hamate_R
+12:41:03 | INFO: Primitives created: 1
+12:41:03 | INFO: Extracting primitive: Hand_Lunate_R
+12:41:03 | INFO: Primitives created: 1
+12:41:03 | INFO: Extracting primitive: Hand_Pisiform_R
+12:41:03 | INFO: Primitives created: 1
+12:41:03 | INFO: Extracting primitive: Hand_Scaphoid_R
+12:41:03 | INFO: Primitives created: 1
+12:41:03 | INFO: Extracting primitive: Hand_Trapezium_R
+12:41:03 | INFO: Primitives created: 1
+12:41:03 | INFO: Extracting primitive: Hand_Trapezoid_R
+12:41:03 | INFO: Primitives created: 1
+12:41:03 | INFO: Extracting primitive: Hand_Triquetrum_R
+12:41:03 | INFO: Primitives created: 1
+12:41:03 | INFO: Finished glTF 2.0 export in 1.331416130065918 s
+
+RESULT {"file": "hand_r_r1.0_meshopt.glb", "group": "hand_r", "ratio": 1.0, "floor": 0, "comp": "meshopt", "status": "ok", "objects": 30, "tris_orig": 899700, "tris": 899700, "min_bone_tris": 984, "mb": 5.1, "export_s": 1.3, "decimate_eval_s": 0.0, "probe_err_mm": {}}
+12:41:04 | INFO: Starting glTF 2.0 export
+12:41:04 | INFO: Extracting primitive: Hand_DP1_R
+12:41:04 | INFO: Primitives created: 1
+12:41:04 | INFO: Extracting primitive: Hand_PP1_R
+12:41:04 | INFO: Primitives created: 1
+12:41:04 | INFO: Extracting primitive: Hand_Sesamoid_MC1_a_R
+12:41:04 | INFO: Primitives created: 1
+12:41:04 | INFO: Extracting primitive: Hand_Sesamoid_MC1_b_R
+12:41:04 | INFO: Primitives created: 1
+12:41:05 | INFO: Extracting primitive: Hand_MC1_R
+12:41:05 | INFO: Primitives created: 1
+12:41:05 | INFO: Extracting primitive: Hand_DP2_R
+12:41:05 | INFO: Primitives created: 1
+12:41:05 | INFO: Extracting primitive: Hand_MP2_R
+12:41:05 | INFO: Primitives created: 1
+12:41:05 | INFO: Extracting primitive: Hand_PP2_R
+12:41:05 | INFO: Primitives created: 1
+12:41:06 | INFO: Extracting primitive: Hand_MC2_R
+12:41:06 | INFO: Primitives created: 1
+12:41:06 | INFO: Extracting primitive: Hand_DP3_R
+12:41:06 | INFO: Primitives created: 1
+12:41:06 | INFO: Extracting primitive: Hand_MP3_R
+12:41:06 | INFO: Primitives created: 1
+12:41:06 | INFO: Extracting primitive: Hand_PP3_R
+12:41:06 | INFO: Primitives created: 1
+12:41:07 | INFO: Extracting primitive: Hand_MC3_R
+12:41:07 | INFO: Primitives created: 1
+12:41:07 | INFO: Extracting primitive: Hand_DP4_R
+12:41:07 | INFO: Primitives created: 1
+12:41:07 | INFO: Extracting primitive: Hand_MP4_R
+12:41:07 | INFO: Primitives created: 1
+12:41:07 | INFO: Extracting primitive: Hand_PP4_R
+12:41:07 | INFO: Primitives created: 1
+12:41:07 | INFO: Extracting primitive: Hand_MC4_R
+12:41:07 | INFO: Primitives created: 1
+12:41:07 | INFO: Extracting primitive: Hand_DP5_R
+12:41:07 | INFO: Primitives created: 1
+12:41:07 | INFO: Extracting primitive: Hand_MP5_R
+12:41:07 | INFO: Primitives created: 1
+12:41:08 | INFO: Extracting primitive: Hand_PP5_R
+12:41:08 | INFO: Primitives created: 1
+12:41:08 | INFO: Extracting primitive: Hand_Sesamoid_MC5_a_R
+12:41:08 | INFO: Primitives created: 1
+12:41:08 | INFO: Extracting primitive: Hand_MC5_R
+12:41:08 | INFO: Primitives created: 1
+12:41:08 | INFO: Extracting primitive: Hand_Capitate_R
+12:41:08 | INFO: Primitives created: 1
+12:41:08 | INFO: Extracting primitive: Hand_Hamate_R
+12:41:08 | INFO: Primitives created: 1
+12:41:08 | INFO: Extracting primitive: Hand_Lunate_R
+12:41:08 | INFO: Primitives created: 1
+12:41:08 | INFO: Extracting primitive: Hand_Pisiform_R
+12:41:08 | INFO: Primitives created: 1
+12:41:08 | INFO: Extracting primitive: Hand_Scaphoid_R
+12:41:08 | INFO: Primitives created: 1
+12:41:09 | INFO: Extracting primitive: Hand_Trapezium_R
+12:41:09 | INFO: Primitives created: 1
+12:41:09 | INFO: Extracting primitive: Hand_Trapezoid_R
+12:41:09 | INFO: Primitives created: 1
+12:41:09 | INFO: Extracting primitive: Hand_Triquetrum_R
+12:41:09 | INFO: Primitives created: 1
+12:41:09 | INFO: Finished glTF 2.0 export in 4.654213190078735 s
+
+RESULT {"file": "hand_r_r0.1_none.glb", "group": "hand_r", "ratio": 0.1, "floor": 0, "comp": "none", "status": "ok", "objects": 30, "tris_orig": 899700, "tris": 89950, "min_bone_tris": 98, "mb": 1.65, "export_s": 4.7, "decimate_eval_s": 0.8, "probe_err_mm": {"Hand_DP5_R": {"mean": 0.009, "p99": 0.031, "max": 0.048, "tris": 756, "orig": 7564}, "Hand_Lunate_R": {"mean": 0.005, "p99": 0.015, "max": 0.028, "tris": 2494, "orig": 24948}}}
+12:41:09 | INFO: Starting glTF 2.0 export
+12:41:09 | INFO: Extracting primitive: Hand_DP1_R
+12:41:09 | INFO: Primitives created: 1
+12:41:09 | INFO: Extracting primitive: Hand_PP1_R
+12:41:09 | INFO: Primitives created: 1
+12:41:09 | INFO: Extracting primitive: Hand_Sesamoid_MC1_a_R
+12:41:09 | INFO: Primitives created: 1
+12:41:09 | INFO: Extracting primitive: Hand_Sesamoid_MC1_b_R
+12:41:09 | INFO: Primitives created: 1
+12:41:09 | INFO: Extracting primitive: Hand_MC1_R
+12:41:09 | INFO: Primitives created: 1
+12:41:10 | INFO: Extracting primitive: Hand_DP2_R
+12:41:10 | INFO: Primitives created: 1
+12:41:10 | INFO: Extracting primitive: Hand_MP2_R
+12:41:10 | INFO: Primitives created: 1
+12:41:10 | INFO: Extracting primitive: Hand_PP2_R
+12:41:10 | INFO: Primitives created: 1
+12:41:10 | INFO: Extracting primitive: Hand_MC2_R
+12:41:10 | INFO: Primitives created: 1
+12:41:10 | INFO: Extracting primitive: Hand_DP3_R
+12:41:10 | INFO: Primitives created: 1
+12:41:11 | INFO: Extracting primitive: Hand_MP3_R
+12:41:11 | INFO: Primitives created: 1
+12:41:11 | INFO: Extracting primitive: Hand_PP3_R
+12:41:11 | INFO: Primitives created: 1
+12:41:11 | INFO: Extracting primitive: Hand_MC3_R
+12:41:11 | INFO: Primitives created: 1
+12:41:11 | INFO: Extracting primitive: Hand_DP4_R
+12:41:11 | INFO: Primitives created: 1
+12:41:12 | INFO: Extracting primitive: Hand_MP4_R
+12:41:12 | INFO: Primitives created: 1
+12:41:12 | INFO: Extracting primitive: Hand_PP4_R
+12:41:12 | INFO: Primitives created: 1
+12:41:12 | INFO: Extracting primitive: Hand_MC4_R
+12:41:12 | INFO: Primitives created: 1
+12:41:12 | INFO: Extracting primitive: Hand_DP5_R
+12:41:12 | INFO: Primitives created: 1
+12:41:12 | INFO: Extracting primitive: Hand_MP5_R
+12:41:12 | INFO: Primitives created: 1
+12:41:13 | INFO: Extracting primitive: Hand_PP5_R
+12:41:13 | INFO: Primitives created: 1
+12:41:13 | INFO: Extracting primitive: Hand_Sesamoid_MC5_a_R
+12:41:13 | INFO: Primitives created: 1
+12:41:13 | INFO: Extracting primitive: Hand_MC5_R
+12:41:13 | INFO: Primitives created: 1
+12:41:13 | INFO: Extracting primitive: Hand_Capitate_R
+12:41:13 | INFO: Primitives created: 1
+12:41:13 | INFO: Extracting primitive: Hand_Hamate_R
+12:41:13 | INFO: Primitives created: 1
+12:41:14 | INFO: Extracting primitive: Hand_Lunate_R
+12:41:14 | INFO: Primitives created: 1
+12:41:14 | INFO: Extracting primitive: Hand_Pisiform_R
+12:41:14 | INFO: Primitives created: 1
+12:41:14 | INFO: Extracting primitive: Hand_Scaphoid_R
+12:41:14 | INFO: Primitives created: 1
+12:41:14 | INFO: Extracting primitive: Hand_Trapezium_R
+12:41:14 | INFO: Primitives created: 1
+12:41:14 | INFO: Extracting primitive: Hand_Trapezoid_R
+12:41:14 | INFO: Primitives created: 1
+12:41:14 | INFO: Extracting primitive: Hand_Triquetrum_R
+12:41:14 | INFO: Primitives created: 1
+12:41:14 | INFO: Draco encoder: Encoding mesh Hand_DP1_R.
+12:41:14 | INFO: Draco encoder: Encoding mesh Hand_PP1_R.
+12:41:14 | INFO: Draco encoder: Encoding mesh Hand_Sesamoid_MC1_a_R.
+12:41:14 | INFO: Draco encoder: Encoding mesh Hand_Sesamoid_MC1_b_R.
+12:41:14 | INFO: Draco encoder: Encoding mesh Hand_MC1_R.
+12:41:14 | INFO: Draco encoder: Encoding mesh Hand_DP2_R.
+12:41:14 | INFO: Draco encoder: Encoding mesh Hand_MP2_R.
+12:41:14 | INFO: Draco encoder: Encoding mesh Hand_PP2_R.
+12:41:14 | INFO: Draco encoder: Encoding mesh Hand_MC2_R.
+12:41:14 | INFO: Draco encoder: Encoding mesh Hand_DP3_R.
+12:41:14 | INFO: Draco encoder: Encoding mesh Hand_MP3_R.
+12:41:14 | INFO: Draco encoder: Encoding mesh Hand_PP3_R.
+12:41:14 | INFO: Draco encoder: Encoding mesh Hand_MC3_R.
+12:41:14 | INFO: Draco encoder: Encoding mesh Hand_DP4_R.
+12:41:14 | INFO: Draco encoder: Encoding mesh Hand_MP4_R.
+12:41:14 | INFO: Draco encoder: Encoding mesh Hand_PP4_R.
+12:41:14 | INFO: Draco encoder: Encoding mesh Hand_MC4_R.
+12:41:14 | INFO: Draco encoder: Encoding mesh Hand_DP5_R.
+12:41:14 | INFO: Draco encoder: Encoding mesh Hand_MP5_R.
+12:41:14 | INFO: Draco encoder: Encoding mesh Hand_PP5_R.
+12:41:14 | INFO: Draco encoder: Encoding mesh Hand_Sesamoid_MC5_a_R.
+12:41:14 | INFO: Draco encoder: Encoding mesh Hand_MC5_R.
+952 indices, raw size: 125760, encoded size: 18197, compression ratio: 6.91
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 11390 vertices, 68328 indices, raw size: 410016, encoded size: 53748, compression ratio: 7.63
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 14986 vertices, 89904 indices, raw size: 539472, encoded size: 71687, compression ratio: 7.53
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 8174 vertices, 49032 indices, raw size: 294240, encoded size: 40229, compression ratio: 7.31
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 7926 vertices, 47544 indices, raw size: 285312, encoded size: 38934, compression ratio: 7.33
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1147 vertices, 6870 indices, raw size: 41268, encoded size: 7227, compression ratio: 5.71
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1584 vertices, 9492 indices, raw size: 57000, encoded size: 9538, compression ratio: 5.98
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 85 vertices, 498 indices, raw size: 3036, encoded size: 764, compression ratio: 3.97
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 85 vertices, 498 indices, raw size: 3036, encoded size: 765, compression ratio: 3.97
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 3540 vertices, 21228 indices, raw size: 127416, encoded size: 19529, compression ratio: 6.52
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 515 vertices, 3078 indices, raw size: 18516, encoded size: 3679, compression ratio: 5.03
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1138 vertices, 6816 indices, raw size: 40944, encoded size: 7222, compression ratio: 5.67
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 2116 vertices, 12684 indices, raw size: 76152, encoded size: 12227, compression ratio: 6.23
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 4119 vertices, 24702 indices, raw size: 148260, encoded size: 21880, compression ratio: 6.78
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 574 vertices, 3432 indices, raw size: 20640, encoded size: 4017, compression ratio: 5.14
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1457 vertices, 8730 indices, raw size: 52428, encoded size: 8886, compression ratio: 5.90
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 2443 vertices, 14646 indices, raw size: 87924, encoded size: 13898, compression ratio: 6.33
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 3976 vertices, 23844 indices, raw size: 143112, encoded size: 21196, compression ratio: 6.75
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 548 vertices, 3276 indices, raw size: 19704, encoded size: 3861, compression ratio: 5.10
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1385 vertices, 8298 indices, raw size: 49836, encoded size: 8589, compression ratio: 5.80
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 2128 vertices, 12756 indices, raw size: 76584, encoded size: 12238, compression ratio: 6.26
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 2891 vertices, 17334 indices, raw size: 104052, encoded size: 15920, compression ratio: 6.54
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 380 vertices, 2268 indices, raw size: 13656, encoded size: 2795, compression ratio: 4.89
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 925 vertices, 5538 indices, raw size: 33276, encoded size: 6252, compression ratio: 5.32
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1534 vertices, 9192 indices, raw size: 55200, encoded size: 9130, compression ratio: 6.05
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 51 vertices, 294 indices, raw size: 1812, encoded size: 508, compression ratio: 3.57
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 2969 vertices, 17802 indices, raw size: 1012:41:14 | INFO: Draco encoder: Encoding mesh Hand_Capitate_R.
+12:41:14 | INFO: Draco encoder: Encoding mesh Hand_Hamate_R.
+12:41:14 | INFO: Draco encoder: Encoding mesh Hand_Lunate_R.
+12:41:14 | INFO: Draco encoder: Encoding mesh Hand_Pisiform_R.
+12:41:14 | INFO: Draco encoder: Encoding mesh Hand_Scaphoid_R.
+12:41:14 | INFO: Draco encoder: Encoding mesh Hand_Trapezium_R.
+12:41:14 | INFO: Draco encoder: Encoding mesh Hand_Trapezoid_R.
+12:41:14 | INFO: Draco encoder: Encoding mesh Hand_Triquetrum_R.
+12:41:14 | INFO: Finished glTF 2.0 export in 5.251192092895508 s
+
+RESULT {"file": "hand_r_r0.1_draco.glb", "group": "hand_r", "ratio": 0.1, "floor": 0, "comp": "draco", "status": "ok", "objects": 30, "tris_orig": 899700, "tris": 89950, "min_bone_tris": 98, "mb": 0.29, "export_s": 5.3, "decimate_eval_s": 0.8, "probe_err_mm": {"Hand_DP5_R": {"mean": 0.009, "p99": 0.031, "max": 0.048, "tris": 756, "orig": 7564}, "Hand_Lunate_R": {"mean": 0.005, "p99": 0.015, "max": 0.028, "tris": 2494, "orig": 24948}}}
+12:41:14 | INFO: Starting glTF 2.0 export
+12:41:14 | INFO: Extracting primitive: Hand_DP1_R
+12:41:14 | INFO: Primitives created: 1
+12:41:14 | INFO: Extracting primitive: Hand_PP1_R
+12:41:14 | INFO: Primitives created: 1
+12:41:14 | INFO: Extracting primitive: Hand_Sesamoid_MC1_a_R
+12:41:14 | INFO: Primitives created: 1
+12:41:14 | INFO: Extracting primitive: Hand_Sesamoid_MC1_b_R
+12:41:14 | INFO: Primitives created: 1
+12:41:15 | INFO: Extracting primitive: Hand_MC1_R
+12:41:15 | INFO: Primitives created: 1
+12:41:15 | INFO: Extracting primitive: Hand_DP2_R
+12:41:15 | INFO: Primitives created: 1
+12:41:15 | INFO: Extracting primitive: Hand_MP2_R
+12:41:15 | INFO: Primitives created: 1
+12:41:15 | INFO: Extracting primitive: Hand_PP2_R
+12:41:15 | INFO: Primitives created: 1
+12:41:16 | INFO: Extracting primitive: Hand_MC2_R
+12:41:16 | INFO: Primitives created: 1
+12:41:16 | INFO: Extracting primitive: Hand_DP3_R
+12:41:16 | INFO: Primitives created: 1
+12:41:16 | INFO: Extracting primitive: Hand_MP3_R
+12:41:16 | INFO: Primitives created: 1
+12:41:16 | INFO: Extracting primitive: Hand_PP3_R
+12:41:16 | INFO: Primitives created: 1
+12:41:17 | INFO: Extracting primitive: Hand_MC3_R
+12:41:17 | INFO: Primitives created: 1
+12:41:17 | INFO: Extracting primitive: Hand_DP4_R
+12:41:17 | INFO: Primitives created: 1
+12:41:17 | INFO: Extracting primitive: Hand_MP4_R
+12:41:17 | INFO: Primitives created: 1
+12:41:18 | INFO: Extracting primitive: Hand_PP4_R
+12:41:18 | INFO: Primitives created: 1
+12:41:18 | INFO: Extracting primitive: Hand_MC4_R
+12:41:18 | INFO: Primitives created: 1
+12:41:18 | INFO: Extracting primitive: Hand_DP5_R
+12:41:18 | INFO: Primitives created: 1
+12:41:18 | INFO: Extracting primitive: Hand_MP5_R
+12:41:18 | INFO: Primitives created: 1
+12:41:18 | INFO: Extracting primitive: Hand_PP5_R
+12:41:18 | INFO: Primitives created: 1
+12:41:18 | INFO: Extracting primitive: Hand_Sesamoid_MC5_a_R
+12:41:18 | INFO: Primitives created: 1
+12:41:19 | INFO: Extracting primitive: Hand_MC5_R
+12:41:19 | INFO: Primitives created: 1
+12:41:19 | INFO: Extracting primitive: Hand_Capitate_R
+12:41:19 | INFO: Primitives created: 1
+12:41:19 | INFO: Extracting primitive: Hand_Hamate_R
+12:41:19 | INFO: Primitives created: 1
+12:41:19 | INFO: Extracting primitive: Hand_Lunate_R
+12:41:19 | INFO: Primitives created: 1
+12:41:19 | INFO: Extracting primitive: Hand_Pisiform_R
+12:41:19 | INFO: Primitives created: 1
+12:41:19 | INFO: Extracting primitive: Hand_Scaphoid_R
+12:41:19 | INFO: Primitives created: 1
+12:41:19 | INFO: Extracting primitive: Hand_Trapezium_R
+12:41:19 | INFO: Primitives created: 1
+12:41:20 | INFO: Extracting primitive: Hand_Trapezoid_R
+12:41:20 | INFO: Primitives created: 1
+12:41:20 | INFO: Extracting primitive: Hand_Triquetrum_R
+12:41:20 | INFO: Primitives created: 1
+12:41:20 | INFO: Finished glTF 2.0 export in 5.56779408454895 s
+
+RESULT {"file": "hand_r_r0.1_meshopt.glb", "group": "hand_r", "ratio": 0.1, "floor": 0, "comp": "meshopt", "status": "ok", "objects": 30, "tris_orig": 899700, "tris": 89950, "min_bone_tris": 98, "mb": 0.77, "export_s": 5.6, "decimate_eval_s": 0.8, "probe_err_mm": {"Hand_DP5_R": {"mean": 0.009, "p99": 0.031, "max": 0.048, "tris": 756, "orig": 7564}, "Hand_Lunate_R": {"mean": 0.005, "p99": 0.015, "max": 0.028, "tris": 2494, "orig": 24948}}}
+12:41:20 | INFO: Starting glTF 2.0 export
+12:41:21 | INFO: Extracting primitive: Hand_DP1_R
+12:41:21 | INFO: Primitives created: 1
+12:41:21 | INFO: Extracting primitive: Hand_PP1_R
+12:41:21 | INFO: Primitives created: 1
+12:41:21 | INFO: Extracting primitive: Hand_Sesamoid_MC1_a_R
+12:41:21 | INFO: Primitives created: 1
+12:41:21 | INFO: Extracting primitive: Hand_Sesamoid_MC1_b_R
+12:41:21 | INFO: Primitives created: 1
+12:41:21 | INFO: Extracting primitive: Hand_MC1_R
+12:41:21 | INFO: Primitives created: 1
+12:41:21 | INFO: Extracting primitive: Hand_DP2_R
+12:41:21 | INFO: Primitives created: 1
+12:41:22 | INFO: Extracting primitive: Hand_MP2_R
+12:41:22 | INFO: Primitives created: 1
+12:41:22 | INFO: Extracting primitive: Hand_PP2_R
+12:41:22 | INFO: Primitives created: 1
+12:41:22 | INFO: Extracting primitive: Hand_MC2_R
+12:41:22 | INFO: Primitives created: 1
+12:41:23 | INFO: Extracting primitive: Hand_DP3_R
+12:41:23 | INFO: Primitives created: 1
+12:41:23 | INFO: Extracting primitive: Hand_MP3_R
+12:41:23 | INFO: Primitives created: 1
+12:41:23 | INFO: Extracting primitive: Hand_PP3_R
+12:41:23 | INFO: Primitives created: 1
+12:41:24 | INFO: Extracting primitive: Hand_MC3_R
+12:41:24 | INFO: Primitives created: 1
+12:41:24 | INFO: Extracting primitive: Hand_DP4_R
+12:41:24 | INFO: Primitives created: 1
+12:41:24 | INFO: Extracting primitive: Hand_MP4_R
+12:41:24 | INFO: Primitives created: 1
+12:41:24 | INFO: Extracting primitive: Hand_PP4_R
+12:41:24 | INFO: Primitives created: 1
+12:41:24 | INFO: Extracting primitive: Hand_MC4_R
+12:41:24 | INFO: Primitives created: 1
+12:41:24 | INFO: Extracting primitive: Hand_DP5_R
+12:41:24 | INFO: Primitives created: 1
+12:41:25 | INFO: Extracting primitive: Hand_MP5_R
+12:41:25 | INFO: Primitives created: 1
+12:41:25 | INFO: Extracting primitive: Hand_PP5_R
+12:41:25 | INFO: Primitives created: 1
+12:41:25 | INFO: Extracting primitive: Hand_Sesamoid_MC5_a_R
+12:41:25 | INFO: Primitives created: 1
+12:41:25 | INFO: Extracting primitive: Hand_MC5_R
+12:41:25 | INFO: Primitives created: 1
+12:41:25 | INFO: Extracting primitive: Hand_Capitate_R
+12:41:25 | INFO: Primitives created: 1
+12:41:26 | INFO: Extracting primitive: Hand_Hamate_R
+12:41:26 | INFO: Primitives created: 1
+12:41:26 | INFO: Extracting primitive: Hand_Lunate_R
+12:41:26 | INFO: Primitives created: 1
+12:41:26 | INFO: Extracting primitive: Hand_Pisiform_R
+12:41:26 | INFO: Primitives created: 1
+12:41:26 | INFO: Extracting primitive: Hand_Scaphoid_R
+12:41:26 | INFO: Primitives created: 1
+12:41:26 | INFO: Extracting primitive: Hand_Trapezium_R
+12:41:26 | INFO: Primitives created: 1
+12:41:26 | INFO: Extracting primitive: Hand_Trapezoid_R
+12:41:26 | INFO: Primitives created: 1
+12:41:26 | INFO: Extracting primitive: Hand_Triquetrum_R
+12:41:26 | INFO: Primitives created: 1
+12:41:26 | INFO: Finished glTF 2.0 export in 5.69036602973938 s
+
+RESULT {"file": "hand_r_r0.03_none.glb", "group": "hand_r", "ratio": 0.03, "floor": 0, "comp": "none", "status": "ok", "objects": 30, "tris_orig": 899700, "tris": 26962, "min_bone_tris": 28, "mb": 0.51, "export_s": 5.7, "decimate_eval_s": 0.8, "probe_err_mm": {"Hand_DP5_R": {"mean": 0.026, "p99": 0.087, "max": 0.127, "tris": 226, "orig": 7564}, "Hand_Lunate_R": {"mean": 0.017, "p99": 0.049, "max": 0.08, "tris": 748, "orig": 24948}}}
+12:41:26 | INFO: Starting glTF 2.0 export
+12:41:26 | INFO: Extracting primitive: Hand_DP1_R
+12:41:26 | INFO: Primitives created: 1
+12:41:26 | INFO: Extracting primitive: Hand_PP1_R
+12:41:26 | INFO: Primitives created: 1
+12:41:26 | INFO: Extracting primitive: Hand_Sesamoid_MC1_a_R
+12:41:26 | INFO: Primitives created: 1
+12:41:26 | INFO: Extracting primitive: Hand_Sesamoid_MC1_b_R
+12:41:26 | INFO: Primitives created: 1
+12:41:27 | INFO: Extracting primitive: Hand_MC1_R
+12:41:27 | INFO: Primitives created: 1
+12:41:27 | INFO: Extracting primitive: Hand_DP2_R
+12:41:27 | INFO: Primitives created: 1
+12:41:27 | INFO: Extracting primitive: Hand_MP2_R
+12:41:27 | INFO: Primitives created: 1
+12:41:27 | INFO: Extracting primitive: Hand_PP2_R
+12:41:27 | INFO: Primitives created: 1
+12:41:28 | INFO: Extracting primitive: Hand_MC2_R
+12:41:28 | INFO: Primitives created: 1
+12:41:28 | INFO: Extracting primitive: Hand_DP3_R
+12:41:28 | INFO: Primitives created: 1
+12:41:28 | INFO: Extracting primitive: Hand_MP3_R
+12:41:28 | INFO: Primitives created: 1
+12:41:29 | INFO: Extracting primitive: Hand_PP3_R
+12:41:29 | INFO: Primitives created: 1
+12:41:29 | INFO: Extracting primitive: Hand_MC3_R
+12:41:29 | INFO: Primitives created: 1
+12:41:29 | INFO: Extracting primitive: Hand_DP4_R
+12:41:29 | INFO: Primitives created: 1
+12:41:29 | INFO: Extracting primitive: Hand_MP4_R
+12:41:29 | INFO: Primitives created: 1
+12:41:30 | INFO: Extracting primitive: Hand_PP4_R
+12:41:30 | INFO: Primitives created: 1
+12:41:30 | INFO: Extracting primitive: Hand_MC4_R
+12:41:30 | INFO: Primitives created: 1
+12:41:30 | INFO: Extracting primitive: Hand_DP5_R
+12:41:30 | INFO: Primitives created: 1
+12:41:30 | INFO: Extracting primitive: Hand_MP5_R
+12:41:30 | INFO: Primitives created: 1
+12:41:30 | INFO: Extracting primitive: Hand_PP5_R
+12:41:30 | INFO: Primitives created: 1
+12:41:30 | INFO: Extracting primitive: Hand_Sesamoid_MC5_a_R
+12:41:30 | INFO: Primitives created: 1
+12:41:31 | INFO: Extracting primitive: Hand_MC5_R
+12:41:31 | INFO: Primitives created: 1
+12:41:31 | INFO: Extracting primitive: Hand_Capitate_R
+12:41:31 | INFO: Primitives created: 1
+12:41:31 | INFO: Extracting primitive: Hand_Hamate_R
+12:41:31 | INFO: Primitives created: 1
+12:41:31 | INFO: Extracting primitive: Hand_Lunate_R
+12:41:31 | INFO: Primitives created: 1
+12:41:31 | INFO: Extracting primitive: Hand_Pisiform_R
+12:41:31 | INFO: Primitives created: 1
+12:41:31 | INFO: Extracting primitive: Hand_Scaphoid_R
+12:41:31 | INFO: Primitives created: 1
+12:41:31 | INFO: Extracting primitive: Hand_Trapezium_R
+12:41:31 | INFO: Primitives created: 1
+12:41:32 | INFO: Extracting primitive: Hand_Trapezoid_R
+12:41:32 | INFO: Primitives created: 1
+12:41:32 | INFO: Extracting primitive: Hand_Triquetrum_R
+12:41:32 | INFO: Primitives created: 1
+12:41:32 | INFO: Draco encoder: Encoding mesh Hand_DP1_R.
+12:41:32 | INFO: Draco encoder: Encoding mesh Hand_PP1_R.
+12:41:32 | INFO: Draco encoder: Encoding mesh Hand_Sesamoid_MC1_a_R.
+12:41:32 | INFO: Draco encoder: Encoding mesh Hand_Sesamoid_MC1_b_R.
+12:41:32 | INFO: Draco encoder: Encoding mesh Hand_MC1_R.
+12:41:32 | INFO: Draco encoder: Encoding mesh Hand_DP2_R.
+12:41:32 | INFO: Draco encoder: Encoding mesh Hand_MP2_R.
+12:41:32 | INFO: Draco encoder: Encoding mesh Hand_PP2_R.
+12:41:32 | INFO: Draco encoder: Encoding mesh Hand_MC2_R.
+12:41:32 | INFO: Draco encoder: Encoding mesh Hand_DP3_R.
+12:41:32 | INFO: Draco encoder: Encoding mesh Hand_MP3_R.
+12:41:32 | INFO: Draco encoder: Encoding mesh Hand_PP3_R.
+12:41:32 | INFO: Draco encoder: Encoding mesh Hand_MC3_R.
+12:41:32 | INFO: Draco encoder: Encoding mesh Hand_DP4_R.
+12:41:32 | INFO: Draco encoder: Encoding mesh Hand_MP4_R.
+12:41:32 | INFO: Draco encoder: Encoding mesh Hand_PP4_R.
+12:41:32 | INFO: Draco encoder: Encoding mesh Hand_MC4_R.
+12:41:32 | INFO: Draco encoder: Encoding mesh Hand_DP5_R.
+12:41:32 | INFO: Draco encoder: Encoding mesh Hand_MP5_R.
+6860, encoded size: 16328, compression ratio: 6.54
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1745 vertices, 10458 indices, raw size: 62796, encoded size: 10572, compression ratio: 5.94
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1847 vertices, 11070 indices, raw size: 66468, encoded size: 10887, compression ratio: 6.11
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1249 vertices, 7482 indices, raw size: 44940, encoded size: 7708, compression ratio: 5.83
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 351 vertices, 2094 indices, raw size: 12612, encoded size: 2598, compression ratio: 4.85
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1140 vertices, 6828 indices, raw size: 41016, encoded size: 7231, compression ratio: 5.67
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1500 vertices, 8988 indices, raw size: 53976, encoded size: 9214, compression ratio: 5.86
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 819 vertices, 4902 indices, raw size: 29460, encoded size: 5406, compression ratio: 5.45
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 794 vertices, 4752 indices, raw size: 28560, encoded size: 5166, compression ratio: 5.53
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 345 vertices, 2058 indices, raw size: 12396, encoded size: 2568, compression ratio: 4.83
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 476 vertices, 2844 indices, raw size: 17112, encoded size: 3441, compression ratio: 4.97
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 27 vertices, 150 indices, raw size: 948, encoded size: 330, compression ratio: 2.87
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 26 vertices, 144 indices, raw size: 912, encoded size: 323, compression ratio: 2.82
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1063 vertices, 6366 indices, raw size: 38244, encoded size: 6749, compression ratio: 5.67
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 156 vertices, 924 indices, raw size: 5592, encoded size: 1272, compression ratio: 4.40
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 343 vertices, 2046 indices, raw size: 12324, encoded size: 2569, compression ratio: 4.80
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 636 vertices, 3804 indices, raw size: 22872, encoded size: 4399, compression ratio: 5.20
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1237 vertices, 7410 indices, raw size: 44508, encoded size: 7606, compression ratio: 5.85
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 173 vertices, 1026 indices, raw size: 6204, encoded size: 1386, compression ratio: 4.48
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 438 vertices, 2616 indices, raw size: 15744, encoded size: 3183, compression ratio: 4.95
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 734 vertices, 4392 indices, raw size: 26400, encoded size: 4983, compression ratio: 5.30
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1194 vertices, 7152 indices, raw size: 42960, encoded size: 7333, compression ratio: 5.86
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 165 vertices, 978 indices, raw size: 5916, encoded size: 1334, compression ratio: 4.43
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 417 vertices, 2490 indices, raw size: 14988, encoded size: 3063, compression ratio: 4.89
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 639 vertices, 3822 indices, raw size: 22980, encoded size: 4409, compression ratio: 5.21
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 868 vertices, 5196 indices, raw size: 31224, encoded size: 5735, compression ratio: 5.44
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 115 vertices, 678 indices, raw size: 4116, encoded size: 980, compression ratio: 4.20
+DracoEncoder | Preser12:41:32 | INFO: Draco encoder: Encoding mesh Hand_PP5_R.
+12:41:32 | INFO: Draco encoder: Encoding mesh Hand_Sesamoid_MC5_a_R.
+12:41:32 | INFO: Draco encoder: Encoding mesh Hand_MC5_R.
+12:41:32 | INFO: Draco encoder: Encoding mesh Hand_Capitate_R.
+12:41:32 | INFO: Draco encoder: Encoding mesh Hand_Hamate_R.
+12:41:32 | INFO: Draco encoder: Encoding mesh Hand_Lunate_R.
+12:41:32 | INFO: Draco encoder: Encoding mesh Hand_Pisiform_R.
+12:41:32 | INFO: Draco encoder: Encoding mesh Hand_Scaphoid_R.
+12:41:32 | INFO: Draco encoder: Encoding mesh Hand_Trapezium_R.
+12:41:32 | INFO: Draco encoder: Encoding mesh Hand_Trapezoid_R.
+12:41:32 | INFO: Draco encoder: Encoding mesh Hand_Triquetrum_R.
+12:41:32 | INFO: Finished glTF 2.0 export in 5.58790397644043 s
+
+RESULT {"file": "hand_r_r0.03_draco.glb", "group": "hand_r", "ratio": 0.03, "floor": 0, "comp": "draco", "status": "ok", "objects": 30, "tris_orig": 899700, "tris": 26962, "min_bone_tris": 28, "mb": 0.12, "export_s": 5.6, "decimate_eval_s": 0.8, "probe_err_mm": {"Hand_DP5_R": {"mean": 0.026, "p99": 0.087, "max": 0.127, "tris": 226, "orig": 7564}, "Hand_Lunate_R": {"mean": 0.017, "p99": 0.049, "max": 0.08, "tris": 748, "orig": 24948}}}
+12:41:32 | INFO: Starting glTF 2.0 export
+12:41:32 | INFO: Extracting primitive: Hand_DP1_R
+12:41:32 | INFO: Primitives created: 1
+12:41:32 | INFO: Extracting primitive: Hand_PP1_R
+12:41:32 | INFO: Primitives created: 1
+12:41:32 | INFO: Extracting primitive: Hand_Sesamoid_MC1_a_R
+12:41:32 | INFO: Primitives created: 1
+12:41:32 | INFO: Extracting primitive: Hand_Sesamoid_MC1_b_R
+12:41:32 | INFO: Primitives created: 1
+12:41:33 | INFO: Extracting primitive: Hand_MC1_R
+12:41:33 | INFO: Primitives created: 1
+12:41:33 | INFO: Extracting primitive: Hand_DP2_R
+12:41:33 | INFO: Primitives created: 1
+12:41:33 | INFO: Extracting primitive: Hand_MP2_R
+12:41:33 | INFO: Primitives created: 1
+12:41:33 | INFO: Extracting primitive: Hand_PP2_R
+12:41:33 | INFO: Primitives created: 1
+12:41:34 | INFO: Extracting primitive: Hand_MC2_R
+12:41:34 | INFO: Primitives created: 1
+12:41:34 | INFO: Extracting primitive: Hand_DP3_R
+12:41:34 | INFO: Primitives created: 1
+12:41:34 | INFO: Extracting primitive: Hand_MP3_R
+12:41:34 | INFO: Primitives created: 1
+12:41:34 | INFO: Extracting primitive: Hand_PP3_R
+12:41:34 | INFO: Primitives created: 1
+12:41:35 | INFO: Extracting primitive: Hand_MC3_R
+12:41:35 | INFO: Primitives created: 1
+12:41:35 | INFO: Extracting primitive: Hand_DP4_R
+12:41:35 | INFO: Primitives created: 1
+12:41:35 | INFO: Extracting primitive: Hand_MP4_R
+12:41:35 | INFO: Primitives created: 1
+12:41:35 | INFO: Extracting primitive: Hand_PP4_R
+12:41:35 | INFO: Primitives created: 1
+12:41:35 | INFO: Extracting primitive: Hand_MC4_R
+12:41:36 | INFO: Primitives created: 1
+12:41:36 | INFO: Extracting primitive: Hand_DP5_R
+12:41:36 | INFO: Primitives created: 1
+12:41:36 | INFO: Extracting primitive: Hand_MP5_R
+12:41:36 | INFO: Primitives created: 1
+12:41:36 | INFO: Extracting primitive: Hand_PP5_R
+12:41:36 | INFO: Primitives created: 1
+12:41:36 | INFO: Extracting primitive: Hand_Sesamoid_MC5_a_R
+12:41:36 | INFO: Primitives created: 1
+12:41:36 | INFO: Extracting primitive: Hand_MC5_R
+12:41:36 | INFO: Primitives created: 1
+12:41:36 | INFO: Extracting primitive: Hand_Capitate_R
+12:41:36 | INFO: Primitives created: 1
+12:41:37 | INFO: Extracting primitive: Hand_Hamate_R
+12:41:37 | INFO: Primitives created: 1
+12:41:37 | INFO: Extracting primitive: Hand_Lunate_R
+12:41:37 | INFO: Primitives created: 1
+12:41:37 | INFO: Extracting primitive: Hand_Pisiform_R
+12:41:37 | INFO: Primitives created: 1
+12:41:37 | INFO: Extracting primitive: Hand_Scaphoid_R
+12:41:37 | INFO: Primitives created: 1
+12:41:37 | INFO: Extracting primitive: Hand_Trapezium_R
+12:41:37 | INFO: Primitives created: 1
+12:41:37 | INFO: Extracting primitive: Hand_Trapezoid_R
+12:41:37 | INFO: Primitives created: 1
+12:41:37 | INFO: Extracting primitive: Hand_Triquetrum_R
+12:41:37 | INFO: Primitives created: 1
+12:41:37 | INFO: Finished glTF 2.0 export in 5.4267356395721436 s
+
+RESULT {"file": "hand_r_r0.03_meshopt.glb", "group": "hand_r", "ratio": 0.03, "floor": 0, "comp": "meshopt", "status": "ok", "objects": 30, "tris_orig": 899700, "tris": 26962, "min_bone_tris": 28, "mb": 0.27, "export_s": 5.4, "decimate_eval_s": 0.8, "probe_err_mm": {"Hand_DP5_R": {"mean": 0.026, "p99": 0.087, "max": 0.127, "tris": 226, "orig": 7564}, "Hand_Lunate_R": {"mean": 0.017, "p99": 0.049, "max": 0.08, "tris": 748, "orig": 24948}}}
+12:41:38 | INFO: Starting glTF 2.0 export
+12:41:38 | INFO: Extracting primitive: Hand_DP1_R
+12:41:38 | INFO: Primitives created: 1
+12:41:38 | INFO: Extracting primitive: Hand_PP1_R
+12:41:38 | INFO: Primitives created: 1
+12:41:38 | INFO: Extracting primitive: Hand_Sesamoid_MC1_a_R
+12:41:38 | INFO: Primitives created: 1
+12:41:38 | INFO: Extracting primitive: Hand_Sesamoid_MC1_b_R
+12:41:38 | INFO: Primitives created: 1
+12:41:39 | INFO: Extracting primitive: Hand_MC1_R
+12:41:39 | INFO: Primitives created: 1
+12:41:39 | INFO: Extracting primitive: Hand_DP2_R
+12:41:39 | INFO: Primitives created: 1
+12:41:39 | INFO: Extracting primitive: Hand_MP2_R
+12:41:39 | INFO: Primitives created: 1
+12:41:39 | INFO: Extracting primitive: Hand_PP2_R
+12:41:39 | INFO: Primitives created: 1
+12:41:40 | INFO: Extracting primitive: Hand_MC2_R
+12:41:40 | INFO: Primitives created: 1
+12:41:40 | INFO: Extracting primitive: Hand_DP3_R
+12:41:40 | INFO: Primitives created: 1
+12:41:40 | INFO: Extracting primitive: Hand_MP3_R
+12:41:40 | INFO: Primitives created: 1
+12:41:40 | INFO: Extracting primitive: Hand_PP3_R
+12:41:40 | INFO: Primitives created: 1
+12:41:41 | INFO: Extracting primitive: Hand_MC3_R
+12:41:41 | INFO: Primitives created: 1
+12:41:41 | INFO: Extracting primitive: Hand_DP4_R
+12:41:41 | INFO: Primitives created: 1
+12:41:41 | INFO: Extracting primitive: Hand_MP4_R
+12:41:41 | INFO: Primitives created: 1
+12:41:41 | INFO: Extracting primitive: Hand_PP4_R
+12:41:41 | INFO: Primitives created: 1
+12:41:42 | INFO: Extracting primitive: Hand_MC4_R
+12:41:42 | INFO: Primitives created: 1
+12:41:42 | INFO: Extracting primitive: Hand_DP5_R
+12:41:42 | INFO: Primitives created: 1
+12:41:42 | INFO: Extracting primitive: Hand_MP5_R
+12:41:42 | INFO: Primitives created: 1
+12:41:42 | INFO: Extracting primitive: Hand_PP5_R
+12:41:42 | INFO: Primitives created: 1
+12:41:42 | INFO: Extracting primitive: Hand_Sesamoid_MC5_a_R
+12:41:42 | INFO: Primitives created: 1
+12:41:42 | INFO: Extracting primitive: Hand_MC5_R
+12:41:42 | INFO: Primitives created: 1
+12:41:43 | INFO: Extracting primitive: Hand_Capitate_R
+12:41:43 | INFO: Primitives created: 1
+12:41:43 | INFO: Extracting primitive: Hand_Hamate_R
+12:41:43 | INFO: Primitives created: 1
+12:41:43 | INFO: Extracting primitive: Hand_Lunate_R
+12:41:43 | INFO: Primitives created: 1
+12:41:43 | INFO: Extracting primitive: Hand_Pisiform_R
+12:41:43 | INFO: Primitives created: 1
+12:41:43 | INFO: Extracting primitive: Hand_Scaphoid_R
+12:41:43 | INFO: Primitives created: 1
+12:41:43 | INFO: Extracting primitive: Hand_Trapezium_R
+12:41:43 | INFO: Primitives created: 1
+12:41:43 | INFO: Extracting primitive: Hand_Trapezoid_R
+12:41:43 | INFO: Primitives created: 1
+12:41:43 | INFO: Extracting primitive: Hand_Triquetrum_R
+12:41:43 | INFO: Primitives created: 1
+12:41:43 | INFO: Finished glTF 2.0 export in 5.061828136444092 s
+
+RESULT {"file": "hand_r_r0.03_f2000_none.glb", "group": "hand_r", "ratio": 0.03, "floor": 2000, "comp": "none", "status": "ok", "objects": 30, "tris_orig": 899700, "tris": 59286, "min_bone_tris": 984, "mb": 1.1, "export_s": 5.1, "decimate_eval_s": 0.8, "probe_err_mm": {"Hand_DP5_R": {"mean": 0.004, "p99": 0.015, "max": 0.025, "tris": 2000, "orig": 7564}, "Hand_Lunate_R": {"mean": 0.007, "p99": 0.019, "max": 0.032, "tris": 2000, "orig": 24948}}}
+12:41:43 | INFO: Starting glTF 2.0 export
+12:41:43 | INFO: Extracting primitive: Hand_DP1_R
+12:41:43 | INFO: Primitives created: 1
+12:41:43 | INFO: Extracting primitive: Hand_PP1_R
+12:41:43 | INFO: Primitives created: 1
+12:41:43 | INFO: Extracting primitive: Hand_Sesamoid_MC1_a_R
+12:41:43 | INFO: Primitives created: 1
+12:41:43 | INFO: Extracting primitive: Hand_Sesamoid_MC1_b_R
+12:41:43 | INFO: Primitives created: 1
+12:41:44 | INFO: Extracting primitive: Hand_MC1_R
+12:41:44 | INFO: Primitives created: 1
+12:41:44 | INFO: Extracting primitive: Hand_DP2_R
+12:41:44 | INFO: Primitives created: 1
+12:41:44 | INFO: Extracting primitive: Hand_MP2_R
+12:41:44 | INFO: Primitives created: 1
+12:41:44 | INFO: Extracting primitive: Hand_PP2_R
+12:41:44 | INFO: Primitives created: 1
+12:41:44 | INFO: Extracting primitive: Hand_MC2_R
+12:41:44 | INFO: Primitives created: 1
+12:41:44 | INFO: Extracting primitive: Hand_DP3_R
+12:41:44 | INFO: Primitives created: 1
+12:41:45 | INFO: Extracting primitive: Hand_MP3_R
+12:41:45 | INFO: Primitives created: 1
+12:41:45 | INFO: Extracting primitive: Hand_PP3_R
+12:41:45 | INFO: Primitives created: 1
+12:41:45 | INFO: Extracting primitive: Hand_MC3_R
+12:41:45 | INFO: Primitives created: 1
+12:41:45 | INFO: Extracting primitive: Hand_DP4_R
+12:41:45 | INFO: Primitives created: 1
+12:41:45 | INFO: Extracting primitive: Hand_MP4_R
+12:41:45 | INFO: Primitives created: 1
+12:41:45 | INFO: Extracting primitive: Hand_PP4_R
+12:41:45 | INFO: Primitives created: 1
+12:41:46 | INFO: Extracting primitive: Hand_MC4_R
+12:41:46 | INFO: Primitives created: 1
+12:41:46 | INFO: Extracting primitive: Hand_DP5_R
+12:41:46 | INFO: Primitives created: 1
+12:41:46 | INFO: Extracting primitive: Hand_MP5_R
+12:41:46 | INFO: Primitives created: 1
+12:41:46 | INFO: Extracting primitive: Hand_PP5_R
+12:41:46 | INFO: Primitives created: 1
+12:41:46 | INFO: Extracting primitive: Hand_Sesamoid_MC5_a_R
+12:41:46 | INFO: Primitives created: 1
+12:41:46 | INFO: Extracting primitive: Hand_MC5_R
+12:41:46 | INFO: Primitives created: 1
+12:41:46 | INFO: Extracting primitive: Hand_Capitate_R
+12:41:46 | INFO: Primitives created: 1
+12:41:46 | INFO: Extracting primitive: Hand_Hamate_R
+12:41:46 | INFO: Primitives created: 1
+12:41:47 | INFO: Extracting primitive: Hand_Lunate_R
+12:41:47 | INFO: Primitives created: 1
+12:41:47 | INFO: Extracting primitive: Hand_Pisiform_R
+12:41:47 | INFO: Primitives created: 1
+12:41:47 | INFO: Extracting primitive: Hand_Scaphoid_R
+12:41:47 | INFO: Primitives created: 1
+12:41:47 | INFO: Extracting primitive: Hand_Trapezium_R
+12:41:47 | INFO: Primitives created: 1
+12:41:47 | INFO: Extracting primitive: Hand_Trapezoid_R
+12:41:47 | INFO: Primitives created: 1
+12:41:47 | INFO: Extracting primitive: Hand_Triquetrum_R
+12:41:47 | INFO: Primitives created: 1
+12:41:47 | INFO: Draco encoder: Encoding mesh Hand_DP1_R.
+12:41:47 | INFO: Draco encoder: Encoding mesh Hand_PP1_R.
+12:41:47 | INFO: Draco encoder: Encoding mesh Hand_Sesamoid_MC1_a_R.
+12:41:47 | INFO: Draco encoder: Encoding mesh Hand_Sesamoid_MC1_b_R.
+12:41:47 | INFO: Draco encoder: Encoding mesh Hand_MC1_R.
+12:41:47 | INFO: Draco encoder: Encoding mesh Hand_DP2_R.
+12:41:47 | INFO: Draco encoder: Encoding mesh Hand_MP2_R.
+12:41:47 | INFO: Draco encoder: Encoding mesh Hand_PP2_R.
+12:41:47 | INFO: Draco encoder: Encoding mesh Hand_MC2_R.
+12:41:47 | INFO: Draco encoder: Encoding mesh Hand_DP3_R.
+12:41:47 | INFO: Draco encoder: Encoding mesh Hand_MP3_R.
+12:41:47 | INFO: Draco encoder: Encoding mesh Hand_PP3_R.
+12:41:47 | INFO: Draco encoder: Encoding mesh Hand_MC3_R.
+12:41:47 | INFO: Draco encoder: Encoding mesh Hand_DP4_R.
+12:41:47 | INFO: Draco encoder: Encoding mesh Hand_MP4_R.
+ve triangle order: no
+DracoEncoder | Encoded 278 vertices, 1656 indices, raw size: 9984, encoded size: 2127, compression ratio: 4.69
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 461 vertices, 2754 indices, raw size: 16572, encoded size: 3327, compression ratio: 4.98
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 16 vertices, 84 indices, raw size: 552, encoded size: 242, compression ratio: 2.28
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 892 vertices, 5340 indices, raw size: 32088, encoded size: 5915, compression ratio: 5.42
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 525 vertices, 3138 indices, raw size: 18876, encoded size: 3865, compression ratio: 4.88
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 555 vertices, 3318 indices, raw size: 19956, encoded size: 3975, compression ratio: 5.02
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 376 vertices, 2244 indices, raw size: 13512, encoded size: 2820, compression ratio: 4.79
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 106 vertices, 624 indices, raw size: 3792, encoded size: 912, compression ratio: 4.16
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 343 vertices, 2046 indices, raw size: 12324, encoded size: 2559, compression ratio: 4.82
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 451 vertices, 2694 indices, raw size: 16212, encoded size: 3346, compression ratio: 4.85
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 247 vertices, 1470 indices, raw size: 8868, encoded size: 1943, compression ratio: 4.56
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 239 vertices, 1422 indices, raw size: 8580, encoded size: 1873, compression ratio: 4.58
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6451, compression ratio: 5.59
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6470, compression ratio: 5.57
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 838 vertices, 5016 indices, raw size: 30144, encoded size: 5332, compression ratio: 5.65
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 832 vertices, 4980 indices, raw size: 29928, encoded size: 5433, compression ratio: 5.51
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1063 vertices, 6366 indices, raw size: 38244, encoded size: 6749, compression ratio: 5.67
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6385, compression ratio: 5.65
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6559, compression ratio: 5.50
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6318, compression ratio: 5.71
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1237 vertices, 7410 indices, raw size: 44508, encoded size: 7606, compression ratio: 5.85
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6440, compression ratio: 5.60
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6441, compression ratio: 5.60
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6395, compression ratio: 5.64
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1194 vertices, 7152 indices, raw size: 42960, encoded size: 7333, compression ratio: 5.86
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6417, compression ratio: 5.62
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1001 vertices, 5994 i12:41:47 | INFO: Draco encoder: Encoding mesh Hand_PP4_R.
+12:41:47 | INFO: Draco encoder: Encoding mesh Hand_MC4_R.
+12:41:47 | INFO: Draco encoder: Encoding mesh Hand_DP5_R.
+12:41:47 | INFO: Draco encoder: Encoding mesh Hand_MP5_R.
+12:41:47 | INFO: Draco encoder: Encoding mesh Hand_PP5_R.
+12:41:47 | INFO: Draco encoder: Encoding mesh Hand_Sesamoid_MC5_a_R.
+12:41:47 | INFO: Draco encoder: Encoding mesh Hand_MC5_R.
+12:41:47 | INFO: Draco encoder: Encoding mesh Hand_Capitate_R.
+12:41:47 | INFO: Draco encoder: Encoding mesh Hand_Hamate_R.
+12:41:47 | INFO: Draco encoder: Encoding mesh Hand_Lunate_R.
+12:41:47 | INFO: Draco encoder: Encoding mesh Hand_Pisiform_R.
+12:41:47 | INFO: Draco encoder: Encoding mesh Hand_Scaphoid_R.
+12:41:47 | INFO: Draco encoder: Encoding mesh Hand_Trapezium_R.
+12:41:47 | INFO: Draco encoder: Encoding mesh Hand_Trapezoid_R.
+12:41:47 | INFO: Draco encoder: Encoding mesh Hand_Triquetrum_R.
+12:41:47 | INFO: Finished glTF 2.0 export in 3.868438482284546 s
+
+RESULT {"file": "hand_r_r0.03_f2000_draco.glb", "group": "hand_r", "ratio": 0.03, "floor": 2000, "comp": "draco", "status": "ok", "objects": 30, "tris_orig": 899700, "tris": 59286, "min_bone_tris": 984, "mb": 0.22, "export_s": 3.9, "decimate_eval_s": 0.8, "probe_err_mm": {"Hand_DP5_R": {"mean": 0.004, "p99": 0.015, "max": 0.025, "tris": 2000, "orig": 7564}, "Hand_Lunate_R": {"mean": 0.007, "p99": 0.019, "max": 0.032, "tris": 2000, "orig": 24948}}}
+12:41:47 | INFO: Starting glTF 2.0 export
+12:41:47 | INFO: Extracting primitive: Hand_DP1_R
+12:41:47 | INFO: Primitives created: 1
+12:41:47 | INFO: Extracting primitive: Hand_PP1_R
+12:41:47 | INFO: Primitives created: 1
+12:41:47 | INFO: Extracting primitive: Hand_Sesamoid_MC1_a_R
+12:41:47 | INFO: Primitives created: 1
+12:41:47 | INFO: Extracting primitive: Hand_Sesamoid_MC1_b_R
+12:41:47 | INFO: Primitives created: 1
+12:41:48 | INFO: Extracting primitive: Hand_MC1_R
+12:41:48 | INFO: Primitives created: 1
+12:41:48 | INFO: Extracting primitive: Hand_DP2_R
+12:41:48 | INFO: Primitives created: 1
+12:41:48 | INFO: Extracting primitive: Hand_MP2_R
+12:41:48 | INFO: Primitives created: 1
+12:41:48 | INFO: Extracting primitive: Hand_PP2_R
+12:41:48 | INFO: Primitives created: 1
+12:41:48 | INFO: Extracting primitive: Hand_MC2_R
+12:41:48 | INFO: Primitives created: 1
+12:41:48 | INFO: Extracting primitive: Hand_DP3_R
+12:41:48 | INFO: Primitives created: 1
+12:41:48 | INFO: Extracting primitive: Hand_MP3_R
+12:41:48 | INFO: Primitives created: 1
+12:41:49 | INFO: Extracting primitive: Hand_PP3_R
+12:41:49 | INFO: Primitives created: 1
+12:41:49 | INFO: Extracting primitive: Hand_MC3_R
+12:41:49 | INFO: Primitives created: 1
+12:41:49 | INFO: Extracting primitive: Hand_DP4_R
+12:41:49 | INFO: Primitives created: 1
+12:41:49 | INFO: Extracting primitive: Hand_MP4_R
+12:41:49 | INFO: Primitives created: 1
+12:41:49 | INFO: Extracting primitive: Hand_PP4_R
+12:41:49 | INFO: Primitives created: 1
+12:41:50 | INFO: Extracting primitive: Hand_MC4_R
+12:41:50 | INFO: Primitives created: 1
+12:41:50 | INFO: Extracting primitive: Hand_DP5_R
+12:41:50 | INFO: Primitives created: 1
+12:41:50 | INFO: Extracting primitive: Hand_MP5_R
+12:41:50 | INFO: Primitives created: 1
+12:41:50 | INFO: Extracting primitive: Hand_PP5_R
+12:41:50 | INFO: Primitives created: 1
+12:41:50 | INFO: Extracting primitive: Hand_Sesamoid_MC5_a_R
+12:41:50 | INFO: Primitives created: 1
+12:41:50 | INFO: Extracting primitive: Hand_MC5_R
+12:41:50 | INFO: Primitives created: 1
+12:41:51 | INFO: Extracting primitive: Hand_Capitate_R
+12:41:51 | INFO: Primitives created: 1
+12:41:51 | INFO: Extracting primitive: Hand_Hamate_R
+12:41:51 | INFO: Primitives created: 1
+12:41:51 | INFO: Extracting primitive: Hand_Lunate_R
+12:41:51 | INFO: Primitives created: 1
+12:41:51 | INFO: Extracting primitive: Hand_Pisiform_R
+12:41:51 | INFO: Primitives created: 1
+12:41:51 | INFO: Extracting primitive: Hand_Scaphoid_R
+12:41:51 | INFO: Primitives created: 1
+12:41:51 | INFO: Extracting primitive: Hand_Trapezium_R
+12:41:51 | INFO: Primitives created: 1
+12:41:51 | INFO: Extracting primitive: Hand_Trapezoid_R
+12:41:51 | INFO: Primitives created: 1
+12:41:51 | INFO: Extracting primitive: Hand_Triquetrum_R
+12:41:51 | INFO: Primitives created: 1
+12:41:51 | INFO: Finished glTF 2.0 export in 4.274435997009277 s
+
+RESULT {"file": "hand_r_r0.03_f2000_meshopt.glb", "group": "hand_r", "ratio": 0.03, "floor": 2000, "comp": "meshopt", "status": "ok", "objects": 30, "tris_orig": 899700, "tris": 59286, "min_bone_tris": 984, "mb": 0.52, "export_s": 4.3, "decimate_eval_s": 0.8, "probe_err_mm": {"Hand_DP5_R": {"mean": 0.004, "p99": 0.015, "max": 0.025, "tris": 2000, "orig": 7564}, "Hand_Lunate_R": {"mean": 0.007, "p99": 0.019, "max": 0.032, "tris": 2000, "orig": 24948}}}
+12:41:51 | INFO: Starting glTF 2.0 export
+12:41:51 | INFO: Extracting primitive: Hand_Capitate_R
+12:41:51 | INFO: Primitives created: 1
+12:41:52 | INFO: Extracting primitive: Hand_Hamate_R
+12:41:52 | INFO: Primitives created: 1
+12:41:52 | INFO: Extracting primitive: Hand_Lunate_R
+12:41:52 | INFO: Primitives created: 1
+12:41:52 | INFO: Extracting primitive: Hand_Pisiform_R
+12:41:52 | INFO: Primitives created: 1
+12:41:52 | INFO: Extracting primitive: Hand_Scaphoid_R
+12:41:52 | INFO: Primitives created: 1
+12:41:52 | INFO: Extracting primitive: Hand_Trapezium_R
+12:41:52 | INFO: Primitives created: 1
+12:41:52 | INFO: Extracting primitive: Hand_Trapezoid_R
+12:41:52 | INFO: Primitives created: 1
+12:41:52 | INFO: Extracting primitive: Hand_Triquetrum_R
+12:41:52 | INFO: Primitives created: 1
+12:41:53 | INFO: Extracting primitive: Hand_MC1_R
+12:41:53 | INFO: Primitives created: 1
+12:41:53 | INFO: Extracting primitive: Hand_PP1_R
+12:41:53 | INFO: Primitives created: 1
+12:41:53 | INFO: Extracting primitive: Hand_DP1_R
+12:41:53 | INFO: Primitives created: 1
+12:41:53 | INFO: Extracting primitive: Hand_Sesamoid_MC1_a_R
+12:41:53 | INFO: Primitives created: 1
+12:41:53 | INFO: Extracting primitive: Hand_Sesamoid_MC1_b_R
+12:41:53 | INFO: Primitives created: 1
+12:41:53 | INFO: Extracting primitive: Hand_MC2_R
+12:41:53 | INFO: Primitives created: 1
+12:41:54 | INFO: Extracting primitive: Hand_PP2_R
+12:41:54 | INFO: Primitives created: 1
+12:41:54 | INFO: Extracting primitive: Hand_MP2_R
+12:41:54 | INFO: Primitives created: 1
+12:41:54 | INFO: Extracting primitive: Hand_DP2_R
+12:41:54 | INFO: Primitives created: 1
+12:41:54 | INFO: Extracting primitive: Hand_MC3_R
+12:41:54 | INFO: Primitives created: 1
+12:41:55 | INFO: Extracting primitive: Hand_PP3_R
+12:41:55 | INFO: Primitives created: 1
+12:41:55 | INFO: Extracting primitive: Hand_MP3_R
+12:41:55 | INFO: Primitives created: 1
+12:41:55 | INFO: Extracting primitive: Hand_DP3_R
+12:41:55 | INFO: Primitives created: 1
+12:41:55 | INFO: Extracting primitive: Hand_MC4_R
+12:41:55 | INFO: Primitives created: 1
+12:41:56 | INFO: Extracting primitive: Hand_PP4_R
+12:41:56 | INFO: Primitives created: 1
+12:41:56 | INFO: Extracting primitive: Hand_MP4_R
+12:41:56 | INFO: Primitives created: 1
+12:41:56 | INFO: Extracting primitive: Hand_DP4_R
+12:41:56 | INFO: Primitives created: 1
+12:41:56 | INFO: Extracting primitive: Hand_MC5_R
+12:41:56 | INFO: Primitives created: 1
+12:41:56 | INFO: Extracting primitive: Hand_PP5_R
+12:41:56 | INFO: Primitives created: 1
+12:41:56 | INFO: Extracting primitive: Hand_Sesamoid_MC5_a_R
+12:41:56 | INFO: Primitives created: 1
+12:41:56 | INFO: Extracting primitive: Hand_MP5_R
+12:41:56 | INFO: Primitives created: 1
+12:41:56 | INFO: Extracting primitive: Hand_DP5_R
+12:41:56 | INFO: Primitives created: 1
+12:41:56 | INFO: Finished glTF 2.0 export in 5.253168821334839 s
+
+RIGFILE 533708
+ALLDONE
+BlenderMCP addon unregistered
+ndices, raw size: 36012, encoded size: 6715, compression ratio: 5.36
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6609, compression ratio: 5.45
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6278, compression ratio: 5.74
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6408, compression ratio: 5.63
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6529, compression ratio: 5.52
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1001 vertices, 5994 indices, raw size: 36012, encoded size: 6339, compression ratio: 5.68
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 494 vertices, 2952 indices, raw size: 17760, encoded size: 3559, compression ratio: 4.99
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6340, compression ratio: 5.69
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1001 vertices, 5994 indices, raw size: 36012, encoded size: 6555, compression ratio: 5.49
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6424, compression ratio: 5.61
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6366, compression ratio: 5.66
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6114, compression ratio: 5.90
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6466, compression ratio: 5.58
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6509, compression ratio: 5.54
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6354, compression ratio: 5.67
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1002 vertices, 6000 indices, raw size: 36048, encoded size: 6361, compression ratio: 5.67
+
+Blender quit

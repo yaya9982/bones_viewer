@@ -283,7 +283,7 @@ Run them headless on `9_full/human_skeleton_full.blend`. `final.sh` runs them al
   - The skull is mirrored about x = −0.65.
 - **Hand STL units.** The `REF_BP3D` objects in the hand and foot files hold raw STL vertex coordinates in **mm**
   (object scale 0.001). When it is appended without linking, read `v.co` directly.
-- **Heavy file.** It is about 25 M triangles, and some test scripts take 10-20 min. Run them with `run_in_background`.
+- **Heavy file.** It is about 26.9 M triangles (23.0 M unique), and some test scripts take 10-20 min. Run them with `run_in_background`.
 
 ---
 
