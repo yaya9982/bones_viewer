@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Credits and Licences · Bones Viewer</title>
+  <meta name="description" content="Sources, attribution and licences for the Bones Viewer skeleton model and content.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" crossorigin href="./assets/credits-CfOe7OxN.css">
+</head>
+<body>
+<main>
+  <p><a href="./">← Back to the viewer</a></p>
+  <h1>Credits and licences</h1>
+  <p class="lead">The 3D bones are rebuilt from open scientific data. The meshes may be reused under the licences
+    below. You do not need to ask; you must give credit, and the ShareAlike parts must stay ShareAlike.</p>
+
+  <h2>3D meshes</h2>
+  <table>
+    <thead><tr><th scope="col">Parts</th><th scope="col">Source</th><th scope="col">Licence</th><th scope="col">Download</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>Skull (22 bones), hyoid, spine, ribs, sternum, clavicles, scapulae, arms, pelvis, legs, discs, costal cartilages 1–7</td>
+        <td>BodyParts3D 4.0, “part-of” set. © The Database Center for Life Science (DBCLS).
+          <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html">dbarchive.biosciencedbc.jp</a></td>
+        <td><a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a></td>
+        <td rowspan="3"><a href="models/skeleton.glb" download>skeleton.glb</a><br><a href="models/skeleton_lite.glb" download>skeleton_lite.glb</a></td>
+      </tr>
+      <tr>
+        <td>28 teeth</td>
+        <td>BodyParts3D 4.0, “is-a” set. © DBCLS.</td>
+        <td><a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a></td>
+      </tr>
+      <tr>
+        <td>Ear ossicles (malleus, incus, stapes)</td>
+        <td>OpenEar dataset (2018), ear EPSILON. Sieber D, Erfurt P, John S, Ribeiro dos Santos G, Schurzig D, Sørensen MS, Lenarz T.
+          <a href="https://doi.org/10.5281/zenodo.1473724">doi:10.5281/zenodo.1473724</a>; article: Scientific Data 6:180297 (2019),
+          <a href="https://doi.org/10.1038/sdata.2018.297">doi:10.1038/sdata.2018.297</a></td>
+        <td><a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a></td>
+      </tr>
+      <tr>
+        <td>Both hands, both feet, costal cartilages 8–10 (and the hand and foot sesamoids built with them)</td>
+        <td>BodyParts3D surfaces published on Wikimedia Commons as STL files. © DBCLS.</td>
+        <td><a href="https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en" rel="license">CC BY-SA 2.1 JP</a></td>
+        <td><a href="models/skeleton_bysa.glb" download>skeleton_bysa.glb</a><br><a href="models/skeleton_lite_bysa.glb" download>skeleton_lite_bysa.glb</a></td>
+      </tr>
+    </tbody>
+  </table>
+  <p>Required attribution for BodyParts3D: <q>BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International</q>.</p>
+  <p><strong>ShareAlike:</strong> the hand, foot and costal-cartilage 8–10 meshes are adaptations of CC BY-SA 2.1 JP material,
+    so they are distributed in their own files under that licence. If you share them or changes to them, share them under
+    CC BY-SA 2.1 JP or a compatible licence. The other files are CC BY 4.0.</p>
+  <p>The files are not encrypted or locked: download and reuse them under these terms.</p>
+
+  <h3>Changes made to the source meshes</h3>
+  <ul>
+    <li>All parts were resampled as signed-distance fields and split into separate closed bones with 0.2–1.5 mm joint gaps.
+      The body was scaled uniformly by 0.97834; the feet were attached at ×0.962 (fitted to the talus); the ossicles are at true size.</li>
+    <li>Hand and foot bones were rescaled so their lengths match published adult male measurements, and the big toe was turned
+      from the donor's hallux valgus (about 25°) to a normal angle (10°).</li>
+    <li>The hand and foot sesamoid bones are original shapes (ellipsoids sized from published measurements), not scanned surfaces.</li>
+    <li>Right ossicles are mirrored from the left; the left hand is mirrored from the right; the left maxilla is mirrored from the right; the left nasal bone is shifted.</li>
+    <li>Palate halves stretched to the midline and split on the midline plane; vomer and palatine processes trimmed; cheek arches and jaw rami widened;
+      hyoid horns splayed; tooth roots shortened, canine roots tipped, second molars shifted, lower cheek teeth settled into contact.</li>
+    <li>Constructed (not scanned): the infraorbital rim, tooth sockets, the skull canals and foramina, the middle-ear cavity, the inner-ear outline and the jaw-joint fossa.</li>
+    <li>For the web, every bone was simplified and compressed with meshoptimizer. Standard detail: 600–5,000 triangles per bone
+      (860,000 in all), largest measured deviation about 0.3 mm on sampled bones. Phone detail (the default on touch devices):
+      half that, about 430,000 triangles, expected deviation about 0.5 mm.</li>
+  </ul>
+
+  <h3>Known limitations of the model</h3>
+  <p>The source is a 2 mm MRI of one adult man lying on his back. The model is for learning, not for clinical use.</p>
+  <p><strong>Traits of this donor</strong> (kept, not textbook-average): reversed wedging of the L4/5 and L5/S1 discs and wide L3/4 and L5/S1 facet joints;
+    an oblique knee joint line with a steep medial tibial slope; a short medial malleolus; a narrow rib cage and a shoulder girdle in the lying-down posture;
+    a non-weight-bearing foot arch; arms that may be about 5% short for the femur length (not yet verified).</p>
+  <p><strong>Limitations of the reconstruction:</strong> eye sockets about 39 mm tall (well above average); no frontal or sphenoid sinuses;
+    the lacrimal, nasal and palatine bones and the conchae are too thick; the jaw is a little narrow; the canines meet end to end and the upper lateral incisors are wide;
+    no third molars; the eardrum angle is about 45° instead of about 55°; the stapes is slightly too tall; a few small unexplained holes remain in the sphenoid,
+    maxillae and frontal bone; the gap between the wrist and the ulna, where a cartilage disc sits in life, varies with forearm rotation.
+    The skull canals, sockets and ear cavities were built, not scanned.</p>
+
+  <h2>Text and identifiers</h2>
+  <ul>
+    <li>Names, descriptions and notes: written for Bones Viewer, <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>.</li>
+    <li>Identifiers (FMA, TA98, TA2, UBERON) and Wikipedia links: from <a href="https://www.wikidata.org/">Wikidata</a>, CC0, and the BodyParts3D parts lists, CC BY 4.0.</li>
+  </ul>
+
+  <h2>Software</h2>
+  <ul>
+    <li><a href="https://threejs.org/">three.js</a>, MIT licence (<a href="licenses/three.js.txt">licence text</a>), including its GLTFLoader and OrbitControls.</li>
+    <li>The meshopt decoder that unpacks the models in your browser is part of <a href="https://github.com/zeux/meshoptimizer">meshoptimizer</a>,
+      MIT licence (<a href="licenses/meshoptimizer.txt">licence text</a>). meshoptimizer and <a href="https://gltf-transform.dev/">glTF Transform</a> (MIT) were also used to prepare the files.</li>
+    <li>The viewer's own code is MIT-licensed.</li>
+  </ul>
+
+  <h2>Privacy</h2>
+  <p>No accounts, no analytics, no cookies, no third-party requests. Quiz scores and your detail setting are stored only in your browser.
+    The app keeps a copy of itself in your browser so it works offline after the first visit.</p>
+</main>
+</body>
+</html>
