@@ -33,5 +33,9 @@ Task (user, 2026-12-03): implement research/PLAN.md, run tests, Claude makes all
 ## Open (needs the user / their PC)
 - Update the CREDITS text block inside the .blend (patch6.py source) to name the feet as CC BY-SA, like CREDITS.txt now does.
 - Test on a real mid-range phone (only emulated here, software GPU).
-- Hosting: repo is private; GitHub Pages needs a public repo or paid plan, or use Cloudflare Pages.
+- Hosting (2026-12-04): built site pushed to branch `gh-pages` (dist + .nojekyll). Making the repo public and enabling
+  Pages are blocked from the cloud session (settings API refused), so the user does: Settings > General > Change visibility
+  > Public, then Settings > Pages > Deploy from branch `gh-pages` / root. URL: https://yaya9982.github.io/bones_viewer/
+  To redeploy: `npm run build`, copy dist/ (+ .nojekyll) to the gh-pages branch, push.
+  claude.ai artifacts can't host it (.glb not a served type).
 - Optional: rebuild hands/feet from BP3D 4.0 OBJs so only CC8-10 stay BY-SA; add landmarks/ossification/clinical content with sources.
