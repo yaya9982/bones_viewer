@@ -35,4 +35,3 @@ Task (user, 2026-12-03): implement research/PLAN.md, run tests, Claude makes all
 - Test on a real mid-range phone (only emulated here, software GPU).
 - Hosting: repo is private; GitHub Pages needs a public repo or paid plan, or use Cloudflare Pages.
 - Optional: rebuild hands/feet from BP3D 4.0 OBJs so only CC8-10 stay BY-SA; add landmarks/ossification/clinical content with sources.
-- fact-check agents A (anatomy), B (licensing), C (plan+code) launched in background 14:33
