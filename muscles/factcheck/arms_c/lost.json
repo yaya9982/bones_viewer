@@ -1,0 +1,268 @@
+{
+ "Lumbricals": {
+  "n_src": 1378,
+  "lost": 239,
+  "in_bone": 162,
+  "in_other_muscle": 56,
+  "unexplained": 21,
+  "unexplained_max_d": 18.74,
+  "top_other": [
+   [
+    "ExtensorDigitorum",
+    59
+   ],
+   [
+    "OpponensDigitiMinimi",
+    15
+   ],
+   [
+    "FlexorDigitorumProfundus",
+    1
+   ]
+  ]
+ },
+ "TricepsMedialHead": {
+  "n_src": 420,
+  "lost": 59,
+  "in_bone": 59,
+  "in_other_muscle": 0,
+  "unexplained": 0,
+  "unexplained_max_d": 0,
+  "top_other": [
+   [
+    "FlexorCarpiUlnarisUlnarHead",
+    22
+   ],
+   [
+    "TricepsLateralHead",
+    2
+   ],
+   [
+    "TricepsLongHead",
+    1
+   ]
+  ]
+ },
+ "PectoralisMajorSternocostal": {
+  "n_src": 3565,
+  "lost": 1026,
+  "in_bone": 619,
+  "in_other_muscle": 5,
+  "unexplained": 402,
+  "unexplained_max_d": 12.64,
+  "top_other": [
+   [
+    "BicepsLongHead",
+    5
+   ],
+   [
+    "PectoralisMajorClavicular",
+    4
+   ],
+   [
+    "Infraspinatus",
+    2
+   ]
+  ]
+ },
+ "TeresMajor": {
+  "n_src": 545,
+  "lost": 136,
+  "in_bone": 136,
+  "in_other_muscle": 0,
+  "unexplained": 0,
+  "unexplained_max_d": 0,
+  "top_other": [
+   [
+    "Infraspinatus",
+    10
+   ],
+   [
+    "TeresMinor",
+    3
+   ]
+  ]
+ },
+ "PectoralisMinor": {
+  "n_src": 4766,
+  "lost": 1096,
+  "in_bone": 1062,
+  "in_other_muscle": 0,
+  "unexplained": 34,
+  "unexplained_max_d": 9.36,
+  "top_other": []
+ },
+ "PectoralisMajorClavicular": {
+  "n_src": 949,
+  "lost": 273,
+  "in_bone": 268,
+  "in_other_muscle": 5,
+  "unexplained": 0,
+  "unexplained_max_d": 0,
+  "top_other": [
+   [
+    "BicepsLongHead",
+    6
+   ],
+   [
+    "PectoralisMajorSternocostal",
+    3
+   ]
+  ]
+ },
+ "TeresMinor": {
+  "n_src": 255,
+  "lost": 74,
+  "in_bone": 74,
+  "in_other_muscle": 0,
+  "unexplained": 0,
+  "unexplained_max_d": 0,
+  "top_other": [
+   [
+    "TeresMajor",
+    9
+   ]
+  ]
+ },
+ "Subclavius": {
+  "n_src": 830,
+  "lost": 169,
+  "in_bone": 169,
+  "in_other_muscle": 0,
+  "unexplained": 0,
+  "unexplained_max_d": 0,
+  "top_other": []
+ },
+ "FlexorCarpiUlnarisUlnarHead": {
+  "n_src": 743,
+  "lost": 108,
+  "in_bone": 108,
+  "in_other_muscle": 0,
+  "unexplained": 0,
+  "unexplained_max_d": 0,
+  "top_other": [
+   [
+    "TricepsMedialHead",
+    22
+   ],
+   [
+    "TricepsLongHead",
+    13
+   ]
+  ]
+ },
+ "Subscapularis": {
+  "n_src": 990,
+  "lost": 293,
+  "in_bone": 98,
+  "in_other_muscle": 179,
+  "unexplained": 16,
+  "unexplained_max_d": 4.38,
+  "top_other": [
+   [
+    "SerratusAnterior",
+    185
+   ]
+  ]
+ },
+ "FlexorDigitorumSuperficialis": {
+  "n_src": 4780,
+  "lost": 390,
+  "in_bone": 383,
+  "in_other_muscle": 0,
+  "unexplained": 7,
+  "unexplained_max_d": 8.81,
+  "top_other": [
+   [
+    "PalmarisLongus",
+    19
+   ],
+   [
+    "ExtensorDigitorum",
+    1
+   ]
+  ]
+ },
+ "Infraspinatus": {
+  "n_src": 435,
+  "lost": 91,
+  "in_bone": 91,
+  "in_other_muscle": 0,
+  "unexplained": 0,
+  "unexplained_max_d": 0,
+  "top_other": [
+   [
+    "SerratusAnterior",
+    13
+   ],
+   [
+    "TeresMajor",
+    12
+   ]
+  ]
+ },
+ "FlexorDigitorumProfundus": {
+  "n_src": 2425,
+  "lost": 204,
+  "in_bone": 96,
+  "in_other_muscle": 3,
+  "unexplained": 105,
+  "unexplained_max_d": 6.39,
+  "top_other": [
+   [
+    "FlexorDigitorumSuperficialis",
+    12
+   ],
+   [
+    "Brachialis",
+    7
+   ]
+  ]
+ },
+ "FlexorPollicisLongus": {
+  "n_src": 713,
+  "lost": 193,
+  "in_bone": 184,
+  "in_other_muscle": 1,
+  "unexplained": 8,
+  "unexplained_max_d": 2.69,
+  "top_other": [
+   [
+    "FlexorDigitorumSuperficialis",
+    5
+   ]
+  ]
+ },
+ "PalmarInterossei": {
+  "n_src": 533,
+  "lost": 38,
+  "in_bone": 31,
+  "in_other_muscle": 1,
+  "unexplained": 6,
+  "unexplained_max_d": 4.34,
+  "top_other": [
+   [
+    "Lumbricals",
+    4
+   ],
+   [
+    "AdductorPollicisTransverse",
+    2
+   ]
+  ]
+ },
+ "OpponensPollicis": {
+  "n_src": 498,
+  "lost": 65,
+  "in_bone": 65,
+  "in_other_muscle": 0,
+  "unexplained": 0,
+  "unexplained_max_d": 0,
+  "top_other": [
+   [
+    "AbductorPollicisBrevis",
+    14
+   ]
+  ]
+ }
+}

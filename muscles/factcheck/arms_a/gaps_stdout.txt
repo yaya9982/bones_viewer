@@ -1,0 +1,78 @@
+00:03.157  blend            | Read blend: "C:\Users\USER\Desktop\coding\claude_code_project\blender\testing_25_11_2026_10_muscles\human_skeleton_muscles_stage1_arms.blend"
+rest_all: largest pose-bone deviation from rest after zeroing sliders 3.70e-01
+rest_all: forced identity (drivers may still set .slide bones)
+BicepsShortHead_R -> Radius_R 39.74
+BicepsShortHead_L -> Radius_L 40.16
+ExtensorDigitorum_R -> Hand_DP2_R 16.26
+ExtensorDigitorum_R -> Hand_DP3_R 28.85
+ExtensorDigitorum_R -> Hand_DP4_R 20.26
+ExtensorDigitorum_R -> Hand_DP5_R 11.51
+ExtensorDigitorum_L -> Hand_DP2_L 15.92
+ExtensorDigitorum_L -> Hand_DP3_L 28.86
+ExtensorDigitorum_L -> Hand_DP4_L 20.29
+ExtensorDigitorum_L -> Hand_DP5_L 11.6
+RhomboidMajor_R -> T1 0.47
+RhomboidMajor_R -> T2 0.48
+RhomboidMajor_R -> T3 0.48
+RhomboidMajor_R -> T4 0.55
+RhomboidMajor_R -> T5 8.99
+RhomboidMajor_R -> T6 9.56
+RhomboidMajor_L -> T1 0.48
+RhomboidMajor_L -> T2 0.47
+RhomboidMajor_L -> T3 0.49
+RhomboidMajor_L -> T4 0.48
+RhomboidMajor_L -> T5 8.8
+RhomboidMajor_L -> T6 9.63
+RhomboidMinor_R -> C6 0.51
+RhomboidMinor_R -> C7 0.48
+RhomboidMinor_R -> T1 7.42
+RhomboidMinor_R -> T2 15.41
+RhomboidMinor_L -> C6 0.5
+RhomboidMinor_L -> C7 0.48
+RhomboidMinor_L -> T1 7.4
+RhomboidMinor_L -> T2 15.34
+SerratusAnterior_R -> Rib1_R 1.93
+SerratusAnterior_R -> Rib9_R 0.5
+SerratusAnterior_R -> Rib10_R 22.35
+SerratusAnterior_L -> Rib1_L 1.95
+SerratusAnterior_L -> Rib9_L 0.5
+SerratusAnterior_L -> Rib10_L 22.18
+AbductorPollicisBrevis_R -> Hand_PP1_R 6.7
+AbductorPollicisBrevis_R -> Radius_R 0.38
+AbductorPollicisBrevis_L -> Hand_PP1_L 6.57
+AbductorPollicisBrevis_L -> Radius_L 0.38
+FlexorPollicisBrevisSuperficialHead_R -> Hand_PP1_R 3.73
+FlexorPollicisBrevisSuperficialHead_R -> Hand_Trapezium_R 3.27
+FlexorPollicisBrevisSuperficialHead_L -> Hand_PP1_L 3.94
+FlexorPollicisBrevisSuperficialHead_L -> Hand_Trapezium_L 3.28
+FlexorPollicisBrevis_R -> Hand_PP1_R 7.44
+FlexorPollicisBrevis_L -> Hand_PP1_L 7.48
+AdductorPollicisOblique_R -> Hand_PP1_R 4.49
+AdductorPollicisOblique_L -> Hand_PP1_L 4.62
+AdductorPollicisTransverse_R -> Hand_PP1_R 2.14
+AdductorPollicisTransverse_L -> Hand_PP1_L 2.15
+FlexorCarpiRadialis_R -> Hand_MC2_R 1.16
+FlexorCarpiRadialis_R -> Hand_MC3_R 6.96
+FlexorCarpiRadialis_L -> Hand_MC2_L 1.1
+FlexorCarpiRadialis_L -> Hand_MC3_L 7.08
+FlexorCarpiUlnarisUlnarHead_R -> Hand_Pisiform_R 29.6
+FlexorCarpiUlnarisUlnarHead_L -> Hand_Pisiform_L 29.59
+PalmarisLongus_R -> Hand_MC3_R 4.09
+PalmarisLongus_L -> Hand_MC3_L 4.13
+Subscapularis_R -> Scapula_R 0.54
+Subscapularis_L -> Scapula_L 0.5
+PectoralisMinor_R -> Rib2_R 13.22
+PectoralisMinor_L -> Rib2_L 13.22
+LevatorScapulae_R -> C5 3.65
+LevatorScapulae_L -> C5 3.53
+Subscapularis_R frac verts within 2/5/10 mm of scapula [0.045, 0.372, 0.767]
+vert_centroid_z {'C5': 389.5, 'C6': 375.6, 'C7': 361.5, 'T1': 345.7, 'T2': 328.5, 'T3': 307.4, 'T4': 285.9, 'T5': 260.3, 'T6': 233.6}
+DONE
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+scripts disabled for "C:\Users\USER\Desktop\coding\claude_code_project\blender\testing_25_11_2026_10_muscles\human_skeleton_muscles_stage1_arms.blend", skipping 'arm_controls_ui.py'
+scripts disabled for "C:\Users\USER\Desktop\coding\claude_code_project\blender\testing_25_11_2026_10_muscles\human_skeleton_muscles_stage1_arms.blend", skipping 'hand_controls_L.py'
+scripts disabled for "C:\Users\USER\Desktop\coding\claude_code_project\blender\testing_25_11_2026_10_muscles\human_skeleton_muscles_stage1_arms.blend", skipping 'hand_controls_R.py'
+scripts disabled for "C:\Users\USER\Desktop\coding\claude_code_project\blender\testing_25_11_2026_10_muscles\human_skeleton_muscles_stage1_arms.blend", skipping 'head_controls_ui.py'
+scripts disabled for "C:\Users\USER\Desktop\coding\claude_code_project\blender\testing_25_11_2026_10_muscles\human_skeleton_muscles_stage1_arms.blend", skipping 'leg_controls_ui.py'
+
+Blender quit

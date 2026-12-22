@@ -1,0 +1,3936 @@
+{
+ "collide_R": [],
+ "armrig_bones_R": [
+  "Elbow",
+  "Forearm",
+  "RadiusShift",
+  "Shoulder",
+  "Static"
+ ],
+ "handrig_bones_R": [
+  "DP1",
+  "DP1.slide",
+  "DP2",
+  "DP2.slide",
+  "DP3",
+  "DP3.slide",
+  "DP4",
+  "DP4.slide",
+  "DP5",
+  "DP5.slide",
+  "MC1",
+  "MC2",
+  "MC3",
+  "MC4",
+  "MC4.slide",
+  "MC5",
+  "MC5.slide",
+  "MP2",
+  "MP2.slide",
+  "MP3",
+  "MP3.slide",
+  "MP4",
+  "MP4.slide",
+  "MP5",
+  "MP5.slide",
+  "PP1",
+  "PP1.slide",
+  "PP2",
+  "PP2.slide",
+  "PP3",
+  "PP3.slide",
+  "PP4",
+  "PP4.slide",
+  "PP5",
+  "PP5.slide",
+  "SesMC1",
+  "Wrist"
+ ],
+ "handrig_parent_R": [
+  "ArmRig_R",
+  "Forearm"
+ ],
+ "muscles_R": {
+  "M_DeltoidClavicular_R": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_DeltoidAcromial_R": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_DeltoidSpinal_R": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_PectoralisMajorClavicular_R": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_PectoralisMajorSternocostal_R": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_PectoralisMajorAbdominal_R": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_Supraspinatus_R": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_Infraspinatus_R": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_TeresMinor_R": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_TeresMajor_R": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_Subscapularis_R": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_Coracobrachialis_R": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_BicepsLongHead_R": {
+   "armA_min": 0.998,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_BicepsShortHead_R": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_Brachialis_R": {
+   "armA_min": 0.998,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "Shoulder"
+   ]
+  },
+  "M_TricepsLongHead_R": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_TricepsLateralHead_R": {
+   "armA_min": 0.998,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "Shoulder"
+   ]
+  },
+  "M_TricepsMedialHead_R": {
+   "armA_min": 0.998,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_Anconeus_R": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "Shoulder"
+   ]
+  },
+  "M_Brachioradialis_R": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.999,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "Shoulder",
+    "Wrist"
+   ]
+  },
+  "M_ExtensorCarpiRadialisLongus_R": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.995,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "Shoulder",
+    "Wrist"
+   ]
+  },
+  "M_ExtensorCarpiRadialisBrevis_R": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.995,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "Shoulder",
+    "Wrist"
+   ]
+  },
+  "M_ExtensorCarpiUlnaris_R": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.998,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "MC4.slide",
+    "MC5.slide",
+    "Shoulder",
+    "Wrist"
+   ]
+  },
+  "M_ExtensorDigitorum_R": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.983,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "DP1.slide",
+    "DP2.slide",
+    "DP5.slide",
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "MP2.slide",
+    "MP3.slide",
+    "MP4.slide",
+    "MP5.slide",
+    "PP1.slide",
+    "PP2.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Shoulder",
+    "Wrist"
+   ]
+  },
+  "M_ExtensorDigitiMinimi_R": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.997,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "MC4.slide",
+    "MC5.slide",
+    "PP5.slide",
+    "Shoulder",
+    "Wrist"
+   ]
+  },
+  "M_ExtensorIndicis_R": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.99,
+   "handH_max": 0.998,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "DP1.slide",
+    "DP2.slide",
+    "DP4.slide",
+    "DP5.slide",
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "MP2.slide",
+    "MP3.slide",
+    "MP4.slide",
+    "MP5.slide",
+    "PP1.slide",
+    "PP2.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Wrist"
+   ]
+  },
+  "M_ExtensorPollicisBrevis_R": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.995,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "PP1.slide",
+    "Wrist"
+   ]
+  },
+  "M_ExtensorPollicisLongus_R": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.993,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "DP1.slide",
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "PP1.slide",
+    "PP2.slide",
+    "PP5.slide",
+    "Wrist"
+   ]
+  },
+  "M_AbductorPollicisLongus_R": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.997,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "Wrist"
+   ]
+  },
+  "M_Supinator_R": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "Shoulder"
+   ]
+  },
+  "M_PronatorTeresHumeralHead_R": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "Shoulder"
+   ]
+  },
+  "M_PronatorTeresUlnarHead_R": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm"
+   ]
+  },
+  "M_FlexorCarpiRadialis_R": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.995,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "Shoulder",
+    "Wrist"
+   ]
+  },
+  "M_PalmarisLongus_R": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.991,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "PP2.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Shoulder",
+    "Wrist"
+   ]
+  },
+  "M_FlexorCarpiUlnarisHumeralHead_R": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.997,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "Shoulder",
+    "Wrist"
+   ]
+  },
+  "M_FlexorCarpiUlnarisUlnarHead_R": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "Shoulder"
+   ]
+  },
+  "M_FlexorDigitorumSuperficialis_R": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.983,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "DP1.slide",
+    "DP2.slide",
+    "DP5.slide",
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "MP2.slide",
+    "MP3.slide",
+    "MP4.slide",
+    "MP5.slide",
+    "PP1.slide",
+    "PP2.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Shoulder",
+    "Wrist"
+   ]
+  },
+  "M_FlexorDigitorumProfundus_R": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.982,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "DP1.slide",
+    "DP2.slide",
+    "DP3.slide",
+    "DP4.slide",
+    "DP5.slide",
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "MP2.slide",
+    "MP3.slide",
+    "MP4.slide",
+    "MP5.slide",
+    "PP1.slide",
+    "PP2.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Wrist"
+   ]
+  },
+  "M_FlexorPollicisLongus_R": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.995,
+   "handH_max": 0.999,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "DP1.slide",
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC5.slide",
+    "PP1.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Wrist"
+   ]
+  },
+  "M_PronatorQuadratus_R": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 1.0,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "Wrist"
+   ]
+  },
+  "M_AbductorPollicisBrevis_R": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.999,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "PP1.slide",
+    "Wrist"
+   ]
+  },
+  "M_FlexorPollicisBrevisSuperficialHead_R": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 1.0,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Forearm",
+    "MC1",
+    "PP1.slide",
+    "Wrist"
+   ]
+  },
+  "M_FlexorPollicisBrevis_R": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.999,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "PP1.slide",
+    "Wrist"
+   ]
+  },
+  "M_OpponensPollicis_R": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 1.0,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Forearm",
+    "MC1",
+    "MC2",
+    "Wrist"
+   ]
+  },
+  "M_AdductorPollicisOblique_R": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.999,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "PP1.slide",
+    "Wrist"
+   ]
+  },
+  "M_AdductorPollicisTransverse_R": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 1.0,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "PP1.slide",
+    "Wrist"
+   ]
+  },
+  "M_AbductorDigitiMinimi_R": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 1.0,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Forearm",
+    "MC4.slide",
+    "MC5.slide",
+    "PP5.slide",
+    "Wrist"
+   ]
+  },
+  "M_FlexorDigitiMinimiBrevis_R": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.999,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Forearm",
+    "MC4.slide",
+    "MC5.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Wrist"
+   ]
+  },
+  "M_OpponensDigitiMinimi_R": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 1.0,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Forearm",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "Wrist"
+   ]
+  },
+  "M_DorsalInterossei_R": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.998,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "PP1.slide",
+    "PP2.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Wrist"
+   ]
+  },
+  "M_PalmarInterossei_R": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.998,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "PP2.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Wrist"
+   ]
+  },
+  "M_Lumbricals_R": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.996,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "DP1.slide",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "MP2.slide",
+    "MP3.slide",
+    "MP4.slide",
+    "MP5.slide",
+    "PP1.slide",
+    "PP2.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Wrist"
+   ]
+  },
+  "M_PectoralisMinor_R": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [],
+   "groups": [
+    "Static"
+   ]
+  },
+  "M_SerratusAnterior_R": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_R",
+     true
+    ]
+   ],
+   "groups": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_Subclavius_R": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [],
+   "groups": [
+    "Static"
+   ]
+  },
+  "M_LevatorScapulae_R": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [],
+   "groups": [
+    "Static"
+   ]
+  },
+  "M_RhomboidMajor_R": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [],
+   "groups": [
+    "Static"
+   ]
+  },
+  "M_RhomboidMinor_R": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [],
+   "groups": [
+    "Static"
+   ]
+  }
+ },
+ "collide_L": [],
+ "armrig_bones_L": [
+  "Elbow",
+  "Forearm",
+  "RadiusShift",
+  "Shoulder",
+  "Static"
+ ],
+ "handrig_bones_L": [
+  "DP1",
+  "DP1.slide",
+  "DP2",
+  "DP2.slide",
+  "DP3",
+  "DP3.slide",
+  "DP4",
+  "DP4.slide",
+  "DP5",
+  "DP5.slide",
+  "MC1",
+  "MC2",
+  "MC3",
+  "MC4",
+  "MC4.slide",
+  "MC5",
+  "MC5.slide",
+  "MP2",
+  "MP2.slide",
+  "MP3",
+  "MP3.slide",
+  "MP4",
+  "MP4.slide",
+  "MP5",
+  "MP5.slide",
+  "PP1",
+  "PP1.slide",
+  "PP2",
+  "PP2.slide",
+  "PP3",
+  "PP3.slide",
+  "PP4",
+  "PP4.slide",
+  "PP5",
+  "PP5.slide",
+  "SesMC1",
+  "Wrist"
+ ],
+ "handrig_parent_L": [
+  "ArmRig_L",
+  "Forearm"
+ ],
+ "muscles_L": {
+  "M_DeltoidClavicular_L": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_DeltoidAcromial_L": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_DeltoidSpinal_L": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_PectoralisMajorClavicular_L": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_PectoralisMajorSternocostal_L": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_PectoralisMajorAbdominal_L": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_Supraspinatus_L": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_Infraspinatus_L": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_TeresMinor_L": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_TeresMajor_L": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_Subscapularis_L": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_Coracobrachialis_L": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_BicepsLongHead_L": {
+   "armA_min": 0.998,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_BicepsShortHead_L": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_Brachialis_L": {
+   "armA_min": 0.998,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "Shoulder"
+   ]
+  },
+  "M_TricepsLongHead_L": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_TricepsLateralHead_L": {
+   "armA_min": 0.998,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "Shoulder"
+   ]
+  },
+  "M_TricepsMedialHead_L": {
+   "armA_min": 0.998,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_Anconeus_L": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "Shoulder"
+   ]
+  },
+  "M_Brachioradialis_L": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.999,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "Shoulder",
+    "Wrist"
+   ]
+  },
+  "M_ExtensorCarpiRadialisLongus_L": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.995,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "Shoulder",
+    "Wrist"
+   ]
+  },
+  "M_ExtensorCarpiRadialisBrevis_L": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.995,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "Shoulder",
+    "Wrist"
+   ]
+  },
+  "M_ExtensorCarpiUlnaris_L": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.998,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "MC4.slide",
+    "MC5.slide",
+    "Shoulder",
+    "Wrist"
+   ]
+  },
+  "M_ExtensorDigitorum_L": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.983,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "DP1.slide",
+    "DP2.slide",
+    "DP5.slide",
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "MP2.slide",
+    "MP3.slide",
+    "MP4.slide",
+    "MP5.slide",
+    "PP1.slide",
+    "PP2.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Shoulder",
+    "Wrist"
+   ]
+  },
+  "M_ExtensorDigitiMinimi_L": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.997,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "MC4.slide",
+    "MC5.slide",
+    "PP5.slide",
+    "Shoulder",
+    "Wrist"
+   ]
+  },
+  "M_ExtensorIndicis_L": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.989,
+   "handH_max": 0.998,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "DP1.slide",
+    "DP2.slide",
+    "DP4.slide",
+    "DP5.slide",
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "MP2.slide",
+    "MP3.slide",
+    "MP4.slide",
+    "MP5.slide",
+    "PP1.slide",
+    "PP2.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Wrist"
+   ]
+  },
+  "M_ExtensorPollicisBrevis_L": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.996,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "PP1.slide",
+    "Wrist"
+   ]
+  },
+  "M_ExtensorPollicisLongus_L": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.993,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "DP1.slide",
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "PP1.slide",
+    "PP2.slide",
+    "PP5.slide",
+    "Wrist"
+   ]
+  },
+  "M_AbductorPollicisLongus_L": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.997,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "Wrist"
+   ]
+  },
+  "M_Supinator_L": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "Shoulder"
+   ]
+  },
+  "M_PronatorTeresHumeralHead_L": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "Shoulder"
+   ]
+  },
+  "M_PronatorTeresUlnarHead_L": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm"
+   ]
+  },
+  "M_FlexorCarpiRadialis_L": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.995,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "Shoulder",
+    "Wrist"
+   ]
+  },
+  "M_PalmarisLongus_L": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.991,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "PP2.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Shoulder",
+    "Wrist"
+   ]
+  },
+  "M_FlexorCarpiUlnarisHumeralHead_L": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.997,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "Shoulder",
+    "Wrist"
+   ]
+  },
+  "M_FlexorCarpiUlnarisUlnarHead_L": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "Shoulder"
+   ]
+  },
+  "M_FlexorDigitorumSuperficialis_L": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.983,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "DP1.slide",
+    "DP2.slide",
+    "DP5.slide",
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "MP2.slide",
+    "MP3.slide",
+    "MP4.slide",
+    "MP5.slide",
+    "PP1.slide",
+    "PP2.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Shoulder",
+    "Wrist"
+   ]
+  },
+  "M_FlexorDigitorumProfundus_L": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.983,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "DP1.slide",
+    "DP2.slide",
+    "DP3.slide",
+    "DP4.slide",
+    "DP5.slide",
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "MP2.slide",
+    "MP3.slide",
+    "MP4.slide",
+    "MP5.slide",
+    "PP1.slide",
+    "PP2.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Wrist"
+   ]
+  },
+  "M_FlexorPollicisLongus_L": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.995,
+   "handH_max": 0.999,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "DP1.slide",
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC5.slide",
+    "PP1.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Wrist"
+   ]
+  },
+  "M_PronatorQuadratus_L": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 1.0,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Elbow",
+    "Forearm",
+    "Wrist"
+   ]
+  },
+  "M_AbductorPollicisBrevis_L": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.999,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "PP1.slide",
+    "Wrist"
+   ]
+  },
+  "M_FlexorPollicisBrevisSuperficialHead_L": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 1.0,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Forearm",
+    "MC1",
+    "PP1.slide",
+    "Wrist"
+   ]
+  },
+  "M_FlexorPollicisBrevis_L": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.999,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "PP1.slide",
+    "Wrist"
+   ]
+  },
+  "M_OpponensPollicis_L": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 1.0,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Forearm",
+    "MC1",
+    "MC2",
+    "Wrist"
+   ]
+  },
+  "M_AdductorPollicisOblique_L": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.999,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "PP1.slide",
+    "Wrist"
+   ]
+  },
+  "M_AdductorPollicisTransverse_L": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 1.0,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "PP1.slide",
+    "Wrist"
+   ]
+  },
+  "M_AbductorDigitiMinimi_L": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 1.0,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Forearm",
+    "MC4.slide",
+    "MC5.slide",
+    "PP5.slide",
+    "Wrist"
+   ]
+  },
+  "M_FlexorDigitiMinimiBrevis_L": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.999,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Forearm",
+    "MC4.slide",
+    "MC5.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Wrist"
+   ]
+  },
+  "M_OpponensDigitiMinimi_L": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 1.0,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Forearm",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "Wrist"
+   ]
+  },
+  "M_DorsalInterossei_L": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.998,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "PP1.slide",
+    "PP2.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Wrist"
+   ]
+  },
+  "M_PalmarInterossei_L": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.998,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "PP2.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Wrist"
+   ]
+  },
+  "M_Lumbricals_L": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "handH_min": 0.996,
+   "handH_max": 1.0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ],
+    [
+     "ARMATURE",
+     "HandRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "DP1.slide",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "MP2.slide",
+    "MP3.slide",
+    "MP4.slide",
+    "MP5.slide",
+    "PP1.slide",
+    "PP2.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Wrist"
+   ]
+  },
+  "M_PectoralisMinor_L": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [],
+   "groups": [
+    "Static"
+   ]
+  },
+  "M_SerratusAnterior_L": {
+   "armA_min": 0.999,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [
+    [
+     "ARMATURE",
+     "ArmRig_L",
+     true
+    ]
+   ],
+   "groups": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "M_Subclavius_L": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [],
+   "groups": [
+    "Static"
+   ]
+  },
+  "M_LevatorScapulae_L": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [],
+   "groups": [
+    "Static"
+   ]
+  },
+  "M_RhomboidMajor_L": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [],
+   "groups": [
+    "Static"
+   ]
+  },
+  "M_RhomboidMinor_L": {
+   "armA_min": 1.0,
+   "armA_max": 1.0,
+   "zeroA": 0,
+   "mods": [],
+   "groups": [
+    "Static"
+   ]
+  }
+ },
+ "lr_weight_diff": {
+  "AbductorDigitiMinimi": {
+   "mean": 0.042,
+   "p95": 0.093,
+   "groups_R": [
+    "Forearm",
+    "MC4.slide",
+    "MC5.slide",
+    "PP5.slide",
+    "Wrist"
+   ],
+   "groups_L": [
+    "Forearm",
+    "MC4.slide",
+    "MC5.slide",
+    "PP5.slide",
+    "Wrist"
+   ]
+  },
+  "AbductorPollicisBrevis": {
+   "mean": 0.039,
+   "p95": 0.107,
+   "groups_R": [
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "PP1.slide",
+    "Wrist"
+   ],
+   "groups_L": [
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "PP1.slide",
+    "Wrist"
+   ]
+  },
+  "AbductorPollicisLongus": {
+   "mean": 0.027,
+   "p95": 0.104,
+   "groups_R": [
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "Wrist"
+   ],
+   "groups_L": [
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "Wrist"
+   ]
+  },
+  "AdductorPollicisOblique": {
+   "mean": 0.035,
+   "p95": 0.091,
+   "groups_R": [
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "PP1.slide",
+    "Wrist"
+   ],
+   "groups_L": [
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "PP1.slide",
+    "Wrist"
+   ]
+  },
+  "AdductorPollicisTransverse": {
+   "mean": 0.054,
+   "p95": 0.15,
+   "groups_R": [
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "PP1.slide",
+    "Wrist"
+   ],
+   "groups_L": [
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "PP1.slide",
+    "Wrist"
+   ]
+  },
+  "Anconeus": {
+   "mean": 0.028,
+   "p95": 0.108,
+   "groups_R": [
+    "Elbow",
+    "Forearm",
+    "Shoulder"
+   ],
+   "groups_L": [
+    "Elbow",
+    "Forearm",
+    "Shoulder"
+   ]
+  },
+  "BicepsLongHead": {
+   "mean": 0.021,
+   "p95": 0.072,
+   "groups_R": [
+    "Elbow",
+    "Forearm",
+    "Shoulder",
+    "Static"
+   ],
+   "groups_L": [
+    "Elbow",
+    "Forearm",
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "BicepsShortHead": {
+   "mean": 0.02,
+   "p95": 0.049,
+   "groups_R": [
+    "Shoulder",
+    "Static"
+   ],
+   "groups_L": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "Brachialis": {
+   "mean": 0.023,
+   "p95": 0.082,
+   "groups_R": [
+    "Elbow",
+    "Forearm",
+    "Shoulder"
+   ],
+   "groups_L": [
+    "Elbow",
+    "Forearm",
+    "Shoulder"
+   ]
+  },
+  "Brachioradialis": {
+   "mean": 0.041,
+   "p95": 0.141,
+   "groups_R": [
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "Shoulder",
+    "Wrist"
+   ],
+   "groups_L": [
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "Shoulder",
+    "Wrist"
+   ]
+  },
+  "Coracobrachialis": {
+   "mean": 0.029,
+   "p95": 0.086,
+   "groups_R": [
+    "Shoulder",
+    "Static"
+   ],
+   "groups_L": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "DeltoidAcromial": {
+   "mean": 0.081,
+   "p95": 0.278,
+   "groups_R": [
+    "Shoulder",
+    "Static"
+   ],
+   "groups_L": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "DeltoidClavicular": {
+   "mean": 0.043,
+   "p95": 0.149,
+   "groups_R": [
+    "Shoulder",
+    "Static"
+   ],
+   "groups_L": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "DeltoidSpinal": {
+   "mean": 0.041,
+   "p95": 0.117,
+   "groups_R": [
+    "Shoulder",
+    "Static"
+   ],
+   "groups_L": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "DorsalInterossei": {
+   "mean": 0.032,
+   "p95": 0.089,
+   "groups_R": [
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "PP1.slide",
+    "PP2.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Wrist"
+   ],
+   "groups_L": [
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "PP1.slide",
+    "PP2.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Wrist"
+   ]
+  },
+  "ExtensorCarpiRadialisBrevis": {
+   "mean": 0.026,
+   "p95": 0.072,
+   "groups_R": [
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "Shoulder",
+    "Wrist"
+   ],
+   "groups_L": [
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "Shoulder",
+    "Wrist"
+   ]
+  },
+  "ExtensorCarpiRadialisLongus": {
+   "mean": 0.023,
+   "p95": 0.067,
+   "groups_R": [
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "Shoulder",
+    "Wrist"
+   ],
+   "groups_L": [
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "Shoulder",
+    "Wrist"
+   ]
+  },
+  "ExtensorCarpiUlnaris": {
+   "mean": 0.018,
+   "p95": 0.06,
+   "groups_R": [
+    "Elbow",
+    "Forearm",
+    "MC4.slide",
+    "MC5.slide",
+    "Shoulder",
+    "Wrist"
+   ],
+   "groups_L": [
+    "Elbow",
+    "Forearm",
+    "MC4.slide",
+    "MC5.slide",
+    "Shoulder",
+    "Wrist"
+   ]
+  },
+  "ExtensorDigitiMinimi": {
+   "mean": 0.021,
+   "p95": 0.061,
+   "groups_R": [
+    "Elbow",
+    "Forearm",
+    "MC4.slide",
+    "MC5.slide",
+    "PP5.slide",
+    "Shoulder",
+    "Wrist"
+   ],
+   "groups_L": [
+    "Elbow",
+    "Forearm",
+    "MC4.slide",
+    "MC5.slide",
+    "PP5.slide",
+    "Shoulder",
+    "Wrist"
+   ]
+  },
+  "ExtensorDigitorum": {
+   "mean": 0.028,
+   "p95": 0.068,
+   "groups_R": [
+    "DP1.slide",
+    "DP2.slide",
+    "DP5.slide",
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "MP2.slide",
+    "MP3.slide",
+    "MP4.slide",
+    "MP5.slide",
+    "PP1.slide",
+    "PP2.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Shoulder",
+    "Wrist"
+   ],
+   "groups_L": [
+    "DP1.slide",
+    "DP2.slide",
+    "DP5.slide",
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "MP2.slide",
+    "MP3.slide",
+    "MP4.slide",
+    "MP5.slide",
+    "PP1.slide",
+    "PP2.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Shoulder",
+    "Wrist"
+   ]
+  },
+  "ExtensorIndicis": {
+   "mean": 0.033,
+   "p95": 0.11,
+   "groups_R": [
+    "DP1.slide",
+    "DP2.slide",
+    "DP4.slide",
+    "DP5.slide",
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "MP2.slide",
+    "MP3.slide",
+    "MP4.slide",
+    "MP5.slide",
+    "PP1.slide",
+    "PP2.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Wrist"
+   ],
+   "groups_L": [
+    "DP1.slide",
+    "DP2.slide",
+    "DP4.slide",
+    "DP5.slide",
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "MP2.slide",
+    "MP3.slide",
+    "MP4.slide",
+    "MP5.slide",
+    "PP1.slide",
+    "PP2.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Wrist"
+   ]
+  },
+  "ExtensorPollicisBrevis": {
+   "mean": 0.026,
+   "p95": 0.104,
+   "groups_R": [
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "PP1.slide",
+    "Wrist"
+   ],
+   "groups_L": [
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "PP1.slide",
+    "Wrist"
+   ]
+  },
+  "ExtensorPollicisLongus": {
+   "mean": 0.024,
+   "p95": 0.072,
+   "groups_R": [
+    "DP1.slide",
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "PP1.slide",
+    "PP2.slide",
+    "PP5.slide",
+    "Wrist"
+   ],
+   "groups_L": [
+    "DP1.slide",
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "PP1.slide",
+    "PP2.slide",
+    "PP5.slide",
+    "Wrist"
+   ]
+  },
+  "FlexorCarpiRadialis": {
+   "mean": 0.028,
+   "p95": 0.072,
+   "groups_R": [
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "Shoulder",
+    "Wrist"
+   ],
+   "groups_L": [
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "Shoulder",
+    "Wrist"
+   ]
+  },
+  "FlexorCarpiUlnarisHumeralHead": {
+   "mean": 0.025,
+   "p95": 0.067,
+   "groups_R": [
+    "Elbow",
+    "Forearm",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "Shoulder",
+    "Wrist"
+   ],
+   "groups_L": [
+    "Elbow",
+    "Forearm",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "Shoulder",
+    "Wrist"
+   ]
+  },
+  "FlexorCarpiUlnarisUlnarHead": {
+   "mean": 0.008,
+   "p95": 0.031,
+   "groups_R": [
+    "Elbow",
+    "Forearm",
+    "Shoulder"
+   ],
+   "groups_L": [
+    "Elbow",
+    "Forearm",
+    "Shoulder"
+   ]
+  },
+  "FlexorDigitiMinimiBrevis": {
+   "mean": 0.027,
+   "p95": 0.065,
+   "groups_R": [
+    "Forearm",
+    "MC4.slide",
+    "MC5.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Wrist"
+   ],
+   "groups_L": [
+    "Forearm",
+    "MC4.slide",
+    "MC5.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Wrist"
+   ]
+  },
+  "FlexorDigitorumProfundus": {
+   "mean": 0.032,
+   "p95": 0.1,
+   "groups_R": [
+    "DP1.slide",
+    "DP2.slide",
+    "DP3.slide",
+    "DP4.slide",
+    "DP5.slide",
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "MP2.slide",
+    "MP3.slide",
+    "MP4.slide",
+    "MP5.slide",
+    "PP1.slide",
+    "PP2.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Wrist"
+   ],
+   "groups_L": [
+    "DP1.slide",
+    "DP2.slide",
+    "DP3.slide",
+    "DP4.slide",
+    "DP5.slide",
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "MP2.slide",
+    "MP3.slide",
+    "MP4.slide",
+    "MP5.slide",
+    "PP1.slide",
+    "PP2.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Wrist"
+   ]
+  },
+  "FlexorDigitorumSuperficialis": {
+   "mean": 0.039,
+   "p95": 0.104,
+   "groups_R": [
+    "DP1.slide",
+    "DP2.slide",
+    "DP5.slide",
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "MP2.slide",
+    "MP3.slide",
+    "MP4.slide",
+    "MP5.slide",
+    "PP1.slide",
+    "PP2.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Shoulder",
+    "Wrist"
+   ],
+   "groups_L": [
+    "DP1.slide",
+    "DP2.slide",
+    "DP5.slide",
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "MP2.slide",
+    "MP3.slide",
+    "MP4.slide",
+    "MP5.slide",
+    "PP1.slide",
+    "PP2.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Shoulder",
+    "Wrist"
+   ]
+  },
+  "FlexorPollicisBrevis": {
+   "mean": 0.037,
+   "p95": 0.082,
+   "groups_R": [
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "PP1.slide",
+    "Wrist"
+   ],
+   "groups_L": [
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "PP1.slide",
+    "Wrist"
+   ]
+  },
+  "FlexorPollicisBrevisSuperficialHead": {
+   "mean": 0.023,
+   "p95": 0.061,
+   "groups_R": [
+    "Forearm",
+    "MC1",
+    "PP1.slide",
+    "Wrist"
+   ],
+   "groups_L": [
+    "Forearm",
+    "MC1",
+    "PP1.slide",
+    "Wrist"
+   ]
+  },
+  "FlexorPollicisLongus": {
+   "mean": 0.011,
+   "p95": 0.034,
+   "groups_R": [
+    "DP1.slide",
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC5.slide",
+    "PP1.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Wrist"
+   ],
+   "groups_L": [
+    "DP1.slide",
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC5.slide",
+    "PP1.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Wrist"
+   ]
+  },
+  "Infraspinatus": {
+   "mean": 0.015,
+   "p95": 0.101,
+   "groups_R": [
+    "Shoulder",
+    "Static"
+   ],
+   "groups_L": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "LevatorScapulae": {
+   "mean": 0.0,
+   "p95": 0.0,
+   "groups_R": [
+    "Static"
+   ],
+   "groups_L": [
+    "Static"
+   ]
+  },
+  "Lumbricals": {
+   "mean": 0.025,
+   "p95": 0.064,
+   "groups_R": [
+    "DP1.slide",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "MP2.slide",
+    "MP3.slide",
+    "MP4.slide",
+    "MP5.slide",
+    "PP1.slide",
+    "PP2.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Wrist"
+   ],
+   "groups_L": [
+    "DP1.slide",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "MP2.slide",
+    "MP3.slide",
+    "MP4.slide",
+    "MP5.slide",
+    "PP1.slide",
+    "PP2.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Wrist"
+   ]
+  },
+  "OpponensDigitiMinimi": {
+   "mean": 0.022,
+   "p95": 0.068,
+   "groups_R": [
+    "Forearm",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "Wrist"
+   ],
+   "groups_L": [
+    "Forearm",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "Wrist"
+   ]
+  },
+  "OpponensPollicis": {
+   "mean": 0.029,
+   "p95": 0.099,
+   "groups_R": [
+    "Forearm",
+    "MC1",
+    "MC2",
+    "Wrist"
+   ],
+   "groups_L": [
+    "Forearm",
+    "MC1",
+    "MC2",
+    "Wrist"
+   ]
+  },
+  "PalmarInterossei": {
+   "mean": 0.023,
+   "p95": 0.056,
+   "groups_R": [
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "PP2.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Wrist"
+   ],
+   "groups_L": [
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "PP2.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Wrist"
+   ]
+  },
+  "PalmarisLongus": {
+   "mean": 0.039,
+   "p95": 0.087,
+   "groups_R": [
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "PP2.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Shoulder",
+    "Wrist"
+   ],
+   "groups_L": [
+    "Elbow",
+    "Forearm",
+    "MC1",
+    "MC2",
+    "MC3",
+    "MC4.slide",
+    "MC5.slide",
+    "PP2.slide",
+    "PP3.slide",
+    "PP4.slide",
+    "PP5.slide",
+    "Shoulder",
+    "Wrist"
+   ]
+  },
+  "PectoralisMajorAbdominal": {
+   "mean": 0.014,
+   "p95": 0.056,
+   "groups_R": [
+    "Shoulder",
+    "Static"
+   ],
+   "groups_L": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "PectoralisMajorClavicular": {
+   "mean": 0.029,
+   "p95": 0.089,
+   "groups_R": [
+    "Shoulder",
+    "Static"
+   ],
+   "groups_L": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "PectoralisMajorSternocostal": {
+   "mean": 0.023,
+   "p95": 0.087,
+   "groups_R": [
+    "Shoulder",
+    "Static"
+   ],
+   "groups_L": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "PectoralisMinor": {
+   "mean": 0.0,
+   "p95": 0.0,
+   "groups_R": [
+    "Static"
+   ],
+   "groups_L": [
+    "Static"
+   ]
+  },
+  "PronatorQuadratus": {
+   "mean": 0.026,
+   "p95": 0.094,
+   "groups_R": [
+    "Elbow",
+    "Forearm",
+    "Wrist"
+   ],
+   "groups_L": [
+    "Elbow",
+    "Forearm",
+    "Wrist"
+   ]
+  },
+  "PronatorTeresHumeralHead": {
+   "mean": 0.033,
+   "p95": 0.121,
+   "groups_R": [
+    "Elbow",
+    "Forearm",
+    "Shoulder"
+   ],
+   "groups_L": [
+    "Elbow",
+    "Forearm",
+    "Shoulder"
+   ]
+  },
+  "PronatorTeresUlnarHead": {
+   "mean": 0.023,
+   "p95": 0.095,
+   "groups_R": [
+    "Elbow",
+    "Forearm"
+   ],
+   "groups_L": [
+    "Elbow",
+    "Forearm"
+   ]
+  },
+  "RhomboidMajor": {
+   "mean": 0.0,
+   "p95": 0.0,
+   "groups_R": [
+    "Static"
+   ],
+   "groups_L": [
+    "Static"
+   ]
+  },
+  "RhomboidMinor": {
+   "mean": 0.0,
+   "p95": 0.0,
+   "groups_R": [
+    "Static"
+   ],
+   "groups_L": [
+    "Static"
+   ]
+  },
+  "SerratusAnterior": {
+   "mean": 0.0,
+   "p95": 0.002,
+   "groups_R": [
+    "Shoulder",
+    "Static"
+   ],
+   "groups_L": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "Subclavius": {
+   "mean": 0.0,
+   "p95": 0.0,
+   "groups_R": [
+    "Static"
+   ],
+   "groups_L": [
+    "Static"
+   ]
+  },
+  "Subscapularis": {
+   "mean": 0.023,
+   "p95": 0.103,
+   "groups_R": [
+    "Shoulder",
+    "Static"
+   ],
+   "groups_L": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "Supinator": {
+   "mean": 0.031,
+   "p95": 0.112,
+   "groups_R": [
+    "Elbow",
+    "Forearm",
+    "Shoulder"
+   ],
+   "groups_L": [
+    "Elbow",
+    "Forearm",
+    "Shoulder"
+   ]
+  },
+  "Supraspinatus": {
+   "mean": 0.031,
+   "p95": 0.137,
+   "groups_R": [
+    "Shoulder",
+    "Static"
+   ],
+   "groups_L": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "TeresMajor": {
+   "mean": 0.029,
+   "p95": 0.092,
+   "groups_R": [
+    "Shoulder",
+    "Static"
+   ],
+   "groups_L": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "TeresMinor": {
+   "mean": 0.038,
+   "p95": 0.166,
+   "groups_R": [
+    "Shoulder",
+    "Static"
+   ],
+   "groups_L": [
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "TricepsLateralHead": {
+   "mean": 0.011,
+   "p95": 0.047,
+   "groups_R": [
+    "Elbow",
+    "Forearm",
+    "Shoulder"
+   ],
+   "groups_L": [
+    "Elbow",
+    "Forearm",
+    "Shoulder"
+   ]
+  },
+  "TricepsLongHead": {
+   "mean": 0.047,
+   "p95": 0.112,
+   "groups_R": [
+    "Elbow",
+    "Shoulder",
+    "Static"
+   ],
+   "groups_L": [
+    "Elbow",
+    "Shoulder",
+    "Static"
+   ]
+  },
+  "TricepsMedialHead": {
+   "mean": 0.04,
+   "p95": 0.147,
+   "groups_R": [
+    "Elbow",
+    "Forearm",
+    "Shoulder",
+    "Static"
+   ],
+   "groups_L": [
+    "Elbow",
+    "Forearm",
+    "Shoulder",
+    "Static"
+   ]
+  }
+ }
+}

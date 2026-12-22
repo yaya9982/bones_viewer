@@ -1,0 +1,15 @@
+00:02.703  blend            | Read blend: "C:\Users\USER\Desktop\coding\claude_code_project\blender\testing_25_11_2026_10_muscles\human_skeleton_muscles_stage1_arms.blend"
+parts ['C1', 'C2', 'C3', 'C4', 'C5', 'C6', 'C7', 'T1', 'T10', 'T11', 'T12', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'T8', 'T9']
+RAW RhomboidMajor C1 103.4 | C2 72.2 | C3 57.1 | C4 46.8 | C5 35.5 | C6 22.9 | C7 4.3 | T1 0.1 | T2 0.5 | T3 0.3 | T4 0.2 | T5 8.7 | T6 9.1 | Rib1_R 50.2 | Rib9_R 42.8 | Rib10_R 68.3
+RAW RhomboidMinor C1 76.0 | C2 44.9 | C3 29.2 | C4 17.9 | C5 6.8 | C6 0.4 | C7 0.6 | T1 7.2 | T2 15.0 | T3 16.0 | T4 10.8 | T5 19.2 | T6 32.3 | Rib1_R 44.2 | Rib9_R 106.2 | Rib10_R 131.6
+RAW LevatorScapulae C1 0.5 | C2 1.0 | C3 0.2 | C4 0.4 | C5 2.8 | C6 7.9 | C7 8.9 | T1 9.6 | T2 13.4 | T3 20.3 | T4 22.4 | T5 33.3 | T6 53.2 | Rib1_R 13.0 | Rib9_R 129.9 | Rib10_R 155.4
+RAW SerratusAnterior C1 119.7 | C2 105.2 | C3 89.4 | C4 80.4 | C5 66.2 | C6 54.8 | C7 47.7 | T1 41.2 | T2 41.1 | T3 33.3 | T4 24.2 | T5 25.2 | T6 26.4 | Rib1_R 2.2 | Rib9_R 0.7 | Rib10_R 22.1
+DONE
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+scripts disabled for "C:\Users\USER\Desktop\coding\claude_code_project\blender\testing_25_11_2026_10_muscles\human_skeleton_muscles_stage1_arms.blend", skipping 'arm_controls_ui.py'
+scripts disabled for "C:\Users\USER\Desktop\coding\claude_code_project\blender\testing_25_11_2026_10_muscles\human_skeleton_muscles_stage1_arms.blend", skipping 'hand_controls_L.py'
+scripts disabled for "C:\Users\USER\Desktop\coding\claude_code_project\blender\testing_25_11_2026_10_muscles\human_skeleton_muscles_stage1_arms.blend", skipping 'hand_controls_R.py'
+scripts disabled for "C:\Users\USER\Desktop\coding\claude_code_project\blender\testing_25_11_2026_10_muscles\human_skeleton_muscles_stage1_arms.blend", skipping 'head_controls_ui.py'
+scripts disabled for "C:\Users\USER\Desktop\coding\claude_code_project\blender\testing_25_11_2026_10_muscles\human_skeleton_muscles_stage1_arms.blend", skipping 'leg_controls_ui.py'
+
+Blender quit

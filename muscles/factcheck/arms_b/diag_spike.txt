@@ -1,0 +1,5 @@
+M_PectoralisMajorSternocostal_L shrinkwrap shift max 133.4 mm, verts >3mm: 14 of 7116, worst vert 6528, culprits [('SW_SternumBody', 133.4)], sw targets 18
+M_PectoralisMajorAbdominal_L shrinkwrap shift max 65.5 mm, verts >3mm: 15 of 1538, worst vert 940, culprits [('SW_CC5_L', 65.5)], sw targets 8
+M_SerratusAnterior_L shrinkwrap shift max 13.6 mm, verts >3mm: 2 of 49214, worst vert 12447, culprits [('SW_Rib7_L', 13.6)], sw targets 11
+M_Infraspinatus_R shrinkwrap shift max 6.8 mm, verts >3mm: 1 of 810, worst vert 143, culprits [('SW_Scapula_R', 6.8)], sw targets 6
+M_PectoralisMajorSternocostal_R shrinkwrap shift max 0.1 mm, verts >3mm: 0 of 7116, worst vert 6247, culprits [], sw targets 18
