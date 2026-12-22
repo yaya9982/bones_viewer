@@ -24,7 +24,7 @@ const KIND_TEXT = { bone: 'Bone', tooth: 'Tooth', cartilage: 'Cartilage', disc: 
 
 const state = {
   structures: {}, concepts: {}, regions: {}, presets: [],
-  selected: null, hovered: null,
+  selected: null, hovered: null, group: null,   // group: Set of ids picked from a tree row
   hidden: new Set(), faded: new Set(),
   isolation: null,          // Set of ids or null
   preset: 'all',
@@ -142,7 +142,7 @@ function applyVisibility() {
 function applyMaterials() {
   for (const m of viewer.meshes) {
     const id = m.userData.id;
-    const sel = id === state.selected || id === state.quizReveal, faded = state.faded.has(id);
+    const sel = id === state.selected || id === state.quizReveal || !!state.group?.has(id), faded = state.faded.has(id);
     const st = id === state.quizCorrect ? 'correct' : sel ? (faded ? 'selfaded' : 'selected')
       : id === state.hovered ? 'hover' : faded ? 'faded' : 'base';
     viewer.setState(id, st);
@@ -169,6 +169,8 @@ function select(id, { frame = false, from = '3d' } = {}) {
     applyVisibility();
   }
   state.selected = id;
+  state.group = null;
+  for (const g of document.querySelectorAll('#tree .grp[aria-current="true"]')) g.setAttribute('aria-current', 'false');
   for (const [bid, b] of treeButtons) b.setAttribute('aria-current', bid === id ? 'true' : 'false');
   applyMaterials();
   renderPanel();
@@ -297,21 +299,28 @@ function buildTree() {
   const byRegion = {};
   for (const s of Object.values(state.structures)) ((byRegion[s.region] ??= {})[s.group] ??= []).push(s);
   const sideOrder = { right: 0, null: 1, left: 2 };
+  // a tree row: the round ▸ button expands/collapses, the name selects every structure under it
+  const node = (name, ids, cls) => {
+    const n = document.createElement('div'); n.className = 'node ' + cls;
+    const row = document.createElement('div'); row.className = 'row';
+    const tw = document.createElement('button'); tw.className = 'twist'; tw.textContent = '▸';
+    tw.setAttribute('aria-expanded', 'false'); tw.setAttribute('aria-label', 'Expand ' + name);
+    const lb = document.createElement('button'); lb.className = 'grp'; lb.setAttribute('aria-current', 'false');
+    lb.innerHTML = '<span class="label"></span><span class="count"></span>';
+    lb.querySelector('.label').textContent = name; lb.querySelector('.count').textContent = ids.length;
+    const kids = document.createElement('div'); kids.className = 'kids'; kids.hidden = true;
+    tw.onclick = () => setOpen(n, kids.hidden);
+    lb.onclick = () => { selectGroup(ids, name, lb); closeDrawer(); };
+    row.append(tw, lb); n.append(row, kids);
+    return [n, kids];
+  };
   for (const [rid, r] of Object.entries(state.regions)) {
     const groups = byRegion[rid]; if (!groups) continue;
-    const det = document.createElement('details');
-    const sum = document.createElement('summary');
-    const n = Object.values(groups).reduce((a, g) => a + g.length, 0);
-    sum.innerHTML = '<span class="label"></span><span class="count"></span>';
-    sum.querySelector('.label').textContent = r.en; sum.querySelector('.count').textContent = n;
-    det.append(sum);
+    const [det, rk] = node(r.en, Object.values(groups).flat().map(s => s.id), 'region');
     for (const [gid, gname] of Object.entries(r.groups)) {
       const items = groups[gid]; if (!items) continue;
       items.sort((a, b) => (sideOrder[a.side] - sideOrder[b.side]) || (a.order - b.order) || a.label.localeCompare(b.label));
-      const gd = document.createElement('details');
-      const gs = document.createElement('summary');
-      gs.innerHTML = '<span class="label"></span><span class="count"></span>';
-      gs.querySelector('.label').textContent = gname; gs.querySelector('.count').textContent = items.length;
+      const [gd, gk] = node(gname, items.map(s => s.id), 'group');
       const ul = document.createElement('ul');
       for (const s of items) {
         const li = document.createElement('li'); const b = document.createElement('button');
@@ -319,13 +328,33 @@ function buildTree() {
         b.onclick = () => { select(s.id, { frame: true, from: 'tree' }); closeDrawer(); };
         li.append(b); ul.append(li); treeButtons.set(s.id, b);
       }
-      gd.append(gs, ul); det.append(gd);
+      gk.append(ul); rk.append(gd);
     }
     tree.append(det);
   }
 }
-function openTreePath(el) { for (let d = el.closest('details'); d; d = d.parentElement.closest('details')) d.open = true; }
-
+function setOpen(n, open) {
+  const kids = n.querySelector(':scope > .kids'), tw = n.querySelector(':scope > .row > .twist');
+  kids.hidden = !open; n.classList.toggle('open', open);
+  tw.setAttribute('aria-expanded', String(open));
+  tw.setAttribute('aria-label', (open ? 'Collapse ' : 'Expand ') + n.querySelector(':scope > .row .label').textContent);
+}
+function openTreePath(el) { for (let n = el.closest('.node'); n; n = n.parentElement.closest('.node')) setOpen(n, true); }
+function selectGroup(ids, name, btn) {
+  select(null);
+  const hidden = ids.filter(id => !isVisible(id));
+  if (hidden.length) {                    // same rule as a single pick: make the chosen bones visible
+    for (const id of hidden) state.hidden.delete(id);
+    if (state.isolation && ids.some(id => !state.isolation.has(id))) { state.isolation = null; setPresetPressed(null); }
+    if (!state.showSoft && ids.some(id => SOFT_KINDS.has(state.structures[id].kind))) { state.showSoft = true; $('softToggle').checked = true; }
+    applyVisibility();
+  }
+  state.group = new Set(ids);
+  btn.setAttribute('aria-current', 'true');
+  applyMaterials();
+  viewer.frame(ids, { minRadius: 0.05 });
+  announce(`${name}: ${ids.length} selected`);
+}
 function wireSearch() {
   const input = $('search'), list = $('results');
   let items = [], active = -1;
@@ -540,7 +569,7 @@ function exposeTestHooks(loadMs, lite) {
       meshes: viewer.meshes.length, visible: viewer.meshes.filter(m => m.visible).length,
       tris: viewer.meshes.reduce((s, m) => s + (m.geometry.index ? m.geometry.index.count : m.geometry.attributes.position.count) / 3, 0),
       calls: viewer.renderer.info.render.calls, fps: viewer.fps(), lastRayMs: viewer.lastRayMs,
-      selected: state.selected, preset: state.preset, hidden: [...state.hidden], faded: [...state.faded],
+      selected: state.selected, group: state.group ? [...state.group] : null, preset: state.preset, hidden: [...state.hidden], faded: [...state.faded],
       quiz: quiz.active ? { target: quiz.target, score: quiz.stats, revealed: state.quizReveal } : null,
     }),
     ids: () => Object.keys(state.structures),

@@ -1,4 +1,5 @@
 // The split GLBs: right bones per licence file, extras, lossless split, and anatomical left on +X.
+import { fileURLToPath } from 'node:url';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -9,7 +10,7 @@ import { MeshoptDecoder } from 'meshoptimizer';
 await MeshoptDecoder.ready;
 const io = new NodeIO().registerExtensions(ALL_EXTENSIONS).registerDependencies({ 'meshopt.decoder': MeshoptDecoder });
 const S = JSON.parse(readFileSync(new URL('../../public/data/structures.json', import.meta.url))).structures;
-const M = f => new URL('../../public/models/' + f, import.meta.url).pathname;
+const M = f => fileURLToPath(new URL('../../public/models/' + f, import.meta.url));
 
 async function bones(file) {
   const doc = await io.read(M(file));

@@ -1,6 +1,7 @@
 // End-to-end tests in headless Chromium against the production build (vite preview).
 // usage: npm run build && npm run test:e2e        (Playwright: the global install, or set PLAYWRIGHT_PATH)
 // Writes tests/e2e/report/report.json and screenshots. Exit code 1 if any check fails.
+import { fileURLToPath } from 'node:url';
 import { spawn } from 'node:child_process';
 import { createRequire } from 'node:module';
 import { mkdirSync, writeFileSync, readFileSync, existsSync } from 'node:fs';
@@ -13,7 +14,7 @@ const pwPath = process.env.PLAYWRIGHT_PATH || (() => {
 const { chromium, devices } = require(pwPath);
 const axeSource = readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
 
-const ROOT = new URL('../../', import.meta.url).pathname;
+const ROOT = fileURLToPath(new URL('../../', import.meta.url));
 const OUT = ROOT + 'tests/e2e/report/';
 mkdirSync(OUT, { recursive: true });
 const PORT = 4173, BASE = `http://127.0.0.1:${PORT}/`;
@@ -21,7 +22,7 @@ const S = JSON.parse(readFileSync(ROOT + 'public/data/structures.json', 'utf8'))
 const ONLY = process.argv[2] ? new RegExp(process.argv[2]) : null;
 
 if (!existsSync(ROOT + 'dist/index.html')) { console.error('Run `npm run build` first.'); process.exit(2); }
-const server = spawn('npx', ['vite', 'preview', '--port', String(PORT), '--strictPort'], { cwd: ROOT, stdio: 'pipe' });
+const server = spawn('npx', ['vite', 'preview', '--port', String(PORT), '--strictPort'], { cwd: ROOT, stdio: 'pipe', shell: process.platform === 'win32' });
 await waitFor(async () => { try { return (await fetch(BASE)).ok; } catch { return false; } }, 20000);
 
 const browser = await chromium.launch();
@@ -228,8 +229,8 @@ await check('search: English, Latin and codes; keyboard navigation', async () =>
 
 await check('tree: selecting from the tree selects, frames, and marks the item', async () => {
   const { ctx, page } = await open();
-  await page.click('#tree summary:has-text("Foot")');
-  await page.click('#tree details[open] summary:has-text("Tarsal bones")');
+  await page.click('#tree .twist[aria-label="Expand Foot"]');
+  await page.click('#tree .twist[aria-label="Expand Tarsal bones"]');
   await page.click('#tree [data-id="Talus_L"]');
   assert((await title(page)) === 'Left talus', 'title');
   assert((await page.getAttribute('#tree [data-id="Talus_L"]', 'aria-current')) === 'true', 'aria-current');
@@ -238,6 +239,19 @@ await check('tree: selecting from the tree selects, frames, and marks the item',
   await page.click('#tree [data-id="Talus_L"]');
   const s = await stats(page);
   assert(s.selected === 'Talus_L' && !s.hidden.includes('Talus_L'), 'unhide on tree select');
+  await ctx.close();
+});
+
+await check('tree: a group name selects the whole group; only the round button expands it', async () => {
+  const { ctx, page } = await open();
+  await page.click('#tree .twist[aria-label="Expand Thorax"]');
+  await page.click('#tree .grp:has-text("Ribs")');
+  const s = await stats(page);
+  assert(s.selected === null && s.group && s.group.length >= 24 && s.group.every(id => /rib/i.test(id)), `group ${s.group && s.group.length}`);
+  assert(await page.locator('#tree .twist[aria-label="Expand Ribs"]').isVisible(), 'ribs still collapsed');
+  assert((await page.getAttribute('#tree .grp:has-text("Ribs")', 'aria-current')) === 'true', 'group marked');
+  await page.click('#tree .twist[aria-label="Expand Ribs"]');
+  assert(await page.locator('#tree .twist[aria-label="Collapse Ribs"]').isVisible(), 'expands on the button');
   await ctx.close();
 });
 
