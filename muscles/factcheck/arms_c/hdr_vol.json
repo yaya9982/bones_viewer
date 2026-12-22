@@ -1,0 +1,292 @@
+{
+ "DeltoidClavicular": {
+  "hdr": 54.9907,
+  "vol_src": 50.76,
+  "vol_sdf": 49.63
+ },
+ "DeltoidAcromial": {
+  "hdr": 93.1687,
+  "vol_src": 87.65,
+  "vol_sdf": 86.66
+ },
+ "DeltoidSpinal": {
+  "hdr": 170.2694,
+  "vol_src": 160.66,
+  "vol_sdf": 157.22
+ },
+ "PectoralisMajorClavicular": {
+  "hdr": 47.2312,
+  "vol_src": 44.27,
+  "vol_sdf": 41.68
+ },
+ "PectoralisMajorSternocostal": {
+  "hdr": 397.108,
+  "vol_src": 369.38,
+  "vol_sdf": 351.37
+ },
+ "PectoralisMajorAbdominal": {
+  "hdr": 25.1046,
+  "vol_src": 23.38,
+  "vol_sdf": 21.57
+ },
+ "Supraspinatus": {
+  "hdr": 33.649,
+  "vol_src": 31.88,
+  "vol_sdf": 29.33
+ },
+ "Infraspinatus": {
+  "hdr": 106.2797,
+  "vol_src": 102.85,
+  "vol_sdf": 88.1
+ },
+ "TeresMinor": {
+  "hdr": 32.7797,
+  "vol_src": 30.93,
+  "vol_sdf": 28.67
+ },
+ "TeresMajor": {
+  "hdr": 37.4397,
+  "vol_src": 36.19,
+  "vol_sdf": 33.13
+ },
+ "Subscapularis": {
+  "hdr": 46.49,
+  "vol_src": 48.15,
+  "vol_sdf": 37.92
+ },
+ "Coracobrachialis": {
+  "hdr": 21.0543,
+  "vol_src": 19.6,
+  "vol_sdf": 19.23
+ },
+ "BicepsLongHead": {
+  "hdr": 95.4551,
+  "vol_src": 86.38,
+  "vol_sdf": 84.7
+ },
+ "BicepsShortHead": {
+  "hdr": 74.0059,
+  "vol_src": 66.46,
+  "vol_sdf": 65.4
+ },
+ "Brachialis": {
+  "hdr": 76.7123,
+  "vol_src": 70.06,
+  "vol_sdf": 65.55
+ },
+ "TricepsLongHead": {
+  "hdr": 133.2468,
+  "vol_src": 127.18,
+  "vol_sdf": 125.3
+ },
+ "TricepsLateralHead": {
+  "hdr": 129.8926,
+  "vol_src": 124.67,
+  "vol_sdf": 119.9
+ },
+ "TricepsMedialHead": {
+  "hdr": 64.1464,
+  "vol_src": 58.96,
+  "vol_sdf": 55.26
+ },
+ "Anconeus": {
+  "hdr": 7.4648,
+  "vol_src": 6.7,
+  "vol_sdf": 6.45
+ },
+ "Brachioradialis": {
+  "hdr": 79.095,
+  "vol_src": 70.85,
+  "vol_sdf": 70.47
+ },
+ "ExtensorCarpiRadialisLongus": {
+  "hdr": 25.2812,
+  "vol_src": 23.25,
+  "vol_sdf": 22.72
+ },
+ "ExtensorCarpiRadialisBrevis": {
+  "hdr": 19.773,
+  "vol_src": 18.26,
+  "vol_sdf": 17.89
+ },
+ "ExtensorCarpiUlnaris": {
+  "hdr": 16.6147,
+  "vol_src": 15.35,
+  "vol_sdf": 15.12
+ },
+ "ExtensorDigitorum": {
+  "hdr": 29.1177,
+  "vol_src": 26.17,
+  "vol_sdf": 25.14
+ },
+ "ExtensorDigitiMinimi": {
+  "hdr": 6.7117,
+  "vol_src": 6.01,
+  "vol_sdf": 5.76
+ },
+ "ExtensorIndicis": {
+  "hdr": 3.0194,
+  "vol_src": 3.02,
+  "vol_sdf": 2.55
+ },
+ "ExtensorPollicisBrevis": {
+  "hdr": 3.6707,
+  "vol_src": 3.32,
+  "vol_sdf": 3.13
+ },
+ "ExtensorPollicisLongus": {
+  "hdr": 4.9919,
+  "vol_src": 4.53,
+  "vol_sdf": 3.96
+ },
+ "AbductorPollicisLongus": {
+  "hdr": 15.9363,
+  "vol_src": 14.96,
+  "vol_sdf": 14.39
+ },
+ "Supinator": {
+  "hdr": 11.2952,
+  "vol_src": 10.34,
+  "vol_sdf": 9.96
+ },
+ "PronatorTeresHumeralHead": {
+  "hdr": 12.1437,
+  "vol_src": 10.97,
+  "vol_sdf": 10.63
+ },
+ "PronatorTeresUlnarHead": {
+  "hdr": 4.9367,
+  "vol_src": 4.5,
+  "vol_sdf": 4.23
+ },
+ "FlexorCarpiRadialis": {
+  "hdr": 21.9621,
+  "vol_src": 19.88,
+  "vol_sdf": 19.54
+ },
+ "PalmarisLongus": {
+  "hdr": 15.7446,
+  "vol_src": 14.33,
+  "vol_sdf": 14.15
+ },
+ "FlexorCarpiUlnarisHumeralHead": {
+  "hdr": 26.0512,
+  "vol_src": 24.66,
+  "vol_sdf": 24.35
+ },
+ "FlexorCarpiUlnarisUlnarHead": {
+  "hdr": 20.323,
+  "vol_src": 19.46,
+  "vol_sdf": 17.53
+ },
+ "FlexorDigitorumSuperficialis": {
+  "hdr": 64.4325,
+  "vol_src": 59.31,
+  "vol_sdf": 57.7
+ },
+ "FlexorDigitorumProfundus": {
+  "hdr": 53.9687,
+  "vol_src": 49.61,
+  "vol_sdf": 47.83
+ },
+ "FlexorPollicisLongus": {
+  "hdr": 5.4499,
+  "vol_src": 4.8,
+  "vol_sdf": 3.95
+ },
+ "PronatorQuadratus": {
+  "hdr": 6.5535,
+  "vol_src": 5.83,
+  "vol_sdf": 5.44
+ },
+ "AbductorPollicisBrevis": {
+  "hdr": 1.8248,
+  "vol_src": 1.66,
+  "vol_sdf": 1.48
+ },
+ "FlexorPollicisBrevisSuperficialHead": {
+  "hdr": 0.9608,
+  "vol_src": 0.88,
+  "vol_sdf": 0.81
+ },
+ "FlexorPollicisBrevis": {
+  "hdr": 0.8487,
+  "vol_src": 0.78,
+  "vol_sdf": 0.72
+ },
+ "OpponensPollicis": {
+  "hdr": 2.0179,
+  "vol_src": 1.85,
+  "vol_sdf": 1.49
+ },
+ "AdductorPollicisOblique": {
+  "hdr": 1.1869,
+  "vol_src": 1.01,
+  "vol_sdf": 0.95
+ },
+ "AdductorPollicisTransverse": {
+  "hdr": 3.0354,
+  "vol_src": 2.55,
+  "vol_sdf": 2.5
+ },
+ "AbductorDigitiMinimi": {
+  "hdr": 1.7766,
+  "vol_src": 1.71,
+  "vol_sdf": 1.68
+ },
+ "FlexorDigitiMinimiBrevis": {
+  "hdr": 0.6468,
+  "vol_src": 0.59,
+  "vol_sdf": 0.56
+ },
+ "OpponensDigitiMinimi": {
+  "hdr": 0.9791,
+  "vol_src": 0.84,
+  "vol_sdf": 0.79
+ },
+ "DorsalInterossei": {
+  "hdr": 4.0692,
+  "vol_src": 3.44,
+  "vol_sdf": 3.34
+ },
+ "PalmarInterossei": {
+  "hdr": 0.8478,
+  "vol_src": 0.67,
+  "vol_sdf": 0.5
+ },
+ "Lumbricals": {
+  "hdr": 2.3106,
+  "vol_src": 2.09,
+  "vol_sdf": 1.77
+ },
+ "PectoralisMinor": {
+  "hdr": 37.2316,
+  "vol_src": 35.18,
+  "vol_sdf": 31.9
+ },
+ "SerratusAnterior": {
+  "hdr": 142.2327,
+  "vol_src": 139.2,
+  "vol_sdf": 121.93
+ },
+ "Subclavius": {
+  "hdr": 3.0601,
+  "vol_src": 2.84,
+  "vol_sdf": 2.07
+ },
+ "LevatorScapulae": {
+  "hdr": 12.9671,
+  "vol_src": 12.62,
+  "vol_sdf": 12.26
+ },
+ "RhomboidMajor": {
+  "hdr": 20.4365,
+  "vol_src": 20.4,
+  "vol_sdf": 20.02
+ },
+ "RhomboidMinor": {
+  "hdr": 5.3185,
+  "vol_src": 5.21,
+  "vol_sdf": 4.99
+ }
+}

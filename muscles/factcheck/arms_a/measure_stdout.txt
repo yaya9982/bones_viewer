@@ -1,0 +1,139 @@
+00:00.703  blend            | Read blend: "C:\Users\USER\Desktop\coding\claude_code_project\blender\testing_25_11_2026_10_muscles\human_skeleton_muscles_stage1_arms.blend"
+register_class(...):
+Info: Registering panel class: 'ARM_PT_panel', bl_idname 'ARM_PT_panel' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'HAND_OT_pose_R', bl_idname 'hand.pose_r' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'HAND_PT_panel_R', bl_idname 'HAND_PT_panel_R' has been registered before, unregistering previous
+register_class(...):
+Info: Registering operator class: 'HAND_OT_pose_L', bl_idname 'hand.pose_l' has been registered before, unregistering previous
+register_class(...):
+Info: Registering panel class: 'HAND_PT_panel_L', bl_idname 'HAND_PT_panel_L' has been registered before, unregistering previous
+rest_all: largest pose-bone deviation from rest after zeroing sliders 3.70e-01
+rest_all: forced identity (drivers may still set .slide bones)
+bone objects 287
+M_AbductorDigitiMinimi_R 1.7 ['Hand_Pisiform_R', 'Hand_MC5_R', 'Hand_Sesamoid_MC5_a_R', 'Hand_PP5_R'] {'Hand_Pisiform_R': 0.6989232897758484} {'Hand_PP5_R': 0.4999716579914093} 1
+M_AbductorPollicisBrevis_R 1.5 ['Hand_Scaphoid_R', 'Radius_R', 'Hand_Trapezium_R', 'Hand_MC1_R'] {'Hand_Scaphoid_R': 0.4999631941318512, 'Hand_Trapezium_R': 0.5000167489051819, 'Radius_R': 0.5874472260475159} {'Hand_MC1_R': 0.4964936077594757} 0
+M_AbductorPollicisLongus_R 14.4 ['Ulna_R', 'Radius_R', 'Hand_Trapezium_R', 'Hand_MC1_R'] {'Ulna_R': 0.5019245147705078} {'Hand_MC1_R': 0.49901866912841797} 0
+M_AdductorPollicisOblique_R 0.9 ['Hand_Capitate_R', 'Hand_Trapezoid_R', 'Hand_MC3_R', 'Hand_MC2_R', 'Hand_MC1_R', 'Hand_Sesamoid_MC1_a_R'] {'Hand_Trapezoid_R': 0.4999520182609558, 'Hand_Capitate_R': 0.49998238682746887} {'Hand_MC1_R': 0.4979795813560486, 'Hand_Sesamoid_MC1_a_R': 0.940920889377594} 0
+M_AdductorPollicisTransverse_R 2.5 ['Hand_MC2_R', 'Hand_MC3_R', 'Hand_MC1_R', 'Hand_Sesamoid_MC1_a_R'] {'Hand_MC2_R': 0.49790674448013306, 'Hand_MC3_R': 0.5918847918510437} {'Hand_MC3_R': 0.5162607431411743} 0
+M_Anconeus_R 6.4 ['Humerus_R', 'Ulna_R'] {'Humerus_R': 0.5029177665710449, 'Ulna_R': 3.8230767250061035} {'Ulna_R': 0.49849170446395874} 0
+M_BicepsLongHead_R 84.6 ['Scapula_R', 'Humerus_R', 'Radius_R'] {'Humerus_R': 0.5295677781105042} {'Radius_R': 0.50534588098526} 0
+M_BicepsShortHead_R 65.4 ['Scapula_R', 'Humerus_R'] {'Scapula_R': 0.6415281891822815, 'Humerus_R': 2.145869255065918} {} 0
+M_Brachialis_R 65.5 ['Humerus_R', 'Radius_R', 'Ulna_R'] {'Humerus_R': 0.49576595425605774} {'Ulna_R': 0.49958574771881104, 'Radius_R': 3.0148186683654785} 0
+M_Brachioradialis_R 70.4 ['Humerus_R', 'Radius_R'] {'Humerus_R': 0.4992705285549164} {'Radius_R': 0.4933054745197296} 0
+M_Coracobrachialis_R 19.2 ['Scapula_R', 'Humerus_R'] {'Scapula_R': 0.5455927848815918} {'Humerus_R': 0.5131749510765076} 0
+M_DeltoidAcromial_R 86.6 ['Scapula_R', 'Humerus_R'] {'Scapula_R': 0.5076081156730652, 'Humerus_R': 5.223115921020508} {'Humerus_R': 0.5064268112182617} 0
+M_DeltoidClavicular_R 49.6 ['Scapula_R', 'Clavicle_R', 'Humerus_R'] {'Scapula_R': 3.8708696365356445} {'Humerus_R': 0.49955564737319946} 0
+M_DeltoidSpinal_R 157.2 ['Scapula_R', 'Humerus_R'] {'Scapula_R': 0.5018184185028076} {'Humerus_R': 0.5144421458244324} 0
+M_DorsalInterossei_R 3.3 ['Hand_MC1_R', 'Hand_MC5_R', 'Hand_MC2_R', 'Hand_MC4_R', 'Hand_MC3_R', 'Hand_PP4_R', 'Hand_PP3_R', 'Hand_PP2_R'] {'Hand_MC1_R': 0.49747636914253235, 'Hand_MC2_R': 0.7064789533615112} {'Hand_PP2_R': 0.49916934967041016, 'Hand_PP3_R': 0.4998781383037567} 0
+M_ExtensorCarpiRadialisBrevis_R 17.9 ['Humerus_R', 'Radius_R', 'Hand_Trapezium_R', 'Hand_Scaphoid_R', 'Hand_Capitate_R', 'Hand_Trapezoid_R', 'Hand_MC3_R'] {'Humerus_R': 0.5005043148994446} {'Hand_MC3_R': 0.49749407172203064, 'Hand_Trapezoid_R': 0.49999943375587463} 0
+M_ExtensorCarpiRadialisLongus_R 22.7 ['Humerus_R', 'Radius_R', 'Hand_Scaphoid_R', 'Hand_Trapezium_R', 'Hand_Trapezoid_R', 'Hand_MC2_R'] {'Humerus_R': 0.4957462549209595} {'Hand_MC2_R': 0.4995352029800415, 'Hand_Trapezoid_R': 0.5571630001068115, 'Hand_Trapezium_R': 1.1077179908752441} 0
+M_ExtensorCarpiUlnaris_R 15.1 ['Humerus_R', 'Ulna_R', 'Hand_Triquetrum_R', 'Hand_Hamate_R', 'Hand_MC5_R'] {'Humerus_R': 0.5027285814285278} {'Hand_MC5_R': 0.49910709261894226, 'Hand_Hamate_R': 1.1195590496063232, 'Hand_Triquetrum_R': 4.072947978973389} 0
+M_ExtensorDigitiMinimi_R 5.7 ['Humerus_R', 'Hand_Lunate_R', 'Hand_Triquetrum_R', 'Hand_Hamate_R', 'Hand_MC5_R', 'Hand_PP5_R'] {'Humerus_R': 0.5132305026054382, 'Radius_R': 3.8368070125579834} {'Hand_MC5_R': 0.49899744987487793, 'Hand_PP5_R': 0.5000159740447998} 0
+M_ExtensorDigitorum_R 25.0 ['Humerus_R', 'Hand_Scaphoid_R', 'Hand_Lunate_R', 'Hand_Capitate_R', 'Hand_Hamate_R', 'Hand_Trapezoid_R', 'Hand_MC4_R', 'Hand_MC3_R'] {'Humerus_R': 0.506216824054718} {'Hand_PP2_R': 0.4851891100406647, 'Hand_MP2_R': 0.49361154437065125, 'Hand_PP3_R': 0.4983530640602112} 0
+M_ExtensorIndicis_R 2.5 ['Ulna_R', 'Radius_R', 'Hand_Lunate_R', 'Hand_Scaphoid_R', 'Hand_Capitate_R', 'Hand_Trapezoid_R', 'Hand_MC3_R', 'Hand_MC2_R'] {'Ulna_R': 0.5077835917472839} {'Hand_MP2_R': 0.4345759451389313, 'Hand_DP2_R': 0.49999403953552246} 0
+M_ExtensorPollicisBrevis_R 3.1 ['Radius_R', 'Hand_Scaphoid_R', 'Hand_Trapezium_R', 'Hand_MC1_R', 'Hand_PP1_R'] {'Ulna_R': 3.2997844219207764, 'Radius_R': 5.478641510009766} {'Hand_MC1_R': 0.3977977931499481, 'Hand_PP1_R': 0.49998602271080017} 0
+M_ExtensorPollicisLongus_R 3.9 ['Ulna_R', 'Hand_Capitate_R', 'Hand_Scaphoid_R', 'Hand_Trapezium_R', 'Hand_MC1_R', 'Hand_PP1_R', 'Hand_DP1_R'] {'Ulna_R': 0.49658986926078796} {'Hand_DP1_R': 0.49996790289878845, 'Hand_PP1_R': 0.49998757243156433} 0
+M_FlexorCarpiRadialis_R 19.5 ['Humerus_R', 'Radius_R', 'Hand_Trapezium_R', 'Hand_MC2_R'] {'Humerus_R': 0.5000024437904358} {'Hand_MC2_R': 1.163103699684143, 'Hand_Trapezium_R': 1.3124988079071045, 'Hand_Trapezoid_R': 3.4726390838623047} 0
+M_FlexorCarpiUlnarisHumeralHead_R 24.3 ['Humerus_R', 'Ulna_R', 'Hand_Pisiform_R', 'Hand_Triquetrum_R', 'Hand_Hamate_R', 'Hand_MC5_R'] {'Humerus_R': 0.5029338598251343} {'Hand_Pisiform_R': 0.3741801977157593, 'Hand_MC5_R': 0.49936991930007935, 'Hand_Hamate_R': 0.49977394938468933} 0
+M_FlexorCarpiUlnarisUlnarHead_R 17.5 ['Ulna_R'] {'Ulna_R': 0.5064718127250671} {'Ulna_R': 0.8786124587059021} 0
+M_FlexorDigitiMinimiBrevis_R 0.6 ['Hand_Hamate_R', 'Hand_MC5_R', 'Hand_Sesamoid_MC5_a_R', 'Hand_PP5_R'] {'Hand_Hamate_R': 0.49966487288475037} {'Hand_Sesamoid_MC5_a_R': 0.46291878819465637, 'Hand_PP5_R': 0.4999547302722931} 8
+M_FlexorDigitorumProfundus_R 47.7 ['Ulna_R', 'Radius_R', 'Hand_Lunate_R', 'Hand_Capitate_R', 'Hand_Hamate_R', 'Hand_MC5_R', 'Hand_MC4_R', 'Hand_MC3_R'] {'Ulna_R': 0.4972057044506073} {'Hand_MP2_R': 0.38303282856941223, 'Hand_MP3_R': 0.49980828166007996, 'Hand_DP4_R': 0.49991506338119507} 0
+M_FlexorDigitorumSuperficialis_R 57.7 ['Humerus_R', 'Ulna_R', 'Radius_R', 'Hand_Hamate_R', 'Hand_MC5_R', 'Hand_Sesamoid_MC5_a_R', 'Hand_MC4_R', 'Hand_MC3_R'] {'Humerus_R': 0.49000227451324463} {'Hand_MP4_R': 0.49995681643486023, 'Hand_MP2_R': 0.4999625086784363, 'Hand_MP3_R': 0.4999832212924957} 0
+M_FlexorPollicisBrevisSuperficialHead_R 0.8 ['Hand_MC1_R'] {'Hand_Trapezium_R': 5.300238609313965} {'Hand_MC1_R': 0.49967995285987854} 0
+M_FlexorPollicisBrevis_R 0.7 ['Hand_Capitate_R', 'Hand_Trapezoid_R', 'Hand_Trapezium_R', 'Hand_MC2_R', 'Hand_MC1_R'] {'Hand_Trapezium_R': 0.3167431950569153, 'Hand_Trapezoid_R': 0.4999375343322754, 'Hand_Capitate_R': 0.4999759793281555} {'Hand_MC1_R': 0.4990825355052948} 0
+M_FlexorPollicisLongus_R 3.9 ['Radius_R', 'Hand_Trapezium_R', 'Hand_MC1_R', 'Hand_PP1_R', 'Hand_DP1_R'] {'Radius_R': 0.5122299790382385} {'Hand_PP1_R': 0.4082930386066437, 'Hand_DP1_R': 0.5000090599060059} 0
+M_Infraspinatus_R 87.9 ['Humerus_R', 'Scapula_R'] {'Humerus_R': 0.49326497316360474} {'Scapula_R': 0.49887698888778687} 1
+M_LevatorScapulae_R 12.3 ['Scapula_R', 'C4', 'C3', 'C2', 'C1'] {'Scapula_R': 0.4691092371940613} {'C1': 0.590310275554657, 'C2': 1.1554155349731445} 0
+M_Lumbricals_R 1.7 ['Hand_MC4_R', 'Hand_MC5_R', 'Hand_MC3_R', 'Hand_MC2_R', 'Hand_PP4_R', 'Hand_PP5_R', 'Hand_PP3_R', 'Hand_PP2_R'] {'Hand_MC4_R': 0.5730050206184387, 'Hand_MC3_R': 2.022502899169922, 'Hand_MC5_R': 2.87347412109375} {'Hand_PP2_R': 1.5636368989944458, 'Hand_PP3_R': 1.9809606075286865, 'Hand_PP4_R': 2.3471994400024414} 0
+M_OpponensDigitiMinimi_R 0.8 ['Hand_Hamate_R', 'Hand_MC5_R'] {'Hand_Hamate_R': 0.5000039935112, 'Hand_MC5_R': 2.1035280227661133} {'Hand_MC5_R': 0.5452351570129395} 0
+M_OpponensPollicis_R 1.4 ['Hand_Trapezium_R', 'Hand_MC1_R'] {'Hand_Trapezium_R': 0.5000298619270325} {'Hand_MC1_R': 0.4990842044353485} 0
+M_PalmarInterossei_R 0.5 ['Hand_MC5_R', 'Hand_MC4_R', 'Hand_MC2_R', 'Hand_PP5_R', 'Hand_PP4_R', 'Hand_PP2_R'] {'Hand_MC5_R': 0.4976031482219696, 'Hand_MC4_R': 0.49963560700416565} {'Hand_PP2_R': 0.771440327167511, 'Hand_MC2_R': 1.3475830554962158} 0
+M_PalmarisLongus_R 14.1 ['Humerus_R', 'Radius_R', 'Hand_Hamate_R', 'Hand_MC5_R', 'Hand_Sesamoid_MC5_a_R', 'Hand_PP5_R'] {'Humerus_R': 0.5032104849815369} {'Hand_PP5_R': 1.0700294971466064, 'Hand_MC3_R': 4.090670585632324, 'Hand_MC2_R': 4.675593852996826} 1
+M_PectoralisMajorAbdominal_R 21.5 ['Humerus_R', 'CC7_R', 'CC8_10_R'] {'Humerus_R': 0.5041484236717224} {'CC7_R': 0.497979998588562, 'CC8_10_R': 0.49936288595199585} 0
+M_PectoralisMajorClavicular_R 41.7 ['Humerus_R', 'Clavicle_R'] {} {'Clavicle_R': 0.5014492869377136, 'CC1_R': 5.972808837890625} 0
+M_PectoralisMajorSternocostal_R 351.4 ['Humerus_R', 'Rib2_R', 'Rib3_R', 'CC1_R', 'CC2_R', 'Manubrium', 'Rib4_R', 'CC3_R'] {'Humerus_R': 0.5141758918762207} {'CC6_R': 0.4967341721057892, 'SternumBody': 0.5417075157165527} 0
+M_PectoralisMinor_R 31.9 ['Scapula_R', 'Rib3_R', 'Rib4_R', 'Rib5_R'] {'Scapula_R': 0.4853995144367218} {'Rib5_R': 0.47690606117248535} 0
+M_PronatorQuadratus_R 5.4 ['Ulna_R', 'Radius_R'] {'Ulna_R': 0.5011515617370605, 'Radius_R': 2.6747632026672363} {'Radius_R': 0.49991539120674133} 0
+M_PronatorTeresHumeralHead_R 10.6 ['Humerus_R', 'Radius_R'] {'Humerus_R': 0.49942731857299805} {'Radius_R': 0.5035808682441711} 0
+M_PronatorTeresUlnarHead_R 4.2 ['Ulna_R', 'Radius_R'] {'Ulna_R': 0.5020092725753784} {'Radius_R': 0.5055693984031677} 0
+M_RhomboidMajor_R 20.0 ['Scapula_R', 'T1', 'T2', 'T3', 'T4'] {'Scapula_R': 0.44308775663375854} {'T4': 0.5451847910881042, 'T3': 1.4784846305847168} 0
+M_RhomboidMinor_R 5.0 ['Scapula_R', 'C7', 'C6'] {'Scapula_R': 0.4854069948196411} {'C7': 0.4816741645336151, 'C6': 0.5053627490997314} 0
+M_SerratusAnterior_R 121.9 ['Rib2_R', 'Rib3_R', 'Clavicle_R', 'Rib4_R', 'Rib5_R', 'Scapula_R', 'Rib6_R', 'Rib7_R'] {'Rib2_R': 0.4987925589084625, 'Rib3_R': 0.8707942962646484} {'Rib8_R': 0.5001598000526428, 'Rib9_R': 0.5018845200538635} 0
+M_Subclavius_R 2.1 ['Clavicle_R', 'Rib1_R', 'CC1_R'] {'Clavicle_R': 0.49537819623947144} {'CC1_R': 0.4960120618343353} 0
+M_Subscapularis_R 37.9 ['Humerus_R', 'Scapula_R', 'Rib4_R', 'Rib5_R', 'Rib6_R', 'Rib7_R'] {'Humerus_R': 0.48856818675994873, 'Scapula_R': 4.353342533111572} {'Rib7_R': 0.4970312714576721, 'Scapula_R': 3.713059663772583} 0
+M_Supinator_R 10.0 ['Humerus_R', 'Ulna_R', 'Radius_R'] {'Humerus_R': 0.49692264199256897} {'Radius_R': 0.4984973669052124} 0
+M_Supraspinatus_R 29.3 ['Humerus_R', 'Clavicle_R', 'Scapula_R'] {'Humerus_R': 0.5238872170448303, 'Scapula_R': 1.8140382766723633} {'Scapula_R': 0.4944581389427185} 0
+M_TeresMajor_R 33.1 ['Humerus_R', 'Scapula_R'] {'Humerus_R': 0.5069532990455627} {'Scapula_R': 0.5186928510665894} 0
+M_TeresMinor_R 28.6 ['Humerus_R', 'Scapula_R'] {'Humerus_R': 0.49693894386291504} {'Scapula_R': 0.5020532608032227} 0
+M_TricepsLateralHead_R 119.9 ['Humerus_R', 'Ulna_R'] {'Humerus_R': 0.501465916633606} {'Ulna_R': 0.5072311162948608, 'Humerus_R': 3.741611957550049} 0
+M_TricepsLongHead_R 125.2 ['Scapula_R', 'Ulna_R'] {'Scapula_R': 0.48928481340408325} {'Ulna_R': 0.5136380791664124} 0
+M_TricepsMedialHead_R 55.2 ['Humerus_R', 'Ulna_R'] {'Humerus_R': 0.5057738423347473} {'Ulna_R': 0.5293934345245361, 'Humerus_R': 5.226380825042725} 0
+M_AbductorDigitiMinimi_L 1.7 ['Hand_Pisiform_L', 'Hand_MC5_L', 'Hand_Sesamoid_MC5_a_L', 'Hand_PP5_L'] {'Hand_Pisiform_L': 0.6971541047096252} {'Hand_PP5_L': 0.49992528557777405} 2
+M_AbductorPollicisBrevis_L 1.5 ['Hand_Scaphoid_L', 'Radius_L', 'Hand_Trapezium_L', 'Hand_MC1_L'] {'Hand_Trapezium_L': 0.4999035894870758, 'Hand_Scaphoid_L': 0.49993467330932617, 'Radius_L': 0.5736082792282104} {'Hand_MC1_L': 0.4991298317909241} 0
+M_AbductorPollicisLongus_L 14.4 ['Ulna_L', 'Radius_L', 'Hand_Trapezium_L', 'Hand_MC1_L'] {'Ulna_L': 0.5010789036750793} {'Hand_MC1_L': 0.49886924028396606} 0
+M_AdductorPollicisOblique_L 0.9 ['Hand_Capitate_L', 'Hand_Trapezoid_L', 'Hand_MC3_L', 'Hand_MC2_L', 'Hand_MC1_L', 'Hand_Sesamoid_MC1_a_L'] {'Hand_Trapezoid_L': 0.4999406933784485, 'Hand_Capitate_L': 0.49999478459358215, 'Hand_MC3_L': 0.5000216960906982} {'Hand_MC1_L': 0.4981233775615692, 'Hand_Sesamoid_MC1_a_L': 0.9307361841201782} 0
+M_AdductorPollicisTransverse_L 2.5 ['Hand_MC2_L', 'Hand_MC3_L', 'Hand_MC1_L', 'Hand_Sesamoid_MC1_a_L'] {'Hand_MC2_L': 0.49778568744659424, 'Hand_MC3_L': 0.5771170258522034} {'Hand_MC3_L': 0.5002061724662781} 0
+M_Anconeus_L 6.4 ['Humerus_L', 'Ulna_L'] {'Humerus_L': 0.5073772072792053, 'Ulna_L': 3.5506935119628906} {'Ulna_L': 0.4973590075969696} 0
+M_BicepsLongHead_L 84.6 ['Scapula_L', 'Humerus_L', 'Radius_L'] {'Humerus_L': 0.49511945247650146} {'Radius_L': 0.5234643816947937} 0
+M_BicepsShortHead_L 65.4 ['Scapula_L', 'Humerus_L'] {'Scapula_L': 0.6250833868980408, 'Humerus_L': 2.0721492767333984} {} 0
+M_Brachialis_L 65.5 ['Humerus_L', 'Radius_L', 'Ulna_L'] {'Humerus_L': 0.49924877285957336} {'Ulna_L': 0.49680444598197937, 'Radius_L': 3.3461132049560547} 0
+M_Brachioradialis_L 70.4 ['Humerus_L', 'Radius_L'] {'Humerus_L': 0.5026024580001831} {'Radius_L': 0.498453289270401} 0
+M_Coracobrachialis_L 19.2 ['Scapula_L', 'Humerus_L'] {'Scapula_L': 0.5615455508232117} {'Humerus_L': 0.5180937647819519} 0
+M_DeltoidAcromial_L 86.6 ['Scapula_L', 'Humerus_L'] {'Scapula_L': 0.5120310187339783, 'Humerus_L': 5.228992938995361} {'Humerus_L': 0.5079648494720459} 0
+M_DeltoidClavicular_L 49.6 ['Scapula_L', 'Clavicle_L', 'Humerus_L'] {'Scapula_L': 4.359351634979248} {'Humerus_L': 0.504213809967041} 0
+M_DeltoidSpinal_L 157.2 ['Scapula_L', 'Humerus_L'] {'Scapula_L': 0.49783286452293396} {'Humerus_L': 0.5169795751571655} 0
+M_DorsalInterossei_L 3.3 ['Hand_MC1_L', 'Hand_MC5_L', 'Hand_MC2_L', 'Hand_MC4_L', 'Hand_MC3_L', 'Hand_PP4_L', 'Hand_PP3_L', 'Hand_PP2_L'] {'Hand_MC1_L': 0.49875640869140625, 'Hand_MC2_L': 0.8287328481674194} {'Hand_PP3_L': 0.4989839196205139, 'Hand_PP2_L': 0.4991298317909241} 0
+M_ExtensorCarpiRadialisBrevis_L 17.9 ['Humerus_L', 'Radius_L', 'Hand_Trapezium_L', 'Hand_Scaphoid_L', 'Hand_Trapezoid_L', 'Hand_MC3_L'] {'Humerus_L': 0.498668372631073} {'Hand_MC3_L': 0.4980151057243347, 'Hand_Trapezoid_L': 0.49974536895751953} 0
+M_ExtensorCarpiRadialisLongus_L 22.7 ['Humerus_L', 'Radius_L', 'Hand_Scaphoid_L', 'Hand_Trapezium_L', 'Hand_Trapezoid_L', 'Hand_MC2_L'] {'Humerus_L': 0.49798670411109924} {'Hand_Scaphoid_L': 0.31756001710891724, 'Hand_MC2_L': 0.4988366663455963, 'Hand_Trapezium_L': 0.5000399947166443} 0
+M_ExtensorCarpiUlnaris_L 15.1 ['Humerus_L', 'Ulna_L', 'Hand_Triquetrum_L', 'Hand_Hamate_L', 'Hand_MC5_L'] {'Humerus_L': 0.49946579337120056} {'Hand_MC5_L': 0.4984372556209564, 'Hand_Hamate_L': 1.0225114822387695, 'Hand_Triquetrum_L': 3.614936113357544} 0
+M_ExtensorDigitiMinimi_L 5.7 ['Humerus_L', 'Hand_Lunate_L', 'Hand_Triquetrum_L', 'Hand_Hamate_L', 'Hand_MC5_L', 'Hand_PP5_L'] {'Humerus_L': 0.5112951397895813} {'Hand_MC5_L': 0.4982748031616211, 'Hand_PP5_L': 0.5000104904174805} 0
+M_ExtensorDigitorum_L 25.0 ['Humerus_L', 'Hand_Scaphoid_L', 'Hand_Lunate_L', 'Hand_Capitate_L', 'Hand_Hamate_L', 'Hand_Trapezoid_L', 'Hand_MC4_L', 'Hand_MC3_L'] {'Humerus_L': 0.5035711526870728} {'Hand_PP2_L': 0.45479169487953186, 'Hand_MP2_L': 0.48936769366264343, 'Hand_PP3_L': 0.49495193362236023} 0
+M_ExtensorIndicis_L 2.5 ['Ulna_L', 'Radius_L', 'Hand_Lunate_L', 'Hand_Scaphoid_L', 'Hand_Capitate_L', 'Hand_Trapezoid_L', 'Hand_MC3_L', 'Hand_MC2_L'] {'Ulna_L': 0.5160819888114929} {'Hand_MP2_L': 0.43929335474967957, 'Hand_DP2_L': 0.5000168085098267} 0
+M_ExtensorPollicisBrevis_L 3.1 ['Radius_L', 'Hand_Scaphoid_L', 'Hand_Trapezium_L', 'Hand_MC1_L', 'Hand_PP1_L'] {'Ulna_L': 3.217329502105713, 'Radius_L': 5.2910475730896} {'Hand_MC1_L': 0.3584022521972656, 'Hand_PP1_L': 0.4999673068523407} 0
+M_ExtensorPollicisLongus_L 3.9 ['Ulna_L', 'Hand_Capitate_L', 'Hand_Scaphoid_L', 'Hand_Trapezium_L', 'Hand_MC1_L', 'Hand_PP1_L', 'Hand_DP1_L'] {'Ulna_L': 0.5030218362808228} {'Hand_DP1_L': 0.4944806694984436, 'Hand_PP1_L': 0.4999834895133972} 0
+M_FlexorCarpiRadialis_L 19.5 ['Humerus_L', 'Radius_L', 'Hand_Trapezium_L', 'Hand_MC2_L'] {'Humerus_L': 0.507479727268219} {'Hand_MC2_L': 1.0987555980682373, 'Hand_Trapezium_L': 1.4243645668029785, 'Hand_Trapezoid_L': 3.466953754425049} 0
+M_FlexorCarpiUlnarisHumeralHead_L 24.3 ['Humerus_L', 'Ulna_L', 'Hand_Pisiform_L', 'Hand_Triquetrum_L', 'Hand_Hamate_L', 'Hand_MC5_L'] {'Humerus_L': 0.5023845434188843} {'Hand_Hamate_L': 0.498570054769516, 'Hand_MC5_L': 0.49908527731895447, 'Hand_Pisiform_L': 0.4999697506427765} 0
+M_FlexorCarpiUlnarisUlnarHead_L 17.5 ['Ulna_L'] {'Ulna_L': 0.5127206444740295} {'Ulna_L': 0.8229855895042419} 0
+M_FlexorDigitiMinimiBrevis_L 0.6 ['Hand_Hamate_L', 'Hand_MC5_L', 'Hand_Sesamoid_MC5_a_L', 'Hand_PP5_L'] {'Hand_Hamate_L': 0.499888151884079} {'Hand_Sesamoid_MC5_a_L': 0.3734187185764313, 'Hand_PP5_L': 0.49995550513267517} 9
+M_FlexorDigitorumProfundus_L 47.7 ['Ulna_L', 'Radius_L', 'Hand_Capitate_L', 'Hand_Hamate_L', 'Hand_MC5_L', 'Hand_MC4_L', 'Hand_MC3_L', 'Hand_MC2_L'] {'Ulna_L': 0.49813294410705566} {'Hand_MP2_L': 0.4010372459888458, 'Hand_MP3_L': 0.4992750883102417, 'Hand_DP2_L': 0.4998955726623535} 0
+M_FlexorDigitorumSuperficialis_L 57.7 ['Humerus_L', 'Ulna_L', 'Radius_L', 'Hand_Hamate_L', 'Hand_MC5_L', 'Hand_Sesamoid_MC5_a_L', 'Hand_MC4_L', 'Hand_MC3_L'] {'Humerus_L': 0.4958988130092621} {'Hand_MP2_L': 0.4999149441719055, 'Hand_MP3_L': 0.4999568462371826, 'Hand_MP4_L': 0.49995848536491394} 0
+M_FlexorPollicisBrevisSuperficialHead_L 0.8 ['Hand_MC1_L'] {'Hand_Trapezium_L': 5.06884241104126} {'Hand_MC1_L': 0.499369740486145} 0
+M_FlexorPollicisBrevis_L 0.7 ['Hand_Capitate_L', 'Hand_Trapezoid_L', 'Hand_Trapezium_L', 'Hand_MC2_L', 'Hand_MC1_L'] {'Hand_Trapezium_L': 0.49984148144721985, 'Hand_Trapezoid_L': 0.49994170665740967, 'Hand_Capitate_L': 0.49999046325683594} {'Hand_MC1_L': 0.4999631643295288} 0
+M_FlexorPollicisLongus_L 3.9 ['Radius_L', 'Hand_Trapezium_L', 'Hand_MC1_L', 'Hand_PP1_L', 'Hand_DP1_L'] {'Radius_L': 0.5023565292358398} {'Hand_PP1_L': 0.4177507162094116, 'Hand_DP1_L': 0.49996066093444824} 0
+M_Infraspinatus_L 87.8 ['Humerus_L', 'Scapula_L'] {'Humerus_L': 0.49834010004997253} {'Scapula_L': 0.49962282180786133} 0
+M_LevatorScapulae_L 12.2 ['Scapula_L', 'C4', 'C3', 'C2', 'C1'] {'Scapula_L': 0.4779721796512604} {'C1': 0.5440856218338013, 'C2': 1.1209044456481934} 0
+M_Lumbricals_L 1.7 ['Hand_MC4_L', 'Hand_MC5_L', 'Hand_MC3_L', 'Hand_MC2_L', 'Hand_PP4_L', 'Hand_PP5_L', 'Hand_PP3_L', 'Hand_PP2_L'] {'Hand_MC4_L': 0.5806958079338074, 'Hand_MC3_L': 2.0344557762145996, 'Hand_MC5_L': 2.922029972076416} {'Hand_PP2_L': 1.5812652111053467, 'Hand_PP3_L': 1.8659422397613525, 'Hand_PP4_L': 2.351886510848999} 0
+M_OpponensDigitiMinimi_L 0.8 ['Hand_Hamate_L', 'Hand_MC5_L'] {'Hand_Hamate_L': 0.49992161989212036, 'Hand_MC5_L': 1.6055495738983154} {'Hand_MC5_L': 0.7225245237350464} 0
+M_OpponensPollicis_L 1.4 ['Hand_Trapezium_L', 'Hand_MC1_L'] {'Hand_Trapezium_L': 0.49990034103393555} {'Hand_MC1_L': 0.4998154938220978} 0
+M_PalmarInterossei_L 0.5 ['Hand_MC5_L', 'Hand_MC4_L', 'Hand_MC2_L', 'Hand_PP5_L', 'Hand_PP4_L', 'Hand_PP2_L'] {'Hand_MC5_L': 0.4991004467010498, 'Hand_MC4_L': 0.4993651509284973} {'Hand_PP2_L': 0.757644772529602, 'Hand_MC2_L': 1.0864886045455933} 0
+M_PalmarisLongus_L 14.1 ['Humerus_L', 'Radius_L', 'Hand_Hamate_L', 'Hand_MC5_L', 'Hand_Sesamoid_MC5_a_L', 'Hand_PP5_L'] {'Humerus_L': 0.5045663118362427} {'Hand_PP5_L': 1.1127146482467651, 'Hand_MC5_L': 3.7373058795928955, 'Hand_MC3_L': 4.125942230224609} 1
+M_PectoralisMajorAbdominal_L 22.6 ['Humerus_L', 'CC5_L', 'CC7_L', 'CC8_10_L'] {'Humerus_L': 0.4983929693698883} {'CC7_L': 0.4976041316986084, 'CC8_10_L': 0.5355526208877563} 0
+M_PectoralisMajorClavicular_L 41.7 ['Humerus_L', 'Clavicle_L'] {} {'Clavicle_L': 0.4984443187713623, 'CC1_L': 5.734969139099121} 0
+M_PectoralisMajorSternocostal_L 349.4 ['Humerus_L', 'Rib2_L', 'CC1_L', 'Rib3_L', 'Manubrium', 'CC2_L', 'Rib4_L', 'CC3_L'] {'Humerus_L': 0.5736352205276489} {'SternumBody': 0.49349358677864075, 'CC6_L': 0.4986395239830017} 3
+M_PectoralisMinor_L 31.9 ['Scapula_L', 'Rib3_L', 'Rib4_L', 'Rib5_L'] {'Scapula_L': 0.48052674531936646} {'Rib5_L': 0.4801371395587921} 0
+M_PronatorQuadratus_L 5.4 ['Ulna_L', 'Radius_L'] {'Ulna_L': 0.5056538581848145, 'Radius_L': 2.8450653553009033} {'Radius_L': 0.5029265880584717} 0
+M_PronatorTeresHumeralHead_L 10.6 ['Humerus_L', 'Radius_L'] {'Humerus_L': 0.4976653754711151} {'Radius_L': 0.5016381144523621} 0
+M_PronatorTeresUlnarHead_L 4.2 ['Ulna_L', 'Radius_L'] {'Ulna_L': 0.5110393166542053} {'Radius_L': 0.5086802244186401} 0
+M_RhomboidMajor_L 20.0 ['Scapula_L', 'T1', 'T2', 'T3', 'T4'] {'Scapula_L': 0.45222941040992737} {'T4': 0.4798753261566162, 'T3': 2.0051708221435547} 0
+M_RhomboidMinor_L 5.0 ['Scapula_L', 'C7', 'C6'] {'Scapula_L': 0.4847985506057739} {'C6': 0.4997997283935547, 'C7': 0.5200756192207336} 0
+M_SerratusAnterior_L 121.9 ['Rib2_L', 'Rib3_L', 'Clavicle_L', 'Rib4_L', 'Rib5_L', 'Rib6_L', 'Scapula_L', 'Rib7_L'] {'Rib2_L': 0.4939952790737152, 'Rib3_L': 0.8326086401939392} {'Rib8_L': 0.4988308846950531, 'Rib9_L': 0.5001478791236877} 2
+M_Subclavius_L 2.1 ['Clavicle_L', 'Rib1_L', 'CC1_L'] {'Clavicle_L': 0.48340165615081787} {'CC1_L': 0.49075809121131897} 0
+M_Subscapularis_L 37.9 ['Humerus_L', 'Scapula_L', 'Rib4_L', 'Rib5_L', 'Rib6_L', 'Rib7_L'] {'Humerus_L': 0.4927990138530731, 'Scapula_L': 3.51343035697937} {'Rib7_L': 0.500606119632721, 'Scapula_L': 3.725909948348999} 0
+M_Supinator_L 10.0 ['Humerus_L', 'Ulna_L', 'Radius_L'] {'Humerus_L': 0.4891214668750763} {'Radius_L': 0.498649001121521} 0
+M_Supraspinatus_L 29.3 ['Humerus_L', 'Clavicle_L', 'Scapula_L'] {'Humerus_L': 0.5259591937065125, 'Scapula_L': 1.8214654922485352} {'Scapula_L': 0.500541090965271} 0
+M_TeresMajor_L 33.1 ['Humerus_L', 'Scapula_L'] {'Humerus_L': 0.501637876033783} {'Scapula_L': 0.5054085850715637} 0
+M_TeresMinor_L 28.6 ['Humerus_L', 'Scapula_L'] {'Humerus_L': 0.4938674569129944} {'Scapula_L': 0.4988349378108978} 0
+M_TricepsLateralHead_L 119.9 ['Humerus_L', 'Ulna_L'] {'Humerus_L': 0.4964245557785034} {'Ulna_L': 0.5029791593551636, 'Humerus_L': 3.5872700214385986} 0
+M_TricepsLongHead_L 125.2 ['Scapula_L', 'Ulna_L'] {'Scapula_L': 0.49924755096435547} {'Ulna_L': 0.5286814570426941} 0
+M_TricepsMedialHead_L 55.2 ['Humerus_L', 'Ulna_L'] {'Humerus_L': 0.4988120198249817} {'Ulna_L': 0.5273298025131226, 'Humerus_L': 4.9322919845581055} 0
+DONE
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+scripts disabled for "C:\Users\USER\Desktop\coding\claude_code_project\blender\testing_25_11_2026_10_muscles\human_skeleton_muscles_stage1_arms.blend", skipping 'arm_controls_ui.py'
+scripts disabled for "C:\Users\USER\Desktop\coding\claude_code_project\blender\testing_25_11_2026_10_muscles\human_skeleton_muscles_stage1_arms.blend", skipping 'hand_controls_L.py'
+scripts disabled for "C:\Users\USER\Desktop\coding\claude_code_project\blender\testing_25_11_2026_10_muscles\human_skeleton_muscles_stage1_arms.blend", skipping 'hand_controls_R.py'
+scripts disabled for "C:\Users\USER\Desktop\coding\claude_code_project\blender\testing_25_11_2026_10_muscles\human_skeleton_muscles_stage1_arms.blend", skipping 'head_controls_ui.py'
+scripts disabled for "C:\Users\USER\Desktop\coding\claude_code_project\blender\testing_25_11_2026_10_muscles\human_skeleton_muscles_stage1_arms.blend", skipping 'leg_controls_ui.py'
+
+Blender quit

@@ -1,0 +1,5 @@
+Scapula_R moved 0.0 constraints [] drivers False
+Clavicle_R moved 0.0 constraints [] drivers False
+Humerus_R moved 1.1736 constraints [] drivers False
+ArmRig_R bones ['Shoulder', 'Elbow', 'RadiusShift', 'Forearm', 'Static']
+

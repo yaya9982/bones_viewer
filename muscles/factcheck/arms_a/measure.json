@@ -1,0 +1,4247 @@
+{
+ "M_AbductorDigitiMinimi_R": {
+  "nv": 752,
+  "cx": -273.2762904401789,
+  "vol_cm3": 1.679660401463899,
+  "contacts": {
+   "Hand_Pisiform_R": {
+    "n": 16,
+    "dsh": 535.8362555788531
+   },
+   "Hand_MC5_R": {
+    "n": 3,
+    "dsh": 586.1618434827773
+   },
+   "Hand_Sesamoid_MC5_a_R": {
+    "n": 22,
+    "dsh": 589.9943964480333
+   },
+   "Hand_PP5_R": {
+    "n": 82,
+    "dsh": 593.4919165442631
+   }
+  },
+  "prox_end": {
+   "Hand_Pisiform_R": 0.6989232897758484
+  },
+  "dist_end": {
+   "Hand_PP5_R": 0.4999716579914093
+  },
+  "inside_verts": 1,
+  "inside_by": {
+   "Hand_Sesamoid_MC5_a_R": 1
+  },
+  "wrong_side_bones": []
+ },
+ "M_AbductorPollicisBrevis_R": {
+  "nv": 754,
+  "cx": -320.1308895880727,
+  "vol_cm3": 1.4558289762597099,
+  "contacts": {
+   "Hand_Scaphoid_R": {
+    "n": 37,
+    "dsh": 524.8749282437248
+   },
+   "Radius_R": {
+    "n": 44,
+    "dsh": 527.2439400963611
+   },
+   "Hand_Trapezium_R": {
+    "n": 125,
+    "dsh": 529.9459158472972
+   },
+   "Hand_MC1_R": {
+    "n": 24,
+    "dsh": 570.2984434353971
+   }
+  },
+  "prox_end": {
+   "Hand_Scaphoid_R": 0.4999631941318512,
+   "Hand_Trapezium_R": 0.5000167489051819,
+   "Radius_R": 0.5874472260475159
+  },
+  "dist_end": {
+   "Hand_MC1_R": 0.4964936077594757
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_AbductorPollicisLongus_R": {
+  "nv": 1878,
+  "cx": -276.5665848018389,
+  "vol_cm3": 14.375741639635438,
+  "contacts": {
+   "Ulna_R": {
+    "n": 184,
+    "dsh": 390.9582968804874
+   },
+   "Radius_R": {
+    "n": 387,
+    "dsh": 442.59221352106357
+   },
+   "Hand_Trapezium_R": {
+    "n": 26,
+    "dsh": 530.3891824215985
+   },
+   "Hand_MC1_R": {
+    "n": 51,
+    "dsh": 541.6706434545346
+   }
+  },
+  "prox_end": {
+   "Ulna_R": 0.5019245147705078
+  },
+  "dist_end": {
+   "Hand_MC1_R": 0.49901866912841797
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_AdductorPollicisOblique_R": {
+  "nv": 750,
+  "cx": -314.14402532577515,
+  "vol_cm3": 0.9337309645606978,
+  "contacts": {
+   "Hand_Capitate_R": {
+    "n": 14,
+    "dsh": 540.9131680724873
+   },
+   "Hand_Trapezoid_R": {
+    "n": 20,
+    "dsh": 541.2520819316248
+   },
+   "Hand_MC3_R": {
+    "n": 28,
+    "dsh": 546.3273086928425
+   },
+   "Hand_MC2_R": {
+    "n": 188,
+    "dsh": 547.3840314035073
+   },
+   "Hand_MC1_R": {
+    "n": 34,
+    "dsh": 575.1605241128088
+   },
+   "Hand_Sesamoid_MC1_a_R": {
+    "n": 2,
+    "dsh": 576.9094362918253
+   }
+  },
+  "prox_end": {
+   "Hand_Trapezoid_R": 0.4999520182609558,
+   "Hand_Capitate_R": 0.49998238682746887
+  },
+  "dist_end": {
+   "Hand_MC1_R": 0.4979795813560486,
+   "Hand_Sesamoid_MC1_a_R": 0.940920889377594
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_AdductorPollicisTransverse_R": {
+  "nv": 756,
+  "cx": -320.04596241725187,
+  "vol_cm3": 2.466757689470135,
+  "contacts": {
+   "Hand_MC2_R": {
+    "n": 106,
+    "dsh": 560.7116142922429
+   },
+   "Hand_MC3_R": {
+    "n": 134,
+    "dsh": 568.8982878955459
+   },
+   "Hand_MC1_R": {
+    "n": 35,
+    "dsh": 576.4703960268287
+   },
+   "Hand_Sesamoid_MC1_a_R": {
+    "n": 13,
+    "dsh": 579.4881276521875
+   }
+  },
+  "prox_end": {
+   "Hand_MC2_R": 0.49790674448013306,
+   "Hand_MC3_R": 0.5918847918510437
+  },
+  "dist_end": {
+   "Hand_MC3_R": 0.5162607431411743
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_Anconeus_R": {
+  "nv": 1280,
+  "cx": -220.12410156894475,
+  "vol_cm3": 6.442805666089362,
+  "contacts": {
+   "Humerus_R": {
+    "n": 42,
+    "dsh": 282.2007521625114
+   },
+   "Ulna_R": {
+    "n": 397,
+    "dsh": 330.8666100364595
+   }
+  },
+  "prox_end": {
+   "Humerus_R": 0.5029177665710449,
+   "Ulna_R": 3.8230767250061035
+  },
+  "dist_end": {
+   "Ulna_R": 0.49849170446395874
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_BicepsLongHead_R": {
+  "nv": 1428,
+  "cx": -192.96151934927252,
+  "vol_cm3": 84.61674856658587,
+  "contacts": {
+   "Scapula_R": {
+    "n": 10,
+    "dsh": 25.057537139373355
+   },
+   "Humerus_R": {
+    "n": 168,
+    "dsh": 65.22980093609806
+   },
+   "Radius_R": {
+    "n": 23,
+    "dsh": 327.1804379791919
+   }
+  },
+  "prox_end": {
+   "Humerus_R": 0.5295677781105042
+  },
+  "dist_end": {
+   "Radius_R": 0.50534588098526
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_BicepsShortHead_R": {
+  "nv": 1856,
+  "cx": -175.32314071913476,
+  "vol_cm3": 65.35703655890411,
+  "contacts": {
+   "Scapula_R": {
+    "n": 7,
+    "dsh": 35.818299876191624
+   },
+   "Humerus_R": {
+    "n": 60,
+    "dsh": 77.81317110142159
+   }
+  },
+  "prox_end": {
+   "Scapula_R": 0.6415281891822815,
+   "Humerus_R": 2.145869255065918
+  },
+  "dist_end": {},
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_Brachialis_R": {
+  "nv": 1744,
+  "cx": -204.03345532441904,
+  "vol_cm3": 65.48506219557565,
+  "contacts": {
+   "Humerus_R": {
+    "n": 507,
+    "dsh": 200.95262972669428
+   },
+   "Radius_R": {
+    "n": 13,
+    "dsh": 306.5642705145653
+   },
+   "Ulna_R": {
+    "n": 80,
+    "dsh": 317.44330261326525
+   }
+  },
+  "prox_end": {
+   "Humerus_R": 0.49576595425605774
+  },
+  "dist_end": {
+   "Ulna_R": 0.49958574771881104,
+   "Radius_R": 3.0148186683654785
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_Brachioradialis_R": {
+  "nv": 4876,
+  "cx": -254.46130871357147,
+  "vol_cm3": 70.4470126121056,
+  "contacts": {
+   "Humerus_R": {
+    "n": 140,
+    "dsh": 236.33298039593652
+   },
+   "Radius_R": {
+    "n": 206,
+    "dsh": 498.7610601217919
+   }
+  },
+  "prox_end": {
+   "Humerus_R": 0.4992705285549164
+  },
+  "dist_end": {
+   "Radius_R": 0.4933054745197296
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_Coracobrachialis_R": {
+  "nv": 752,
+  "cx": -156.03848604207977,
+  "vol_cm3": 19.198396086301308,
+  "contacts": {
+   "Scapula_R": {
+    "n": 10,
+    "dsh": 40.13658186327482
+   },
+   "Humerus_R": {
+    "n": 76,
+    "dsh": 144.12037506322056
+   }
+  },
+  "prox_end": {
+   "Scapula_R": 0.5455927848815918
+  },
+  "dist_end": {
+   "Humerus_R": 0.5131749510765076
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_DeltoidAcromial_R": {
+  "nv": 1302,
+  "cx": -191.7862202714665,
+  "vol_cm3": 86.6338906094457,
+  "contacts": {
+   "Scapula_R": {
+    "n": 123,
+    "dsh": 12.164327412402328
+   },
+   "Humerus_R": {
+    "n": 86,
+    "dsh": 107.84645188633272
+   }
+  },
+  "prox_end": {
+   "Scapula_R": 0.5076081156730652,
+   "Humerus_R": 5.223115921020508
+  },
+  "dist_end": {
+   "Humerus_R": 0.5064268112182617
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_DeltoidClavicular_R": {
+  "nv": 2208,
+  "cx": -154.5721270798611,
+  "vol_cm3": 49.621051305284745,
+  "contacts": {
+   "Scapula_R": {
+    "n": 137,
+    "dsh": 35.36223725378016
+   },
+   "Clavicle_R": {
+    "n": 246,
+    "dsh": 50.48912245889033
+   },
+   "Humerus_R": {
+    "n": 69,
+    "dsh": 106.62184282618648
+   }
+  },
+  "prox_end": {
+   "Scapula_R": 3.8708696365356445
+  },
+  "dist_end": {
+   "Humerus_R": 0.49955564737319946
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_DeltoidSpinal_R": {
+  "nv": 1900,
+  "cx": -170.51690781979184,
+  "vol_cm3": 157.18442160559314,
+  "contacts": {
+   "Scapula_R": {
+    "n": 275,
+    "dsh": 66.47502242650668
+   },
+   "Humerus_R": {
+    "n": 95,
+    "dsh": 118.3802541229574
+   }
+  },
+  "prox_end": {
+   "Scapula_R": 0.5018184185028076
+  },
+  "dist_end": {
+   "Humerus_R": 0.5144421458244324
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_DorsalInterossei_R": {
+  "nv": 2624,
+  "cx": -312.0495158065928,
+  "vol_cm3": 3.276605143275357,
+  "contacts": {
+   "Hand_MC1_R": {
+    "n": 43,
+    "dsh": 548.4052443723018
+   },
+   "Hand_MC5_R": {
+    "n": 89,
+    "dsh": 570.0206542170826
+   },
+   "Hand_MC2_R": {
+    "n": 470,
+    "dsh": 577.3360968774538
+   },
+   "Hand_MC4_R": {
+    "n": 270,
+    "dsh": 578.146903413595
+   },
+   "Hand_MC3_R": {
+    "n": 330,
+    "dsh": 581.7550796083015
+   },
+   "Hand_PP4_R": {
+    "n": 39,
+    "dsh": 600.3632837506537
+   },
+   "Hand_PP3_R": {
+    "n": 62,
+    "dsh": 606.3202383349052
+   },
+   "Hand_PP2_R": {
+    "n": 67,
+    "dsh": 610.9154796135173
+   }
+  },
+  "prox_end": {
+   "Hand_MC1_R": 0.49747636914253235,
+   "Hand_MC2_R": 0.7064789533615112
+  },
+  "dist_end": {
+   "Hand_PP2_R": 0.49916934967041016,
+   "Hand_PP3_R": 0.4998781383037567
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_ExtensorCarpiRadialisBrevis_R": {
+  "nv": 2104,
+  "cx": -265.529661435818,
+  "vol_cm3": 17.853012657605543,
+  "contacts": {
+   "Humerus_R": {
+    "n": 76,
+    "dsh": 275.5774266249056
+   },
+   "Radius_R": {
+    "n": 317,
+    "dsh": 466.4414657696019
+   },
+   "Hand_Trapezium_R": {
+    "n": 2,
+    "dsh": 523.7250729705493
+   },
+   "Hand_Scaphoid_R": {
+    "n": 25,
+    "dsh": 525.4231234953437
+   },
+   "Hand_Capitate_R": {
+    "n": 1,
+    "dsh": 528.5869089520774
+   },
+   "Hand_Trapezoid_R": {
+    "n": 37,
+    "dsh": 534.9265163101092
+   },
+   "Hand_MC3_R": {
+    "n": 51,
+    "dsh": 543.5444240056288
+   }
+  },
+  "prox_end": {
+   "Humerus_R": 0.5005043148994446
+  },
+  "dist_end": {
+   "Hand_MC3_R": 0.49749407172203064,
+   "Hand_Trapezoid_R": 0.49999943375587463
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_ExtensorCarpiRadialisLongus_R": {
+  "nv": 2476,
+  "cx": -265.6534482365375,
+  "vol_cm3": 22.68783742954733,
+  "contacts": {
+   "Humerus_R": {
+    "n": 156,
+    "dsh": 258.970063686612
+   },
+   "Radius_R": {
+    "n": 172,
+    "dsh": 496.0398612928697
+   },
+   "Hand_Scaphoid_R": {
+    "n": 33,
+    "dsh": 524.12686078491
+   },
+   "Hand_Trapezium_R": {
+    "n": 31,
+    "dsh": 526.4649444153172
+   },
+   "Hand_Trapezoid_R": {
+    "n": 28,
+    "dsh": 536.9797888552291
+   },
+   "Hand_MC2_R": {
+    "n": 33,
+    "dsh": 545.2356694659918
+   }
+  },
+  "prox_end": {
+   "Humerus_R": 0.4957462549209595
+  },
+  "dist_end": {
+   "Hand_MC2_R": 0.4995352029800415,
+   "Hand_Trapezoid_R": 0.5571630001068115,
+   "Hand_Trapezium_R": 1.1077179908752441
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_ExtensorCarpiUlnaris_R": {
+  "nv": 3396,
+  "cx": -249.44116771045645,
+  "vol_cm3": 15.096309730089596,
+  "contacts": {
+   "Humerus_R": {
+    "n": 59,
+    "dsh": 285.44261167821554
+   },
+   "Ulna_R": {
+    "n": 724,
+    "dsh": 430.76507564842456
+   },
+   "Hand_Triquetrum_R": {
+    "n": 105,
+    "dsh": 527.4196940259837
+   },
+   "Hand_Hamate_R": {
+    "n": 9,
+    "dsh": 536.0059474237484
+   },
+   "Hand_MC5_R": {
+    "n": 80,
+    "dsh": 545.2805657408544
+   }
+  },
+  "prox_end": {
+   "Humerus_R": 0.5027285814285278
+  },
+  "dist_end": {
+   "Hand_MC5_R": 0.49910709261894226,
+   "Hand_Hamate_R": 1.1195590496063232,
+   "Hand_Triquetrum_R": 4.072947978973389
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_ExtensorDigitiMinimi_R": {
+  "nv": 1438,
+  "cx": -255.9283765574324,
+  "vol_cm3": 5.721118056504609,
+  "contacts": {
+   "Humerus_R": {
+    "n": 25,
+    "dsh": 291.71637782229254
+   },
+   "Hand_Lunate_R": {
+    "n": 44,
+    "dsh": 518.8668309918776
+   },
+   "Hand_Triquetrum_R": {
+    "n": 34,
+    "dsh": 525.8768813278613
+   },
+   "Hand_Hamate_R": {
+    "n": 22,
+    "dsh": 533.3757272401199
+   },
+   "Hand_MC5_R": {
+    "n": 85,
+    "dsh": 574.955815258355
+   },
+   "Hand_PP5_R": {
+    "n": 29,
+    "dsh": 597.906367539796
+   }
+  },
+  "prox_end": {
+   "Humerus_R": 0.5132305026054382,
+   "Radius_R": 3.8368070125579834
+  },
+  "dist_end": {
+   "Hand_MC5_R": 0.49899744987487793,
+   "Hand_PP5_R": 0.5000159740447998
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_ExtensorDigitorum_R": {
+  "nv": 4304,
+  "cx": -284.34321193585384,
+  "vol_cm3": 24.99084813717137,
+  "contacts": {
+   "Humerus_R": {
+    "n": 31,
+    "dsh": 284.3865042513069
+   },
+   "Hand_Scaphoid_R": {
+    "n": 46,
+    "dsh": 518.3332148885162
+   },
+   "Hand_Lunate_R": {
+    "n": 107,
+    "dsh": 520.611177068419
+   },
+   "Hand_Capitate_R": {
+    "n": 130,
+    "dsh": 527.0197043966938
+   },
+   "Hand_Hamate_R": {
+    "n": 84,
+    "dsh": 533.0805099730529
+   },
+   "Hand_Trapezoid_R": {
+    "n": 13,
+    "dsh": 537.3325513905111
+   },
+   "Hand_MC4_R": {
+    "n": 137,
+    "dsh": 571.0692434598262
+   },
+   "Hand_MC3_R": {
+    "n": 249,
+    "dsh": 574.4432988162926
+   },
+   "Hand_MC5_R": {
+    "n": 24,
+    "dsh": 583.0710577657441
+   },
+   "Hand_MC2_R": {
+    "n": 54,
+    "dsh": 591.1821142422707
+   },
+   "Hand_PP5_R": {
+    "n": 11,
+    "dsh": 622.2027410802058
+   },
+   "Hand_PP3_R": {
+    "n": 94,
+    "dsh": 629.8480419907378
+   },
+   "Hand_MP5_R": {
+    "n": 32,
+    "dsh": 630.079632795274
+   },
+   "Hand_PP4_R": {
+    "n": 32,
+    "dsh": 633.690722544319
+   },
+   "Hand_MP4_R": {
+    "n": 47,
+    "dsh": 643.3098088030066
+   },
+   "Hand_PP2_R": {
+    "n": 43,
+    "dsh": 643.5183069245254
+   },
+   "Hand_MP3_R": {
+    "n": 11,
+    "dsh": 647.6565219580391
+   },
+   "Hand_MP2_R": {
+    "n": 43,
+    "dsh": 650.3198745772206
+   }
+  },
+  "prox_end": {
+   "Humerus_R": 0.506216824054718
+  },
+  "dist_end": {
+   "Hand_PP2_R": 0.4851891100406647,
+   "Hand_MP2_R": 0.49361154437065125,
+   "Hand_PP3_R": 0.4983530640602112
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_ExtensorIndicis_R": {
+  "nv": 754,
+  "cx": -301.2779781135387,
+  "vol_cm3": 2.5039784173517647,
+  "contacts": {
+   "Ulna_R": {
+    "n": 100,
+    "dsh": 483.99903417575496
+   },
+   "Radius_R": {
+    "n": 21,
+    "dsh": 515.892813366078
+   },
+   "Hand_Lunate_R": {
+    "n": 22,
+    "dsh": 518.7097275135898
+   },
+   "Hand_Scaphoid_R": {
+    "n": 15,
+    "dsh": 519.3091269913149
+   },
+   "Hand_Capitate_R": {
+    "n": 50,
+    "dsh": 522.7809976619154
+   },
+   "Hand_Trapezoid_R": {
+    "n": 16,
+    "dsh": 538.3029790944016
+   },
+   "Hand_MC3_R": {
+    "n": 4,
+    "dsh": 542.8612081957815
+   },
+   "Hand_MC2_R": {
+    "n": 94,
+    "dsh": 583.4367687132648
+   },
+   "Hand_PP2_R": {
+    "n": 29,
+    "dsh": 633.0137851458455
+   },
+   "Hand_MP2_R": {
+    "n": 48,
+    "dsh": 657.6604723973495
+   },
+   "Hand_DP2_R": {
+    "n": 4,
+    "dsh": 668.6171177416111
+   }
+  },
+  "prox_end": {
+   "Ulna_R": 0.5077835917472839
+  },
+  "dist_end": {
+   "Hand_MP2_R": 0.4345759451389313,
+   "Hand_DP2_R": 0.49999403953552246
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_ExtensorPollicisBrevis_R": {
+  "nv": 1000,
+  "cx": -297.87051022052765,
+  "vol_cm3": 3.1117863306829827,
+  "contacts": {
+   "Radius_R": {
+    "n": 124,
+    "dsh": 477.2324406689388
+   },
+   "Hand_Scaphoid_R": {
+    "n": 40,
+    "dsh": 520.5819888101536
+   },
+   "Hand_Trapezium_R": {
+    "n": 61,
+    "dsh": 528.673270081046
+   },
+   "Hand_MC1_R": {
+    "n": 108,
+    "dsh": 563.4991617296357
+   },
+   "Hand_PP1_R": {
+    "n": 21,
+    "dsh": 578.1512125074821
+   }
+  },
+  "prox_end": {
+   "Ulna_R": 3.2997844219207764,
+   "Radius_R": 5.478641510009766
+  },
+  "dist_end": {
+   "Hand_MC1_R": 0.3977977931499481,
+   "Hand_PP1_R": 0.49998602271080017
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_ExtensorPollicisLongus_R": {
+  "nv": 1332,
+  "cx": -292.5104348397291,
+  "vol_cm3": 3.942987330731284,
+  "contacts": {
+   "Ulna_R": {
+    "n": 251,
+    "dsh": 434.8114134760429
+   },
+   "Hand_Capitate_R": {
+    "n": 5,
+    "dsh": 519.2037425504009
+   },
+   "Hand_Scaphoid_R": {
+    "n": 40,
+    "dsh": 522.7642265743717
+   },
+   "Hand_Trapezium_R": {
+    "n": 48,
+    "dsh": 532.755481441433
+   },
+   "Hand_MC1_R": {
+    "n": 77,
+    "dsh": 563.3377036659462
+   },
+   "Hand_PP1_R": {
+    "n": 90,
+    "dsh": 593.096661225631
+   },
+   "Hand_DP1_R": {
+    "n": 22,
+    "dsh": 606.4054966861136
+   }
+  },
+  "prox_end": {
+   "Ulna_R": 0.49658986926078796
+  },
+  "dist_end": {
+   "Hand_DP1_R": 0.49996790289878845,
+   "Hand_PP1_R": 0.49998757243156433
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_FlexorCarpiRadialis_R": {
+  "nv": 1152,
+  "cx": -241.57745783062032,
+  "vol_cm3": 19.485164043264867,
+  "contacts": {
+   "Humerus_R": {
+    "n": 19,
+    "dsh": 278.91866638410784
+   },
+   "Radius_R": {
+    "n": 28,
+    "dsh": 520.8296217470709
+   },
+   "Hand_Trapezium_R": {
+    "n": 2,
+    "dsh": 536.7929053056995
+   },
+   "Hand_MC2_R": {
+    "n": 2,
+    "dsh": 545.141876499289
+   }
+  },
+  "prox_end": {
+   "Humerus_R": 0.5000024437904358
+  },
+  "dist_end": {
+   "Hand_MC2_R": 1.163103699684143,
+   "Hand_Trapezium_R": 1.3124988079071045,
+   "Hand_Trapezoid_R": 3.4726390838623047
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_FlexorCarpiUlnarisHumeralHead_R": {
+  "nv": 2654,
+  "cx": -220.29469628799384,
+  "vol_cm3": 24.31360258909959,
+  "contacts": {
+   "Humerus_R": {
+    "n": 64,
+    "dsh": 287.0175758869705
+   },
+   "Ulna_R": {
+    "n": 136,
+    "dsh": 504.84517809728294
+   },
+   "Hand_Pisiform_R": {
+    "n": 86,
+    "dsh": 532.7241323195728
+   },
+   "Hand_Triquetrum_R": {
+    "n": 9,
+    "dsh": 534.7034669201914
+   },
+   "Hand_Hamate_R": {
+    "n": 17,
+    "dsh": 535.6011825145259
+   },
+   "Hand_MC5_R": {
+    "n": 29,
+    "dsh": 540.2886840207532
+   }
+  },
+  "prox_end": {
+   "Humerus_R": 0.5029338598251343
+  },
+  "dist_end": {
+   "Hand_Pisiform_R": 0.3741801977157593,
+   "Hand_MC5_R": 0.49936991930007935,
+   "Hand_Hamate_R": 0.49977394938468933
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_FlexorCarpiUlnarisUlnarHead_R": {
+  "nv": 1540,
+  "cx": -223.77243709641618,
+  "vol_cm3": 17.52034023374243,
+  "contacts": {
+   "Ulna_R": {
+    "n": 398,
+    "dsh": 362.6900336965443
+   }
+  },
+  "prox_end": {
+   "Ulna_R": 0.5064718127250671
+  },
+  "dist_end": {
+   "Ulna_R": 0.8786124587059021
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_FlexorDigitiMinimiBrevis_R": {
+  "nv": 752,
+  "cx": -278.06485491864225,
+  "vol_cm3": 0.5582495456738483,
+  "contacts": {
+   "Hand_Hamate_R": {
+    "n": 44,
+    "dsh": 539.0554678231864
+   },
+   "Hand_MC5_R": {
+    "n": 66,
+    "dsh": 585.5487650389316
+   },
+   "Hand_Sesamoid_MC5_a_R": {
+    "n": 49,
+    "dsh": 590.2814713804635
+   },
+   "Hand_PP5_R": {
+    "n": 27,
+    "dsh": 592.9929511172248
+   }
+  },
+  "prox_end": {
+   "Hand_Hamate_R": 0.49966487288475037
+  },
+  "dist_end": {
+   "Hand_Sesamoid_MC5_a_R": 0.46291878819465637,
+   "Hand_PP5_R": 0.4999547302722931
+  },
+  "inside_verts": 8,
+  "inside_by": {
+   "Hand_Sesamoid_MC5_a_R": 8
+  },
+  "wrong_side_bones": []
+ },
+ "M_FlexorDigitorumProfundus_R": {
+  "nv": 4826,
+  "cx": -276.7810519773882,
+  "vol_cm3": 47.71112773530406,
+  "contacts": {
+   "Ulna_R": {
+    "n": 468,
+    "dsh": 390.69146488969227
+   },
+   "Radius_R": {
+    "n": 210,
+    "dsh": 432.99585770710866
+   },
+   "Hand_Lunate_R": {
+    "n": 1,
+    "dsh": 525.4370126009983
+   },
+   "Hand_Capitate_R": {
+    "n": 34,
+    "dsh": 532.930209542225
+   },
+   "Hand_Hamate_R": {
+    "n": 94,
+    "dsh": 536.942460800531
+   },
+   "Hand_MC5_R": {
+    "n": 31,
+    "dsh": 570.2240849888938
+   },
+   "Hand_MC4_R": {
+    "n": 32,
+    "dsh": 592.6576174133571
+   },
+   "Hand_MC3_R": {
+    "n": 38,
+    "dsh": 598.8132099998136
+   },
+   "Hand_MC2_R": {
+    "n": 44,
+    "dsh": 605.3361122979704
+   },
+   "Hand_PP5_R": {
+    "n": 67,
+    "dsh": 610.9606637283091
+   },
+   "Hand_PP4_R": {
+    "n": 117,
+    "dsh": 615.2946881980479
+   },
+   "Hand_PP2_R": {
+    "n": 140,
+    "dsh": 625.6861764840355
+   },
+   "Hand_PP3_R": {
+    "n": 153,
+    "dsh": 626.4031226720036
+   },
+   "Hand_MP5_R": {
+    "n": 67,
+    "dsh": 633.9654999897504
+   },
+   "Hand_DP5_R": {
+    "n": 16,
+    "dsh": 645.1825685954913
+   },
+   "Hand_MP4_R": {
+    "n": 88,
+    "dsh": 647.5467560977218
+   },
+   "Hand_MP2_R": {
+    "n": 99,
+    "dsh": 654.782282489113
+   },
+   "Hand_MP3_R": {
+    "n": 112,
+    "dsh": 657.9262765508389
+   },
+   "Hand_DP4_R": {
+    "n": 29,
+    "dsh": 663.1279502369465
+   },
+   "Hand_DP2_R": {
+    "n": 6,
+    "dsh": 664.7543506402147
+   },
+   "Hand_DP3_R": {
+    "n": 8,
+    "dsh": 671.3632798904711
+   }
+  },
+  "prox_end": {
+   "Ulna_R": 0.4972057044506073
+  },
+  "dist_end": {
+   "Hand_MP2_R": 0.38303282856941223,
+   "Hand_MP3_R": 0.49980828166007996,
+   "Hand_DP4_R": 0.49991506338119507
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_FlexorDigitorumSuperficialis_R": {
+  "nv": 9566,
+  "cx": -257.22534361679186,
+  "vol_cm3": 57.66047479232764,
+  "contacts": {
+   "Humerus_R": {
+    "n": 144,
+    "dsh": 289.9940894351574
+   },
+   "Ulna_R": {
+    "n": 60,
+    "dsh": 312.9528767733254
+   },
+   "Radius_R": {
+    "n": 246,
+    "dsh": 403.78865787550757
+   },
+   "Hand_Hamate_R": {
+    "n": 96,
+    "dsh": 541.9270945035187
+   },
+   "Hand_MC5_R": {
+    "n": 35,
+    "dsh": 586.6162735772579
+   },
+   "Hand_Sesamoid_MC5_a_R": {
+    "n": 1,
+    "dsh": 590.6947708562853
+   },
+   "Hand_MC4_R": {
+    "n": 11,
+    "dsh": 592.2872703584634
+   },
+   "Hand_MC3_R": {
+    "n": 26,
+    "dsh": 598.1041744324045
+   },
+   "Hand_PP5_R": {
+    "n": 47,
+    "dsh": 604.6235735861378
+   },
+   "Hand_MC2_R": {
+    "n": 70,
+    "dsh": 605.6465725315724
+   },
+   "Hand_PP4_R": {
+    "n": 69,
+    "dsh": 618.119183691163
+   },
+   "Hand_PP3_R": {
+    "n": 62,
+    "dsh": 626.2774432314179
+   },
+   "Hand_MP5_R": {
+    "n": 58,
+    "dsh": 627.434457792434
+   },
+   "Hand_PP2_R": {
+    "n": 79,
+    "dsh": 629.7869606574545
+   },
+   "Hand_MP4_R": {
+    "n": 34,
+    "dsh": 638.6131703772734
+   },
+   "Hand_MP2_R": {
+    "n": 33,
+    "dsh": 646.3063925438653
+   },
+   "Hand_MP3_R": {
+    "n": 36,
+    "dsh": 647.405664477166
+   }
+  },
+  "prox_end": {
+   "Humerus_R": 0.49000227451324463
+  },
+  "dist_end": {
+   "Hand_MP4_R": 0.49995681643486023,
+   "Hand_MP2_R": 0.4999625086784363,
+   "Hand_MP3_R": 0.4999832212924957
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_FlexorPollicisBrevisSuperficialHead_R": {
+  "nv": 753,
+  "cx": -319.75913922466924,
+  "vol_cm3": 0.8093987639561597,
+  "contacts": {
+   "Hand_MC1_R": {
+    "n": 56,
+    "dsh": 573.1576036955389
+   }
+  },
+  "prox_end": {
+   "Hand_Trapezium_R": 5.300238609313965
+  },
+  "dist_end": {
+   "Hand_MC1_R": 0.49967995285987854
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_FlexorPollicisBrevis_R": {
+  "nv": 752,
+  "cx": -317.8211068536373,
+  "vol_cm3": 0.7143599000621703,
+  "contacts": {
+   "Hand_Capitate_R": {
+    "n": 28,
+    "dsh": 539.2101052192016
+   },
+   "Hand_Trapezoid_R": {
+    "n": 37,
+    "dsh": 540.0711978549048
+   },
+   "Hand_Trapezium_R": {
+    "n": 52,
+    "dsh": 540.4682423542956
+   },
+   "Hand_MC2_R": {
+    "n": 14,
+    "dsh": 543.7780698550745
+   },
+   "Hand_MC1_R": {
+    "n": 58,
+    "dsh": 566.4122652869662
+   }
+  },
+  "prox_end": {
+   "Hand_Trapezium_R": 0.3167431950569153,
+   "Hand_Trapezoid_R": 0.4999375343322754,
+   "Hand_Capitate_R": 0.4999759793281555
+  },
+  "dist_end": {
+   "Hand_MC1_R": 0.4990825355052948
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_FlexorPollicisLongus_R": {
+  "nv": 1448,
+  "cx": -290.32319726535627,
+  "vol_cm3": 3.9285082352137453,
+  "contacts": {
+   "Radius_R": {
+    "n": 511,
+    "dsh": 434.9854268815417
+   },
+   "Hand_Trapezium_R": {
+    "n": 59,
+    "dsh": 535.7736662148882
+   },
+   "Hand_MC1_R": {
+    "n": 133,
+    "dsh": 562.6753194690759
+   },
+   "Hand_PP1_R": {
+    "n": 81,
+    "dsh": 592.5800989038534
+   },
+   "Hand_DP1_R": {
+    "n": 5,
+    "dsh": 605.003857942735
+   }
+  },
+  "prox_end": {
+   "Radius_R": 0.5122299790382385
+  },
+  "dist_end": {
+   "Hand_PP1_R": 0.4082930386066437,
+   "Hand_DP1_R": 0.5000090599060059
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_Infraspinatus_R": {
+  "nv": 810,
+  "cx": -110.98159529084776,
+  "vol_cm3": 87.86833292178275,
+  "contacts": {
+   "Humerus_R": {
+    "n": 75,
+    "dsh": 24.114013223447518
+   },
+   "Scapula_R": {
+    "n": 519,
+    "dsh": 107.69366988153354
+   }
+  },
+  "prox_end": {
+   "Humerus_R": 0.49326497316360474
+  },
+  "dist_end": {
+   "Scapula_R": 0.49887698888778687
+  },
+  "inside_verts": 1,
+  "inside_by": {
+   "Scapula_R": 1
+  },
+  "wrong_side_bones": []
+ },
+ "M_LevatorScapulae_R": {
+  "nv": 4720,
+  "cx": -44.20982157827308,
+  "vol_cm3": 12.25377290792035,
+  "contacts": {
+   "Scapula_R": {
+    "n": 357,
+    "dsh": 107.15823523947971
+   },
+   "C4": {
+    "n": 49,
+    "dsh": 156.6335037182191
+   },
+   "C3": {
+    "n": 54,
+    "dsh": 163.07722382962228
+   },
+   "C2": {
+    "n": 8,
+    "dsh": 174.6401947412992
+   },
+   "C1": {
+    "n": 29,
+    "dsh": 175.3857906062253
+   }
+  },
+  "prox_end": {
+   "Scapula_R": 0.4691092371940613
+  },
+  "dist_end": {
+   "C1": 0.590310275554657,
+   "C2": 1.1554155349731445
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_Lumbricals_R": {
+  "nv": 2676,
+  "cx": -308.7164634234524,
+  "vol_cm3": 1.7386970536146042,
+  "contacts": {
+   "Hand_MC4_R": {
+    "n": 81,
+    "dsh": 576.6157197074353
+   },
+   "Hand_MC5_R": {
+    "n": 79,
+    "dsh": 588.840935854202
+   },
+   "Hand_MC3_R": {
+    "n": 7,
+    "dsh": 597.187415304869
+   },
+   "Hand_MC2_R": {
+    "n": 28,
+    "dsh": 600.6944457499407
+   },
+   "Hand_PP4_R": {
+    "n": 157,
+    "dsh": 604.3315458887981
+   },
+   "Hand_PP5_R": {
+    "n": 71,
+    "dsh": 607.7566503433764
+   },
+   "Hand_PP3_R": {
+    "n": 89,
+    "dsh": 608.9391452962054
+   },
+   "Hand_PP2_R": {
+    "n": 70,
+    "dsh": 612.2008252646907
+   }
+  },
+  "prox_end": {
+   "Hand_MC4_R": 0.5730050206184387,
+   "Hand_MC3_R": 2.022502899169922,
+   "Hand_MC5_R": 2.87347412109375
+  },
+  "dist_end": {
+   "Hand_PP2_R": 1.5636368989944458,
+   "Hand_PP3_R": 1.9809606075286865,
+   "Hand_PP4_R": 2.3471994400024414
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_OpponensDigitiMinimi_R": {
+  "nv": 752,
+  "cx": -279.441838806614,
+  "vol_cm3": 0.7764941820653136,
+  "contacts": {
+   "Hand_Hamate_R": {
+    "n": 49,
+    "dsh": 541.9746372029888
+   },
+   "Hand_MC5_R": {
+    "n": 248,
+    "dsh": 560.3974928162733
+   }
+  },
+  "prox_end": {
+   "Hand_Hamate_R": 0.5000039935112,
+   "Hand_MC5_R": 2.1035280227661133
+  },
+  "dist_end": {
+   "Hand_MC5_R": 0.5452351570129395
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_OpponensPollicis_R": {
+  "nv": 953,
+  "cx": -318.1035252207849,
+  "vol_cm3": 1.43496248485292,
+  "contacts": {
+   "Hand_Trapezium_R": {
+    "n": 183,
+    "dsh": 535.8828260361884
+   },
+   "Hand_MC1_R": {
+    "n": 271,
+    "dsh": 548.3777218921664
+   }
+  },
+  "prox_end": {
+   "Hand_Trapezium_R": 0.5000298619270325
+  },
+  "dist_end": {
+   "Hand_MC1_R": 0.4990842044353485
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_PalmarInterossei_R": {
+  "nv": 974,
+  "cx": -302.5946480354,
+  "vol_cm3": 0.47568798266552137,
+  "contacts": {
+   "Hand_MC5_R": {
+    "n": 170,
+    "dsh": 575.9739427813396
+   },
+   "Hand_MC4_R": {
+    "n": 171,
+    "dsh": 579.8207355148597
+   },
+   "Hand_MC2_R": {
+    "n": 220,
+    "dsh": 591.3276028977598
+   },
+   "Hand_PP5_R": {
+    "n": 26,
+    "dsh": 595.2993569993679
+   },
+   "Hand_PP4_R": {
+    "n": 13,
+    "dsh": 598.7286054732191
+   },
+   "Hand_PP2_R": {
+    "n": 16,
+    "dsh": 612.5666254086952
+   }
+  },
+  "prox_end": {
+   "Hand_MC5_R": 0.4976031482219696,
+   "Hand_MC4_R": 0.49963560700416565
+  },
+  "dist_end": {
+   "Hand_PP2_R": 0.771440327167511,
+   "Hand_MC2_R": 1.3475830554962158
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_PalmarisLongus_R": {
+  "nv": 4954,
+  "cx": -258.98987984568254,
+  "vol_cm3": 14.12638413774879,
+  "contacts": {
+   "Humerus_R": {
+    "n": 35,
+    "dsh": 280.48275322817443
+   },
+   "Radius_R": {
+    "n": 4,
+    "dsh": 522.0739974564291
+   },
+   "Hand_Hamate_R": {
+    "n": 50,
+    "dsh": 545.0251218453761
+   },
+   "Hand_MC5_R": {
+    "n": 11,
+    "dsh": 587.5782749785338
+   },
+   "Hand_Sesamoid_MC5_a_R": {
+    "n": 24,
+    "dsh": 590.4196702236685
+   },
+   "Hand_PP5_R": {
+    "n": 4,
+    "dsh": 592.9857146881731
+   }
+  },
+  "prox_end": {
+   "Humerus_R": 0.5032104849815369
+  },
+  "dist_end": {
+   "Hand_PP5_R": 1.0700294971466064,
+   "Hand_MC3_R": 4.090670585632324,
+   "Hand_MC2_R": 4.675593852996826
+  },
+  "inside_verts": 1,
+  "inside_by": {
+   "Hand_Sesamoid_MC5_a_R": 1
+  },
+  "wrong_side_bones": []
+ },
+ "M_PectoralisMajorAbdominal_R": {
+  "nv": 1538,
+  "cx": -115.79958464761394,
+  "vol_cm3": 21.525899592946875,
+  "contacts": {
+   "Humerus_R": {
+    "n": 35,
+    "dsh": 69.0986029216754
+   },
+   "CC7_R": {
+    "n": 121,
+    "dsh": 268.63321114527383
+   },
+   "CC8_10_R": {
+    "n": 1,
+    "dsh": 275.8594571644141
+   }
+  },
+  "prox_end": {
+   "Humerus_R": 0.5041484236717224
+  },
+  "dist_end": {
+   "CC7_R": 0.497979998588562,
+   "CC8_10_R": 0.49936288595199585
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_PectoralisMajorClavicular_R": {
+  "nv": 1848,
+  "cx": -120.88809437138629,
+  "vol_cm3": 41.65889688370606,
+  "contacts": {
+   "Humerus_R": {
+    "n": 76,
+    "dsh": 80.99679391479381
+   },
+   "Clavicle_R": {
+    "n": 194,
+    "dsh": 109.7749168740504
+   }
+  },
+  "prox_end": {},
+  "dist_end": {
+   "Clavicle_R": 0.5014492869377136,
+   "CC1_R": 5.972808837890625
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_PectoralisMajorSternocostal_R": {
+  "nv": 7116,
+  "cx": -88.82502200118067,
+  "vol_cm3": 351.38441514837695,
+  "contacts": {
+   "Humerus_R": {
+    "n": 60,
+    "dsh": 76.6948687656808
+   },
+   "Rib2_R": {
+    "n": 84,
+    "dsh": 143.15142861741703
+   },
+   "Rib3_R": {
+    "n": 154,
+    "dsh": 151.65800911880967
+   },
+   "CC1_R": {
+    "n": 6,
+    "dsh": 152.64490499560915
+   },
+   "CC2_R": {
+    "n": 117,
+    "dsh": 169.10204985508005
+   },
+   "Manubrium": {
+    "n": 134,
+    "dsh": 169.19639130421953
+   },
+   "Rib4_R": {
+    "n": 138,
+    "dsh": 174.5450608986948
+   },
+   "CC3_R": {
+    "n": 148,
+    "dsh": 184.153406159759
+   },
+   "Rib5_R": {
+    "n": 94,
+    "dsh": 200.93592444889742
+   },
+   "CC4_R": {
+    "n": 197,
+    "dsh": 202.8374782665635
+   },
+   "SternumBody": {
+    "n": 241,
+    "dsh": 207.66361705226683
+   },
+   "Rib6_R": {
+    "n": 33,
+    "dsh": 219.7019928233839
+   },
+   "CC5_R": {
+    "n": 318,
+    "dsh": 221.13156437845447
+   },
+   "CC6_R": {
+    "n": 386,
+    "dsh": 235.92869161636057
+   }
+  },
+  "prox_end": {
+   "Humerus_R": 0.5141758918762207
+  },
+  "dist_end": {
+   "CC6_R": 0.4967341721057892,
+   "SternumBody": 0.5417075157165527
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_PectoralisMinor_R": {
+  "nv": 9468,
+  "cx": -107.74518836747633,
+  "vol_cm3": 31.893698857748532,
+  "contacts": {
+   "Scapula_R": {
+    "n": 174,
+    "dsh": 42.32291766323994
+   },
+   "Rib3_R": {
+    "n": 737,
+    "dsh": 114.61314007077846
+   },
+   "Rib4_R": {
+    "n": 251,
+    "dsh": 143.51995573327503
+   },
+   "Rib5_R": {
+    "n": 399,
+    "dsh": 169.30587661019754
+   }
+  },
+  "prox_end": {
+   "Scapula_R": 0.4853995144367218
+  },
+  "dist_end": {
+   "Rib5_R": 0.47690606117248535
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_PronatorQuadratus_R": {
+  "nv": 1838,
+  "cx": -276.7775291911406,
+  "vol_cm3": 5.433854873983832,
+  "contacts": {
+   "Ulna_R": {
+    "n": 290,
+    "dsh": 483.0569426136533
+   },
+   "Radius_R": {
+    "n": 450,
+    "dsh": 494.8327993676477
+   }
+  },
+  "prox_end": {
+   "Ulna_R": 0.5011515617370605,
+   "Radius_R": 2.6747632026672363
+  },
+  "dist_end": {
+   "Radius_R": 0.49991539120674133
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_PronatorTeresHumeralHead_R": {
+  "nv": 1844,
+  "cx": -233.68219231253332,
+  "vol_cm3": 10.612537639131974,
+  "contacts": {
+   "Humerus_R": {
+    "n": 122,
+    "dsh": 281.661636617658
+   },
+   "Radius_R": {
+    "n": 100,
+    "dsh": 390.462815126819
+   }
+  },
+  "prox_end": {
+   "Humerus_R": 0.49942731857299805
+  },
+  "dist_end": {
+   "Radius_R": 0.5035808682441711
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_PronatorTeresUlnarHead_R": {
+  "nv": 1042,
+  "cx": -241.00204607232288,
+  "vol_cm3": 4.221077742705781,
+  "contacts": {
+   "Ulna_R": {
+    "n": 32,
+    "dsh": 313.69605293882165
+   },
+   "Radius_R": {
+    "n": 88,
+    "dsh": 379.6484064830951
+   }
+  },
+  "prox_end": {
+   "Ulna_R": 0.5020092725753784
+  },
+  "dist_end": {
+   "Radius_R": 0.5055693984031677
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_RhomboidMajor_R": {
+  "nv": 7203,
+  "cx": -34.89766124564796,
+  "vol_cm3": 20.01608761849361,
+  "contacts": {
+   "Scapula_R": {
+    "n": 922,
+    "dsh": 154.3560453453987
+   },
+   "T1": {
+    "n": 87,
+    "dsh": 168.7084684714368
+   },
+   "T2": {
+    "n": 49,
+    "dsh": 168.71395821821113
+   },
+   "T3": {
+    "n": 50,
+    "dsh": 175.50546159597
+   },
+   "T4": {
+    "n": 22,
+    "dsh": 181.7067329581285
+   }
+  },
+  "prox_end": {
+   "Scapula_R": 0.44308775663375854
+  },
+  "dist_end": {
+   "T4": 0.5451847910881042,
+   "T3": 1.4784846305847168
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_RhomboidMinor_R": {
+  "nv": 2206,
+  "cx": -29.81825956503978,
+  "vol_cm3": 4.989230317534157,
+  "contacts": {
+   "Scapula_R": {
+    "n": 153,
+    "dsh": 126.35781093927058
+   },
+   "C7": {
+    "n": 70,
+    "dsh": 169.21017065721827
+   },
+   "C6": {
+    "n": 23,
+    "dsh": 170.3890770360432
+   }
+  },
+  "prox_end": {
+   "Scapula_R": 0.4854069948196411
+  },
+  "dist_end": {
+   "C7": 0.4816741645336151,
+   "C6": 0.5053627490997314
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_SerratusAnterior_R": {
+  "nv": 49211,
+  "cx": -112.4755266549451,
+  "vol_cm3": 121.92635971440173,
+  "contacts": {
+   "Rib2_R": {
+    "n": 256,
+    "dsh": 71.91208415927426
+   },
+   "Rib3_R": {
+    "n": 243,
+    "dsh": 75.04159154861132
+   },
+   "Clavicle_R": {
+    "n": 23,
+    "dsh": 87.11360965907211
+   },
+   "Rib4_R": {
+    "n": 119,
+    "dsh": 98.70475456960455
+   },
+   "Rib5_R": {
+    "n": 1226,
+    "dsh": 109.44241355470302
+   },
+   "Scapula_R": {
+    "n": 1580,
+    "dsh": 133.33986663618006
+   },
+   "Rib6_R": {
+    "n": 824,
+    "dsh": 134.7070652794756
+   },
+   "Rib7_R": {
+    "n": 901,
+    "dsh": 161.41283472166074
+   },
+   "Rib8_R": {
+    "n": 595,
+    "dsh": 205.75485434565735
+   },
+   "Rib9_R": {
+    "n": 291,
+    "dsh": 239.29881148754652
+   }
+  },
+  "prox_end": {
+   "Rib2_R": 0.4987925589084625,
+   "Rib3_R": 0.8707942962646484
+  },
+  "dist_end": {
+   "Rib8_R": 0.5001598000526428,
+   "Rib9_R": 0.5018845200538635
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_Subclavius_R": {
+  "nv": 1642,
+  "cx": -71.79775180002441,
+  "vol_cm3": 2.068232020243116,
+  "contacts": {
+   "Clavicle_R": {
+    "n": 449,
+    "dsh": 84.76999918950538
+   },
+   "Rib1_R": {
+    "n": 91,
+    "dsh": 119.11126656628001
+   },
+   "CC1_R": {
+    "n": 94,
+    "dsh": 129.61086347857355
+   }
+  },
+  "prox_end": {
+   "Clavicle_R": 0.49537819623947144
+  },
+  "dist_end": {
+   "CC1_R": 0.4960120618343353
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_Subscapularis_R": {
+  "nv": 2088,
+  "cx": -100.1472971455633,
+  "vol_cm3": 37.88624083422278,
+  "contacts": {
+   "Humerus_R": {
+    "n": 140,
+    "dsh": 29.652489361946714
+   },
+   "Scapula_R": {
+    "n": 26,
+    "dsh": 73.71266393129669
+   },
+   "Rib4_R": {
+    "n": 25,
+    "dsh": 96.35290858180123
+   },
+   "Rib5_R": {
+    "n": 200,
+    "dsh": 114.73573820417688
+   },
+   "Rib6_R": {
+    "n": 142,
+    "dsh": 137.4277121423612
+   },
+   "Rib7_R": {
+    "n": 49,
+    "dsh": 158.7450529172202
+   }
+  },
+  "prox_end": {
+   "Humerus_R": 0.48856818675994873,
+   "Scapula_R": 4.353342533111572
+  },
+  "dist_end": {
+   "Rib7_R": 0.4970312714576721,
+   "Scapula_R": 3.713059663772583
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_Supinator_R": {
+  "nv": 3112,
+  "cx": -242.75702504311857,
+  "vol_cm3": 9.95297572722047,
+  "contacts": {
+   "Humerus_R": {
+    "n": 159,
+    "dsh": 291.9807394979198
+   },
+   "Ulna_R": {
+    "n": 277,
+    "dsh": 330.31867702397665
+   },
+   "Radius_R": {
+    "n": 1245,
+    "dsh": 352.93821442573596
+   }
+  },
+  "prox_end": {
+   "Humerus_R": 0.49692264199256897
+  },
+  "dist_end": {
+   "Radius_R": 0.4984973669052124
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_Supraspinatus_R": {
+  "nv": 880,
+  "cx": -130.2686157213016,
+  "vol_cm3": 29.287481482550106,
+  "contacts": {
+   "Humerus_R": {
+    "n": 162,
+    "dsh": 11.914405684297293
+   },
+   "Clavicle_R": {
+    "n": 1,
+    "dsh": 31.32318098848049
+   },
+   "Scapula_R": {
+    "n": 206,
+    "dsh": 80.53487188698035
+   }
+  },
+  "prox_end": {
+   "Humerus_R": 0.5238872170448303,
+   "Scapula_R": 1.8140382766723633
+  },
+  "dist_end": {
+   "Scapula_R": 0.4944581389427185
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_TeresMajor_R": {
+  "nv": 1044,
+  "cx": -131.7551415484984,
+  "vol_cm3": 33.10894337542722,
+  "contacts": {
+   "Humerus_R": {
+    "n": 82,
+    "dsh": 63.65311149683982
+   },
+   "Scapula_R": {
+    "n": 217,
+    "dsh": 145.84787533189828
+   }
+  },
+  "prox_end": {
+   "Humerus_R": 0.5069532990455627
+  },
+  "dist_end": {
+   "Scapula_R": 0.5186928510665894
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_TeresMinor_R": {
+  "nv": 752,
+  "cx": -145.8685878228317,
+  "vol_cm3": 28.64342518007988,
+  "contacts": {
+   "Humerus_R": {
+    "n": 91,
+    "dsh": 34.92463432335572
+   },
+   "Scapula_R": {
+    "n": 179,
+    "dsh": 93.43275892258629
+   }
+  },
+  "prox_end": {
+   "Humerus_R": 0.49693894386291504
+  },
+  "dist_end": {
+   "Scapula_R": 0.5020532608032227
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_TricepsLateralHead_R": {
+  "nv": 2608,
+  "cx": -198.8212682672439,
+  "vol_cm3": 119.86786074442084,
+  "contacts": {
+   "Humerus_R": {
+    "n": 400,
+    "dsh": 144.43746496026426
+   },
+   "Ulna_R": {
+    "n": 32,
+    "dsh": 285.52131326646634
+   }
+  },
+  "prox_end": {
+   "Humerus_R": 0.501465916633606
+  },
+  "dist_end": {
+   "Ulna_R": 0.5072311162948608,
+   "Humerus_R": 3.741611957550049
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_TricepsLongHead_R": {
+  "nv": 1590,
+  "cx": -174.76507323155613,
+  "vol_cm3": 125.23662846375214,
+  "contacts": {
+   "Scapula_R": {
+    "n": 76,
+    "dsh": 56.13248964322892
+   },
+   "Ulna_R": {
+    "n": 31,
+    "dsh": 286.4844445371193
+   }
+  },
+  "prox_end": {
+   "Scapula_R": 0.48928481340408325
+  },
+  "dist_end": {
+   "Ulna_R": 0.5136380791664124
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_TricepsMedialHead_R": {
+  "nv": 834,
+  "cx": -185.84620659585767,
+  "vol_cm3": 55.235734908851505,
+  "contacts": {
+   "Humerus_R": {
+    "n": 341,
+    "dsh": 202.93279904022506
+   },
+   "Ulna_R": {
+    "n": 59,
+    "dsh": 283.16571284800483
+   }
+  },
+  "prox_end": {
+   "Humerus_R": 0.5057738423347473
+  },
+  "dist_end": {
+   "Ulna_R": 0.5293934345245361,
+   "Humerus_R": 5.226380825042725
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_AbductorDigitiMinimi_L": {
+  "nv": 752,
+  "cx": 272.0001945470242,
+  "vol_cm3": 1.6803449458801587,
+  "contacts": {
+   "Hand_Pisiform_L": {
+    "n": 18,
+    "dsh": 535.7577870688901
+   },
+   "Hand_MC5_L": {
+    "n": 2,
+    "dsh": 587.2044176662812
+   },
+   "Hand_Sesamoid_MC5_a_L": {
+    "n": 25,
+    "dsh": 590.1819035279036
+   },
+   "Hand_PP5_L": {
+    "n": 78,
+    "dsh": 593.5495789501318
+   }
+  },
+  "prox_end": {
+   "Hand_Pisiform_L": 0.6971541047096252
+  },
+  "dist_end": {
+   "Hand_PP5_L": 0.49992528557777405
+  },
+  "inside_verts": 2,
+  "inside_by": {
+   "Hand_Sesamoid_MC5_a_L": 2
+  },
+  "wrong_side_bones": []
+ },
+ "M_AbductorPollicisBrevis_L": {
+  "nv": 754,
+  "cx": 318.8156530221514,
+  "vol_cm3": 1.4561284591312171,
+  "contacts": {
+   "Hand_Scaphoid_L": {
+    "n": 38,
+    "dsh": 524.8609752931403
+   },
+   "Radius_L": {
+    "n": 35,
+    "dsh": 527.3445508834943
+   },
+   "Hand_Trapezium_L": {
+    "n": 127,
+    "dsh": 530.7381765787857
+   },
+   "Hand_MC1_L": {
+    "n": 27,
+    "dsh": 570.1624218901023
+   }
+  },
+  "prox_end": {
+   "Hand_Trapezium_L": 0.4999035894870758,
+   "Hand_Scaphoid_L": 0.49993467330932617,
+   "Radius_L": 0.5736082792282104
+  },
+  "dist_end": {
+   "Hand_MC1_L": 0.4991298317909241
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_AbductorPollicisLongus_L": {
+  "nv": 1878,
+  "cx": 274.9567660517967,
+  "vol_cm3": 14.37204895180452,
+  "contacts": {
+   "Ulna_L": {
+    "n": 178,
+    "dsh": 390.00475494268284
+   },
+   "Radius_L": {
+    "n": 321,
+    "dsh": 440.68273016486086
+   },
+   "Hand_Trapezium_L": {
+    "n": 16,
+    "dsh": 530.5429478640928
+   },
+   "Hand_MC1_L": {
+    "n": 51,
+    "dsh": 541.5035800583737
+   }
+  },
+  "prox_end": {
+   "Ulna_L": 0.5010789036750793
+  },
+  "dist_end": {
+   "Hand_MC1_L": 0.49886924028396606
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_AdductorPollicisOblique_L": {
+  "nv": 750,
+  "cx": 312.61409735679626,
+  "vol_cm3": 0.9328456730042571,
+  "contacts": {
+   "Hand_Capitate_L": {
+    "n": 16,
+    "dsh": 540.7634644003924
+   },
+   "Hand_Trapezoid_L": {
+    "n": 20,
+    "dsh": 541.383087725951
+   },
+   "Hand_MC3_L": {
+    "n": 28,
+    "dsh": 546.1204752735359
+   },
+   "Hand_MC2_L": {
+    "n": 196,
+    "dsh": 547.6011188329948
+   },
+   "Hand_MC1_L": {
+    "n": 35,
+    "dsh": 575.3057098049339
+   },
+   "Hand_Sesamoid_MC1_a_L": {
+    "n": 2,
+    "dsh": 576.8980546829624
+   }
+  },
+  "prox_end": {
+   "Hand_Trapezoid_L": 0.4999406933784485,
+   "Hand_Capitate_L": 0.49999478459358215,
+   "Hand_MC3_L": 0.5000216960906982
+  },
+  "dist_end": {
+   "Hand_MC1_L": 0.4981233775615692,
+   "Hand_Sesamoid_MC1_a_L": 0.9307361841201782
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_AdductorPollicisTransverse_L": {
+  "nv": 756,
+  "cx": 318.5397381031955,
+  "vol_cm3": 2.4672709857042463,
+  "contacts": {
+   "Hand_MC2_L": {
+    "n": 104,
+    "dsh": 561.1374974446213
+   },
+   "Hand_MC3_L": {
+    "n": 142,
+    "dsh": 568.7154679877677
+   },
+   "Hand_MC1_L": {
+    "n": 29,
+    "dsh": 576.1381610839559
+   },
+   "Hand_Sesamoid_MC1_a_L": {
+    "n": 14,
+    "dsh": 579.5456754688146
+   }
+  },
+  "prox_end": {
+   "Hand_MC2_L": 0.49778568744659424,
+   "Hand_MC3_L": 0.5771170258522034
+  },
+  "dist_end": {
+   "Hand_MC3_L": 0.5002061724662781
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_Anconeus_L": {
+  "nv": 1280,
+  "cx": 219.05583364423364,
+  "vol_cm3": 6.442512559615071,
+  "contacts": {
+   "Humerus_L": {
+    "n": 44,
+    "dsh": 282.08191900444774
+   },
+   "Ulna_L": {
+    "n": 362,
+    "dsh": 331.29095309218206
+   }
+  },
+  "prox_end": {
+   "Humerus_L": 0.5073772072792053,
+   "Ulna_L": 3.5506935119628906
+  },
+  "dist_end": {
+   "Ulna_L": 0.4973590075969696
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_BicepsLongHead_L": {
+  "nv": 1428,
+  "cx": 191.76591879555158,
+  "vol_cm3": 84.61409027171916,
+  "contacts": {
+   "Scapula_L": {
+    "n": 10,
+    "dsh": 24.640576663033578
+   },
+   "Humerus_L": {
+    "n": 188,
+    "dsh": 62.162124432848586
+   },
+   "Radius_L": {
+    "n": 19,
+    "dsh": 325.71768548449575
+   }
+  },
+  "prox_end": {
+   "Humerus_L": 0.49511945247650146
+  },
+  "dist_end": {
+   "Radius_L": 0.5234643816947937
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_BicepsShortHead_L": {
+  "nv": 1855,
+  "cx": 174.40006232486581,
+  "vol_cm3": 65.36034285404207,
+  "contacts": {
+   "Scapula_L": {
+    "n": 8,
+    "dsh": 35.98910506011574
+   },
+   "Humerus_L": {
+    "n": 68,
+    "dsh": 74.36354417826038
+   }
+  },
+  "prox_end": {
+   "Scapula_L": 0.6250833868980408,
+   "Humerus_L": 2.0721492767333984
+  },
+  "dist_end": {},
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_Brachialis_L": {
+  "nv": 1744,
+  "cx": 202.28243480786819,
+  "vol_cm3": 65.4922469078091,
+  "contacts": {
+   "Humerus_L": {
+    "n": 535,
+    "dsh": 202.1158776210178
+   },
+   "Radius_L": {
+    "n": 16,
+    "dsh": 307.1037983706654
+   },
+   "Ulna_L": {
+    "n": 84,
+    "dsh": 317.7410951740477
+   }
+  },
+  "prox_end": {
+   "Humerus_L": 0.49924877285957336
+  },
+  "dist_end": {
+   "Ulna_L": 0.49680444598197937,
+   "Radius_L": 3.3461132049560547
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_Brachioradialis_L": {
+  "nv": 4876,
+  "cx": 252.85706529737595,
+  "vol_cm3": 70.44559225270483,
+  "contacts": {
+   "Humerus_L": {
+    "n": 150,
+    "dsh": 238.04223232349707
+   },
+   "Radius_L": {
+    "n": 224,
+    "dsh": 498.233037194068
+   }
+  },
+  "prox_end": {
+   "Humerus_L": 0.5026024580001831
+  },
+  "dist_end": {
+   "Radius_L": 0.498453289270401
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_Coracobrachialis_L": {
+  "nv": 750,
+  "cx": 154.54064830144247,
+  "vol_cm3": 19.198565283125458,
+  "contacts": {
+   "Scapula_L": {
+    "n": 12,
+    "dsh": 40.46261166758677
+   },
+   "Humerus_L": {
+    "n": 75,
+    "dsh": 144.34778112749916
+   }
+  },
+  "prox_end": {
+   "Scapula_L": 0.5615455508232117
+  },
+  "dist_end": {
+   "Humerus_L": 0.5180937647819519
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_DeltoidAcromial_L": {
+  "nv": 1302,
+  "cx": 190.19850089390707,
+  "vol_cm3": 86.64452611102554,
+  "contacts": {
+   "Scapula_L": {
+    "n": 120,
+    "dsh": 12.25847304186766
+   },
+   "Humerus_L": {
+    "n": 96,
+    "dsh": 104.29839301240501
+   }
+  },
+  "prox_end": {
+   "Scapula_L": 0.5120310187339783,
+   "Humerus_L": 5.228992938995361
+  },
+  "dist_end": {
+   "Humerus_L": 0.5079648494720459
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_DeltoidClavicular_L": {
+  "nv": 2208,
+  "cx": 152.66921950936103,
+  "vol_cm3": 49.63914164309047,
+  "contacts": {
+   "Scapula_L": {
+    "n": 157,
+    "dsh": 35.368253084202586
+   },
+   "Clavicle_L": {
+    "n": 271,
+    "dsh": 50.61340379872835
+   },
+   "Humerus_L": {
+    "n": 68,
+    "dsh": 99.93274097286846
+   }
+  },
+  "prox_end": {
+   "Scapula_L": 4.359351634979248
+  },
+  "dist_end": {
+   "Humerus_L": 0.504213809967041
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_DeltoidSpinal_L": {
+  "nv": 1900,
+  "cx": 169.3612981352367,
+  "vol_cm3": 157.182935833926,
+  "contacts": {
+   "Scapula_L": {
+    "n": 248,
+    "dsh": 66.31484371850773
+   },
+   "Humerus_L": {
+    "n": 96,
+    "dsh": 117.33799042741862
+   }
+  },
+  "prox_end": {
+   "Scapula_L": 0.49783286452293396
+  },
+  "dist_end": {
+   "Humerus_L": 0.5169795751571655
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_DorsalInterossei_L": {
+  "nv": 2626,
+  "cx": 311.12681578927067,
+  "vol_cm3": 3.274017045850445,
+  "contacts": {
+   "Hand_MC1_L": {
+    "n": 40,
+    "dsh": 548.3110061836875
+   },
+   "Hand_MC5_L": {
+    "n": 87,
+    "dsh": 570.0764303670694
+   },
+   "Hand_MC2_L": {
+    "n": 454,
+    "dsh": 577.1314262896198
+   },
+   "Hand_MC4_L": {
+    "n": 253,
+    "dsh": 578.2738901823826
+   },
+   "Hand_MC3_L": {
+    "n": 311,
+    "dsh": 581.6691358841356
+   },
+   "Hand_PP4_L": {
+    "n": 34,
+    "dsh": 600.2794855225393
+   },
+   "Hand_PP3_L": {
+    "n": 59,
+    "dsh": 606.5694455554776
+   },
+   "Hand_PP2_L": {
+    "n": 68,
+    "dsh": 610.8221303825868
+   }
+  },
+  "prox_end": {
+   "Hand_MC1_L": 0.49875640869140625,
+   "Hand_MC2_L": 0.8287328481674194
+  },
+  "dist_end": {
+   "Hand_PP3_L": 0.4989839196205139,
+   "Hand_PP2_L": 0.4991298317909241
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_ExtensorCarpiRadialisBrevis_L": {
+  "nv": 2098,
+  "cx": 264.70575454663503,
+  "vol_cm3": 17.85734899702985,
+  "contacts": {
+   "Humerus_L": {
+    "n": 79,
+    "dsh": 275.3756848356514
+   },
+   "Radius_L": {
+    "n": 283,
+    "dsh": 467.4300933020367
+   },
+   "Hand_Trapezium_L": {
+    "n": 1,
+    "dsh": 524.2756645665365
+   },
+   "Hand_Scaphoid_L": {
+    "n": 21,
+    "dsh": 525.0157055813427
+   },
+   "Hand_Trapezoid_L": {
+    "n": 40,
+    "dsh": 534.7239146019238
+   },
+   "Hand_MC3_L": {
+    "n": 57,
+    "dsh": 543.7303583266684
+   }
+  },
+  "prox_end": {
+   "Humerus_L": 0.498668372631073
+  },
+  "dist_end": {
+   "Hand_MC3_L": 0.4980151057243347,
+   "Hand_Trapezoid_L": 0.49974536895751953
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_ExtensorCarpiRadialisLongus_L": {
+  "nv": 2478,
+  "cx": 264.4985637434362,
+  "vol_cm3": 22.685670836867782,
+  "contacts": {
+   "Humerus_L": {
+    "n": 161,
+    "dsh": 259.44225030398104
+   },
+   "Radius_L": {
+    "n": 161,
+    "dsh": 494.50631931276746
+   },
+   "Hand_Scaphoid_L": {
+    "n": 46,
+    "dsh": 523.951512455335
+   },
+   "Hand_Trapezium_L": {
+    "n": 30,
+    "dsh": 527.1476717705949
+   },
+   "Hand_Trapezoid_L": {
+    "n": 18,
+    "dsh": 537.1789020925909
+   },
+   "Hand_MC2_L": {
+    "n": 27,
+    "dsh": 545.5202569420875
+   }
+  },
+  "prox_end": {
+   "Humerus_L": 0.49798670411109924
+  },
+  "dist_end": {
+   "Hand_Scaphoid_L": 0.31756001710891724,
+   "Hand_MC2_L": 0.4988366663455963,
+   "Hand_Trapezium_L": 0.5000399947166443
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_ExtensorCarpiUlnaris_L": {
+  "nv": 3395,
+  "cx": 248.10508299997522,
+  "vol_cm3": 15.095615801528062,
+  "contacts": {
+   "Humerus_L": {
+    "n": 58,
+    "dsh": 285.4709487344772
+   },
+   "Ulna_L": {
+    "n": 628,
+    "dsh": 432.50805781851614
+   },
+   "Hand_Triquetrum_L": {
+    "n": 103,
+    "dsh": 527.1163535484434
+   },
+   "Hand_Hamate_L": {
+    "n": 5,
+    "dsh": 535.7514009650928
+   },
+   "Hand_MC5_L": {
+    "n": 78,
+    "dsh": 545.5491247451598
+   }
+  },
+  "prox_end": {
+   "Humerus_L": 0.49946579337120056
+  },
+  "dist_end": {
+   "Hand_MC5_L": 0.4984372556209564,
+   "Hand_Hamate_L": 1.0225114822387695,
+   "Hand_Triquetrum_L": 3.614936113357544
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_ExtensorDigitiMinimi_L": {
+  "nv": 1438,
+  "cx": 254.31154614446558,
+  "vol_cm3": 5.716221923734653,
+  "contacts": {
+   "Humerus_L": {
+    "n": 25,
+    "dsh": 291.73220940943884
+   },
+   "Hand_Lunate_L": {
+    "n": 44,
+    "dsh": 519.5602218308733
+   },
+   "Hand_Triquetrum_L": {
+    "n": 31,
+    "dsh": 526.0617109301057
+   },
+   "Hand_Hamate_L": {
+    "n": 25,
+    "dsh": 533.4310823006452
+   },
+   "Hand_MC5_L": {
+    "n": 94,
+    "dsh": 575.6762911990156
+   },
+   "Hand_PP5_L": {
+    "n": 26,
+    "dsh": 598.1799136357043
+   }
+  },
+  "prox_end": {
+   "Humerus_L": 0.5112951397895813
+  },
+  "dist_end": {
+   "Hand_MC5_L": 0.4982748031616211,
+   "Hand_PP5_L": 0.5000104904174805
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_ExtensorDigitorum_L": {
+  "nv": 4306,
+  "cx": 283.4813018669874,
+  "vol_cm3": 24.986147819796887,
+  "contacts": {
+   "Humerus_L": {
+    "n": 32,
+    "dsh": 284.3342946280913
+   },
+   "Hand_Scaphoid_L": {
+    "n": 41,
+    "dsh": 518.3914480655843
+   },
+   "Hand_Lunate_L": {
+    "n": 116,
+    "dsh": 520.59962308233
+   },
+   "Hand_Capitate_L": {
+    "n": 131,
+    "dsh": 526.8266994250961
+   },
+   "Hand_Hamate_L": {
+    "n": 88,
+    "dsh": 533.2138828907681
+   },
+   "Hand_Trapezoid_L": {
+    "n": 13,
+    "dsh": 537.5292566288889
+   },
+   "Hand_MC4_L": {
+    "n": 153,
+    "dsh": 572.2676130655393
+   },
+   "Hand_MC3_L": {
+    "n": 237,
+    "dsh": 573.1212717140253
+   },
+   "Hand_MC5_L": {
+    "n": 26,
+    "dsh": 583.6005196070753
+   },
+   "Hand_MC2_L": {
+    "n": 42,
+    "dsh": 591.2088442512521
+   },
+   "Hand_PP5_L": {
+    "n": 11,
+    "dsh": 621.7271948439869
+   },
+   "Hand_MP5_L": {
+    "n": 32,
+    "dsh": 630.3054712005865
+   },
+   "Hand_PP3_L": {
+    "n": 81,
+    "dsh": 631.956050055333
+   },
+   "Hand_PP4_L": {
+    "n": 31,
+    "dsh": 633.7475071043657
+   },
+   "Hand_PP2_L": {
+    "n": 44,
+    "dsh": 643.5082740225623
+   },
+   "Hand_MP4_L": {
+    "n": 44,
+    "dsh": 643.5627335457693
+   },
+   "Hand_MP3_L": {
+    "n": 10,
+    "dsh": 647.7118747530567
+   },
+   "Hand_MP2_L": {
+    "n": 46,
+    "dsh": 650.3626730220946
+   }
+  },
+  "prox_end": {
+   "Humerus_L": 0.5035711526870728
+  },
+  "dist_end": {
+   "Hand_PP2_L": 0.45479169487953186,
+   "Hand_MP2_L": 0.48936769366264343,
+   "Hand_PP3_L": 0.49495193362236023
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_ExtensorIndicis_L": {
+  "nv": 756,
+  "cx": 299.4390710321053,
+  "vol_cm3": 2.4984222810654404,
+  "contacts": {
+   "Ulna_L": {
+    "n": 95,
+    "dsh": 483.75613493379564
+   },
+   "Radius_L": {
+    "n": 20,
+    "dsh": 515.2340519732298
+   },
+   "Hand_Lunate_L": {
+    "n": 23,
+    "dsh": 519.0411463285781
+   },
+   "Hand_Scaphoid_L": {
+    "n": 16,
+    "dsh": 519.2438831944312
+   },
+   "Hand_Capitate_L": {
+    "n": 49,
+    "dsh": 522.5871145283281
+   },
+   "Hand_Trapezoid_L": {
+    "n": 14,
+    "dsh": 538.4850596901854
+   },
+   "Hand_MC3_L": {
+    "n": 5,
+    "dsh": 543.056058631237
+   },
+   "Hand_MC2_L": {
+    "n": 86,
+    "dsh": 584.16531059509
+   },
+   "Hand_PP2_L": {
+    "n": 28,
+    "dsh": 633.7969407561067
+   },
+   "Hand_MP2_L": {
+    "n": 42,
+    "dsh": 657.7975359426395
+   },
+   "Hand_DP2_L": {
+    "n": 5,
+    "dsh": 668.7417283674245
+   }
+  },
+  "prox_end": {
+   "Ulna_L": 0.5160819888114929
+  },
+  "dist_end": {
+   "Hand_MP2_L": 0.43929335474967957,
+   "Hand_DP2_L": 0.5000168085098267
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_ExtensorPollicisBrevis_L": {
+  "nv": 1006,
+  "cx": 296.3628035416423,
+  "vol_cm3": 3.1106949256107352,
+  "contacts": {
+   "Radius_L": {
+    "n": 110,
+    "dsh": 475.3458815623429
+   },
+   "Hand_Scaphoid_L": {
+    "n": 39,
+    "dsh": 520.6708854680077
+   },
+   "Hand_Trapezium_L": {
+    "n": 55,
+    "dsh": 528.7192273908832
+   },
+   "Hand_MC1_L": {
+    "n": 110,
+    "dsh": 563.1369669960151
+   },
+   "Hand_PP1_L": {
+    "n": 21,
+    "dsh": 578.2806868550036
+   }
+  },
+  "prox_end": {
+   "Ulna_L": 3.217329502105713,
+   "Radius_L": 5.2910475730896
+  },
+  "dist_end": {
+   "Hand_MC1_L": 0.3584022521972656,
+   "Hand_PP1_L": 0.4999673068523407
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_ExtensorPollicisLongus_L": {
+  "nv": 1334,
+  "cx": 290.61623933031103,
+  "vol_cm3": 3.938384445625114,
+  "contacts": {
+   "Ulna_L": {
+    "n": 239,
+    "dsh": 435.10202285663206
+   },
+   "Hand_Capitate_L": {
+    "n": 4,
+    "dsh": 519.2664068932086
+   },
+   "Hand_Scaphoid_L": {
+    "n": 39,
+    "dsh": 523.170118219603
+   },
+   "Hand_Trapezium_L": {
+    "n": 48,
+    "dsh": 532.6702746044219
+   },
+   "Hand_MC1_L": {
+    "n": 67,
+    "dsh": 563.9163835072471
+   },
+   "Hand_PP1_L": {
+    "n": 91,
+    "dsh": 593.3481446886808
+   },
+   "Hand_DP1_L": {
+    "n": 18,
+    "dsh": 606.3682322927732
+   }
+  },
+  "prox_end": {
+   "Ulna_L": 0.5030218362808228
+  },
+  "dist_end": {
+   "Hand_DP1_L": 0.4944806694984436,
+   "Hand_PP1_L": 0.4999834895133972
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_FlexorCarpiRadialis_L": {
+  "nv": 1152,
+  "cx": 240.3378706011507,
+  "vol_cm3": 19.4923460843294,
+  "contacts": {
+   "Humerus_L": {
+    "n": 22,
+    "dsh": 279.3028809600396
+   },
+   "Radius_L": {
+    "n": 32,
+    "dsh": 521.0299592949477
+   },
+   "Hand_Trapezium_L": {
+    "n": 3,
+    "dsh": 536.6305559733212
+   },
+   "Hand_MC2_L": {
+    "n": 1,
+    "dsh": 545.7645576928792
+   }
+  },
+  "prox_end": {
+   "Humerus_L": 0.507479727268219
+  },
+  "dist_end": {
+   "Hand_MC2_L": 1.0987555980682373,
+   "Hand_Trapezium_L": 1.4243645668029785,
+   "Hand_Trapezoid_L": 3.466953754425049
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_FlexorCarpiUlnarisHumeralHead_L": {
+  "nv": 2654,
+  "cx": 218.983124983697,
+  "vol_cm3": 24.314157103376395,
+  "contacts": {
+   "Humerus_L": {
+    "n": 67,
+    "dsh": 286.926278409752
+   },
+   "Ulna_L": {
+    "n": 145,
+    "dsh": 503.6034448854389
+   },
+   "Hand_Pisiform_L": {
+    "n": 79,
+    "dsh": 532.3512897827808
+   },
+   "Hand_Triquetrum_L": {
+    "n": 10,
+    "dsh": 534.5204568726793
+   },
+   "Hand_Hamate_L": {
+    "n": 19,
+    "dsh": 535.7259682877004
+   },
+   "Hand_MC5_L": {
+    "n": 32,
+    "dsh": 540.451912444598
+   }
+  },
+  "prox_end": {
+   "Humerus_L": 0.5023845434188843
+  },
+  "dist_end": {
+   "Hand_Hamate_L": 0.498570054769516,
+   "Hand_MC5_L": 0.49908527731895447,
+   "Hand_Pisiform_L": 0.4999697506427765
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_FlexorCarpiUlnarisUlnarHead_L": {
+  "nv": 1539,
+  "cx": 222.5458492235056,
+  "vol_cm3": 17.51550518369119,
+  "contacts": {
+   "Ulna_L": {
+    "n": 397,
+    "dsh": 360.1768800647264
+   }
+  },
+  "prox_end": {
+   "Ulna_L": 0.5127206444740295
+  },
+  "dist_end": {
+   "Ulna_L": 0.8229855895042419
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_FlexorDigitiMinimiBrevis_L": {
+  "nv": 752,
+  "cx": 276.840141043067,
+  "vol_cm3": 0.5590323447556954,
+  "contacts": {
+   "Hand_Hamate_L": {
+    "n": 39,
+    "dsh": 538.9348085282296
+   },
+   "Hand_MC5_L": {
+    "n": 67,
+    "dsh": 585.6492683110108
+   },
+   "Hand_Sesamoid_MC5_a_L": {
+    "n": 41,
+    "dsh": 590.1734077187358
+   },
+   "Hand_PP5_L": {
+    "n": 28,
+    "dsh": 592.813019940571
+   }
+  },
+  "prox_end": {
+   "Hand_Hamate_L": 0.499888151884079
+  },
+  "dist_end": {
+   "Hand_Sesamoid_MC5_a_L": 0.3734187185764313,
+   "Hand_PP5_L": 0.49995550513267517
+  },
+  "inside_verts": 9,
+  "inside_by": {
+   "Hand_Sesamoid_MC5_a_L": 9
+  },
+  "wrong_side_bones": []
+ },
+ "M_FlexorDigitorumProfundus_L": {
+  "nv": 4836,
+  "cx": 275.5381063495765,
+  "vol_cm3": 47.71619230068787,
+  "contacts": {
+   "Ulna_L": {
+    "n": 554,
+    "dsh": 391.293121779737
+   },
+   "Radius_L": {
+    "n": 243,
+    "dsh": 430.45547199215497
+   },
+   "Hand_Capitate_L": {
+    "n": 43,
+    "dsh": 533.3368983313569
+   },
+   "Hand_Hamate_L": {
+    "n": 93,
+    "dsh": 536.4422951130948
+   },
+   "Hand_MC5_L": {
+    "n": 24,
+    "dsh": 572.6368849136503
+   },
+   "Hand_MC4_L": {
+    "n": 36,
+    "dsh": 592.7631102571476
+   },
+   "Hand_MC3_L": {
+    "n": 44,
+    "dsh": 598.5412086248969
+   },
+   "Hand_MC2_L": {
+    "n": 35,
+    "dsh": 604.790417266464
+   },
+   "Hand_PP5_L": {
+    "n": 76,
+    "dsh": 609.6372575990991
+   },
+   "Hand_PP4_L": {
+    "n": 127,
+    "dsh": 615.1717746434476
+   },
+   "Hand_PP2_L": {
+    "n": 147,
+    "dsh": 625.5648666717066
+   },
+   "Hand_PP3_L": {
+    "n": 148,
+    "dsh": 627.2659801890778
+   },
+   "Hand_MP5_L": {
+    "n": 61,
+    "dsh": 634.3339931377701
+   },
+   "Hand_DP5_L": {
+    "n": 14,
+    "dsh": 645.2752315964186
+   },
+   "Hand_MP4_L": {
+    "n": 91,
+    "dsh": 647.0634024968903
+   },
+   "Hand_MP2_L": {
+    "n": 99,
+    "dsh": 654.6118748496551
+   },
+   "Hand_MP3_L": {
+    "n": 108,
+    "dsh": 657.9056987955646
+   },
+   "Hand_DP4_L": {
+    "n": 35,
+    "dsh": 663.4670796072121
+   },
+   "Hand_DP2_L": {
+    "n": 6,
+    "dsh": 664.5685544451491
+   },
+   "Hand_DP3_L": {
+    "n": 7,
+    "dsh": 671.4162623185736
+   }
+  },
+  "prox_end": {
+   "Ulna_L": 0.49813294410705566
+  },
+  "dist_end": {
+   "Hand_MP2_L": 0.4010372459888458,
+   "Hand_MP3_L": 0.4992750883102417,
+   "Hand_DP2_L": 0.4998955726623535
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_FlexorDigitorumSuperficialis_L": {
+  "nv": 9566,
+  "cx": 256.18800418243086,
+  "vol_cm3": 57.66044417021339,
+  "contacts": {
+   "Humerus_L": {
+    "n": 146,
+    "dsh": 290.20665577555854
+   },
+   "Ulna_L": {
+    "n": 65,
+    "dsh": 312.8152953259242
+   },
+   "Radius_L": {
+    "n": 270,
+    "dsh": 397.413135900763
+   },
+   "Hand_Hamate_L": {
+    "n": 94,
+    "dsh": 542.0334561862311
+   },
+   "Hand_MC5_L": {
+    "n": 37,
+    "dsh": 586.3981798672652
+   },
+   "Hand_Sesamoid_MC5_a_L": {
+    "n": 3,
+    "dsh": 591.3062875960062
+   },
+   "Hand_MC4_L": {
+    "n": 13,
+    "dsh": 592.4530115950053
+   },
+   "Hand_MC3_L": {
+    "n": 27,
+    "dsh": 597.9806431398368
+   },
+   "Hand_PP5_L": {
+    "n": 45,
+    "dsh": 605.1111970726678
+   },
+   "Hand_MC2_L": {
+    "n": 72,
+    "dsh": 605.6341097586073
+   },
+   "Hand_PP4_L": {
+    "n": 66,
+    "dsh": 618.3484477904188
+   },
+   "Hand_PP3_L": {
+    "n": 75,
+    "dsh": 625.7222202570092
+   },
+   "Hand_MP5_L": {
+    "n": 65,
+    "dsh": 627.5537731929877
+   },
+   "Hand_PP2_L": {
+    "n": 90,
+    "dsh": 628.9763313408786
+   },
+   "Hand_MP4_L": {
+    "n": 33,
+    "dsh": 638.6454755258081
+   },
+   "Hand_MP2_L": {
+    "n": 29,
+    "dsh": 646.4739494153167
+   },
+   "Hand_MP3_L": {
+    "n": 37,
+    "dsh": 647.218386320999
+   }
+  },
+  "prox_end": {
+   "Humerus_L": 0.4958988130092621
+  },
+  "dist_end": {
+   "Hand_MP2_L": 0.4999149441719055,
+   "Hand_MP3_L": 0.4999568462371826,
+   "Hand_MP4_L": 0.49995848536491394
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_FlexorPollicisBrevisSuperficialHead_L": {
+  "nv": 754,
+  "cx": 318.8953455784593,
+  "vol_cm3": 0.8090422079834152,
+  "contacts": {
+   "Hand_MC1_L": {
+    "n": 57,
+    "dsh": 573.1158950904962
+   }
+  },
+  "prox_end": {
+   "Hand_Trapezium_L": 5.06884241104126
+  },
+  "dist_end": {
+   "Hand_MC1_L": 0.499369740486145
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_FlexorPollicisBrevis_L": {
+  "nv": 752,
+  "cx": 316.1783475587343,
+  "vol_cm3": 0.7136059276595582,
+  "contacts": {
+   "Hand_Capitate_L": {
+    "n": 33,
+    "dsh": 539.1959718645373
+   },
+   "Hand_Trapezoid_L": {
+    "n": 33,
+    "dsh": 540.0774537367253
+   },
+   "Hand_Trapezium_L": {
+    "n": 49,
+    "dsh": 540.4568627470749
+   },
+   "Hand_MC2_L": {
+    "n": 18,
+    "dsh": 543.7493706719766
+   },
+   "Hand_MC1_L": {
+    "n": 56,
+    "dsh": 567.7400400861659
+   }
+  },
+  "prox_end": {
+   "Hand_Trapezium_L": 0.49984148144721985,
+   "Hand_Trapezoid_L": 0.49994170665740967,
+   "Hand_Capitate_L": 0.49999046325683594
+  },
+  "dist_end": {
+   "Hand_MC1_L": 0.4999631643295288
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_FlexorPollicisLongus_L": {
+  "nv": 1446,
+  "cx": 289.3504524709113,
+  "vol_cm3": 3.931360203381919,
+  "contacts": {
+   "Radius_L": {
+    "n": 564,
+    "dsh": 435.30670141336964
+   },
+   "Hand_Trapezium_L": {
+    "n": 55,
+    "dsh": 535.8063425371893
+   },
+   "Hand_MC1_L": {
+    "n": 135,
+    "dsh": 562.8679924026006
+   },
+   "Hand_PP1_L": {
+    "n": 84,
+    "dsh": 592.3020108198239
+   },
+   "Hand_DP1_L": {
+    "n": 6,
+    "dsh": 604.8764310263642
+   }
+  },
+  "prox_end": {
+   "Radius_L": 0.5023565292358398
+  },
+  "dist_end": {
+   "Hand_PP1_L": 0.4177507162094116,
+   "Hand_DP1_L": 0.49996066093444824
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_Infraspinatus_L": {
+  "nv": 816,
+  "cx": 109.11249124682418,
+  "vol_cm3": 87.76728518979793,
+  "contacts": {
+   "Humerus_L": {
+    "n": 70,
+    "dsh": 24.274614887647004
+   },
+   "Scapula_L": {
+    "n": 530,
+    "dsh": 108.54665223896399
+   }
+  },
+  "prox_end": {
+   "Humerus_L": 0.49834010004997253
+  },
+  "dist_end": {
+   "Scapula_L": 0.49962282180786133
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_LevatorScapulae_L": {
+  "nv": 4720,
+  "cx": 43.76302320091843,
+  "vol_cm3": 12.249625264916299,
+  "contacts": {
+   "Scapula_L": {
+    "n": 415,
+    "dsh": 106.81782268968946
+   },
+   "C4": {
+    "n": 48,
+    "dsh": 156.6683937294941
+   },
+   "C3": {
+    "n": 51,
+    "dsh": 162.9353752875089
+   },
+   "C2": {
+    "n": 6,
+    "dsh": 174.69606081467543
+   },
+   "C1": {
+    "n": 27,
+    "dsh": 175.37747075909172
+   }
+  },
+  "prox_end": {
+   "Scapula_L": 0.4779721796512604
+  },
+  "dist_end": {
+   "C1": 0.5440856218338013,
+   "C2": 1.1209044456481934
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_Lumbricals_L": {
+  "nv": 2676,
+  "cx": 307.62897076583585,
+  "vol_cm3": 1.7421227548654148,
+  "contacts": {
+   "Hand_MC4_L": {
+    "n": 90,
+    "dsh": 576.3695409284962
+   },
+   "Hand_MC5_L": {
+    "n": 69,
+    "dsh": 588.5488789721944
+   },
+   "Hand_MC3_L": {
+    "n": 8,
+    "dsh": 597.2415455591415
+   },
+   "Hand_MC2_L": {
+    "n": 25,
+    "dsh": 600.5999150738822
+   },
+   "Hand_PP4_L": {
+    "n": 160,
+    "dsh": 604.4233748236933
+   },
+   "Hand_PP5_L": {
+    "n": 77,
+    "dsh": 607.5577452648276
+   },
+   "Hand_PP3_L": {
+    "n": 91,
+    "dsh": 609.1179403858569
+   },
+   "Hand_PP2_L": {
+    "n": 68,
+    "dsh": 612.746719005557
+   }
+  },
+  "prox_end": {
+   "Hand_MC4_L": 0.5806958079338074,
+   "Hand_MC3_L": 2.0344557762145996,
+   "Hand_MC5_L": 2.922029972076416
+  },
+  "dist_end": {
+   "Hand_PP2_L": 1.5812652111053467,
+   "Hand_PP3_L": 1.8659422397613525,
+   "Hand_PP4_L": 2.351886510848999
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_OpponensDigitiMinimi_L": {
+  "nv": 752,
+  "cx": 278.19933770026296,
+  "vol_cm3": 0.7755720700698099,
+  "contacts": {
+   "Hand_Hamate_L": {
+    "n": 47,
+    "dsh": 542.0124597890588
+   },
+   "Hand_MC5_L": {
+    "n": 229,
+    "dsh": 561.6255632875702
+   }
+  },
+  "prox_end": {
+   "Hand_Hamate_L": 0.49992161989212036,
+   "Hand_MC5_L": 1.6055495738983154
+  },
+  "dist_end": {
+   "Hand_MC5_L": 0.7225245237350464
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_OpponensPollicis_L": {
+  "nv": 956,
+  "cx": 316.8037875738603,
+  "vol_cm3": 1.4354629154121732,
+  "contacts": {
+   "Hand_Trapezium_L": {
+    "n": 188,
+    "dsh": 536.1362622189399
+   },
+   "Hand_MC1_L": {
+    "n": 268,
+    "dsh": 548.3696729716378
+   }
+  },
+  "prox_end": {
+   "Hand_Trapezium_L": 0.49990034103393555
+  },
+  "dist_end": {
+   "Hand_MC1_L": 0.4998154938220978
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_PalmarInterossei_L": {
+  "nv": 974,
+  "cx": 301.2481664118091,
+  "vol_cm3": 0.47655836032387894,
+  "contacts": {
+   "Hand_MC5_L": {
+    "n": 167,
+    "dsh": 575.2612939199087
+   },
+   "Hand_MC4_L": {
+    "n": 179,
+    "dsh": 579.6751901067852
+   },
+   "Hand_MC2_L": {
+    "n": 226,
+    "dsh": 591.4391296983483
+   },
+   "Hand_PP5_L": {
+    "n": 33,
+    "dsh": 595.1631280862586
+   },
+   "Hand_PP4_L": {
+    "n": 16,
+    "dsh": 598.7456512893538
+   },
+   "Hand_PP2_L": {
+    "n": 13,
+    "dsh": 612.4273961922243
+   }
+  },
+  "prox_end": {
+   "Hand_MC5_L": 0.4991004467010498,
+   "Hand_MC4_L": 0.4993651509284973
+  },
+  "dist_end": {
+   "Hand_PP2_L": 0.757644772529602,
+   "Hand_MC2_L": 1.0864886045455933
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_PalmarisLongus_L": {
+  "nv": 4956,
+  "cx": 256.8329688495354,
+  "vol_cm3": 14.129158127192646,
+  "contacts": {
+   "Humerus_L": {
+    "n": 39,
+    "dsh": 280.5262232832565
+   },
+   "Radius_L": {
+    "n": 6,
+    "dsh": 522.0029672810465
+   },
+   "Hand_Hamate_L": {
+    "n": 47,
+    "dsh": 544.8750909005005
+   },
+   "Hand_MC5_L": {
+    "n": 9,
+    "dsh": 587.3960995043215
+   },
+   "Hand_Sesamoid_MC5_a_L": {
+    "n": 21,
+    "dsh": 590.6321084714481
+   },
+   "Hand_PP5_L": {
+    "n": 2,
+    "dsh": 593.1786766682275
+   }
+  },
+  "prox_end": {
+   "Humerus_L": 0.5045663118362427
+  },
+  "dist_end": {
+   "Hand_PP5_L": 1.1127146482467651,
+   "Hand_MC5_L": 3.7373058795928955,
+   "Hand_MC3_L": 4.125942230224609
+  },
+  "inside_verts": 1,
+  "inside_by": {
+   "Hand_Sesamoid_MC5_a_L": 1
+  },
+  "wrong_side_bones": []
+ },
+ "M_PectoralisMajorAbdominal_L": {
+  "nv": 1538,
+  "cx": 112.89094547863435,
+  "vol_cm3": 22.64072191930529,
+  "contacts": {
+   "Humerus_L": {
+    "n": 37,
+    "dsh": 68.94656625062345
+   },
+   "CC5_L": {
+    "n": 15,
+    "dsh": 209.55665498749062
+   },
+   "CC7_L": {
+    "n": 128,
+    "dsh": 268.61791801621814
+   },
+   "CC8_10_L": {
+    "n": 5,
+    "dsh": 275.2229229968439
+   }
+  },
+  "prox_end": {
+   "Humerus_L": 0.4983929693698883
+  },
+  "dist_end": {
+   "CC7_L": 0.4976041316986084,
+   "CC8_10_L": 0.5355526208877563
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_PectoralisMajorClavicular_L": {
+  "nv": 1848,
+  "cx": 118.61847764187496,
+  "vol_cm3": 41.659710263436935,
+  "contacts": {
+   "Humerus_L": {
+    "n": 73,
+    "dsh": 80.62758790807295
+   },
+   "Clavicle_L": {
+    "n": 236,
+    "dsh": 109.4806600504634
+   }
+  },
+  "prox_end": {},
+  "dist_end": {
+   "Clavicle_L": 0.4984443187713623,
+   "CC1_L": 5.734969139099121
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_PectoralisMajorSternocostal_L": {
+  "nv": 7116,
+  "cx": 87.32986642414743,
+  "vol_cm3": 349.3711743174639,
+  "contacts": {
+   "Humerus_L": {
+    "n": 64,
+    "dsh": 76.91476598789485
+   },
+   "Rib2_L": {
+    "n": 67,
+    "dsh": 143.9597507640724
+   },
+   "CC1_L": {
+    "n": 8,
+    "dsh": 152.1010614742814
+   },
+   "Rib3_L": {
+    "n": 116,
+    "dsh": 152.8101518574575
+   },
+   "Manubrium": {
+    "n": 120,
+    "dsh": 168.29207104928537
+   },
+   "CC2_L": {
+    "n": 112,
+    "dsh": 168.54018680526943
+   },
+   "Rib4_L": {
+    "n": 108,
+    "dsh": 175.22943476766216
+   },
+   "CC3_L": {
+    "n": 153,
+    "dsh": 184.3895861471931
+   },
+   "CC4_L": {
+    "n": 187,
+    "dsh": 202.01513629813797
+   },
+   "Rib5_L": {
+    "n": 97,
+    "dsh": 202.99542848145313
+   },
+   "SternumBody": {
+    "n": 294,
+    "dsh": 208.43518575421618
+   },
+   "Rib6_L": {
+    "n": 27,
+    "dsh": 220.15876278837735
+   },
+   "CC5_L": {
+    "n": 346,
+    "dsh": 220.4227903886641
+   },
+   "CC6_L": {
+    "n": 393,
+    "dsh": 236.66813803698884
+   }
+  },
+  "prox_end": {
+   "Humerus_L": 0.5736352205276489
+  },
+  "dist_end": {
+   "SternumBody": 0.49349358677864075,
+   "CC6_L": 0.4986395239830017
+  },
+  "inside_verts": 3,
+  "inside_by": {
+   "SternumBody": 2,
+   "Rib3_L": 1
+  },
+  "wrong_side_bones": []
+ },
+ "M_PectoralisMinor_L": {
+  "nv": 9468,
+  "cx": 105.70171099104205,
+  "vol_cm3": 31.87496285707396,
+  "contacts": {
+   "Scapula_L": {
+    "n": 154,
+    "dsh": 42.33359296595832
+   },
+   "Rib3_L": {
+    "n": 728,
+    "dsh": 115.12162251573396
+   },
+   "Rib4_L": {
+    "n": 250,
+    "dsh": 143.01940580899975
+   },
+   "Rib5_L": {
+    "n": 384,
+    "dsh": 169.50919604104672
+   }
+  },
+  "prox_end": {
+   "Scapula_L": 0.48052674531936646
+  },
+  "dist_end": {
+   "Rib5_L": 0.4801371395587921
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_PronatorQuadratus_L": {
+  "nv": 1838,
+  "cx": 275.52972236188117,
+  "vol_cm3": 5.432806959546539,
+  "contacts": {
+   "Ulna_L": {
+    "n": 316,
+    "dsh": 484.1209139783921
+   },
+   "Radius_L": {
+    "n": 493,
+    "dsh": 493.7527754595963
+   }
+  },
+  "prox_end": {
+   "Ulna_L": 0.5056538581848145,
+   "Radius_L": 2.8450653553009033
+  },
+  "dist_end": {
+   "Radius_L": 0.5029265880584717
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_PronatorTeresHumeralHead_L": {
+  "nv": 1844,
+  "cx": 232.70717373121846,
+  "vol_cm3": 10.611759976040265,
+  "contacts": {
+   "Humerus_L": {
+    "n": 137,
+    "dsh": 281.353014633821
+   },
+   "Radius_L": {
+    "n": 97,
+    "dsh": 387.30567215697243
+   }
+  },
+  "prox_end": {
+   "Humerus_L": 0.4976653754711151
+  },
+  "dist_end": {
+   "Radius_L": 0.5016381144523621
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_PronatorTeresUlnarHead_L": {
+  "nv": 1042,
+  "cx": 240.0855457771305,
+  "vol_cm3": 4.221755034651675,
+  "contacts": {
+   "Ulna_L": {
+    "n": 33,
+    "dsh": 313.666244945185
+   },
+   "Radius_L": {
+    "n": 98,
+    "dsh": 378.3463639425486
+   }
+  },
+  "prox_end": {
+   "Ulna_L": 0.5110393166542053
+  },
+  "dist_end": {
+   "Radius_L": 0.5086802244186401
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_RhomboidMajor_L": {
+  "nv": 7204,
+  "cx": 33.337350864253935,
+  "vol_cm3": 20.000427576081467,
+  "contacts": {
+   "Scapula_L": {
+    "n": 933,
+    "dsh": 153.73413793625735
+   },
+   "T1": {
+    "n": 81,
+    "dsh": 168.59577031741924
+   },
+   "T2": {
+    "n": 51,
+    "dsh": 168.66815009090237
+   },
+   "T3": {
+    "n": 51,
+    "dsh": 175.59550142848187
+   },
+   "T4": {
+    "n": 19,
+    "dsh": 181.56101875788542
+   }
+  },
+  "prox_end": {
+   "Scapula_L": 0.45222941040992737
+  },
+  "dist_end": {
+   "T4": 0.4798753261566162,
+   "T3": 2.0051708221435547
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_RhomboidMinor_L": {
+  "nv": 2208,
+  "cx": 28.34855817072154,
+  "vol_cm3": 4.981967335856372,
+  "contacts": {
+   "Scapula_L": {
+    "n": 170,
+    "dsh": 126.25738382326978
+   },
+   "C7": {
+    "n": 73,
+    "dsh": 169.11030710012466
+   },
+   "C6": {
+    "n": 22,
+    "dsh": 170.29776143681534
+   }
+  },
+  "prox_end": {
+   "Scapula_L": 0.4847985506057739
+  },
+  "dist_end": {
+   "C6": 0.4997997283935547,
+   "C7": 0.5200756192207336
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_SerratusAnterior_L": {
+  "nv": 49214,
+  "cx": 110.69794628945833,
+  "vol_cm3": 121.88142451730383,
+  "contacts": {
+   "Rib2_L": {
+    "n": 274,
+    "dsh": 71.49614647945519
+   },
+   "Rib3_L": {
+    "n": 277,
+    "dsh": 75.49480355417215
+   },
+   "Clavicle_L": {
+    "n": 28,
+    "dsh": 86.4305249793186
+   },
+   "Rib4_L": {
+    "n": 112,
+    "dsh": 98.65925007965564
+   },
+   "Rib5_L": {
+    "n": 1260,
+    "dsh": 108.99708478732254
+   },
+   "Rib6_L": {
+    "n": 900,
+    "dsh": 133.8255805002078
+   },
+   "Scapula_L": {
+    "n": 1504,
+    "dsh": 134.79841482538856
+   },
+   "Rib7_L": {
+    "n": 953,
+    "dsh": 161.4381460235853
+   },
+   "Rib8_L": {
+    "n": 724,
+    "dsh": 206.07766703169983
+   },
+   "Rib9_L": {
+    "n": 402,
+    "dsh": 238.3878838049659
+   }
+  },
+  "prox_end": {
+   "Rib2_L": 0.4939952790737152,
+   "Rib3_L": 0.8326086401939392
+  },
+  "dist_end": {
+   "Rib8_L": 0.4988308846950531,
+   "Rib9_L": 0.5001478791236877
+  },
+  "inside_verts": 2,
+  "inside_by": {
+   "Rib7_L": 2
+  },
+  "wrong_side_bones": []
+ },
+ "M_Subclavius_L": {
+  "nv": 1642,
+  "cx": 70.14386874513562,
+  "vol_cm3": 2.0690891709071852,
+  "contacts": {
+   "Clavicle_L": {
+    "n": 619,
+    "dsh": 86.61963478153362
+   },
+   "Rib1_L": {
+    "n": 75,
+    "dsh": 119.41669411100109
+   },
+   "CC1_L": {
+    "n": 96,
+    "dsh": 129.25920883964295
+   }
+  },
+  "prox_end": {
+   "Clavicle_L": 0.48340165615081787
+  },
+  "dist_end": {
+   "CC1_L": 0.49075809121131897
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_Subscapularis_L": {
+  "nv": 2088,
+  "cx": 99.76499961596339,
+  "vol_cm3": 37.87431591348369,
+  "contacts": {
+   "Humerus_L": {
+    "n": 139,
+    "dsh": 29.60250116267278
+   },
+   "Scapula_L": {
+    "n": 24,
+    "dsh": 74.79811012908728
+   },
+   "Rib4_L": {
+    "n": 30,
+    "dsh": 96.46578824261196
+   },
+   "Rib5_L": {
+    "n": 191,
+    "dsh": 114.20794859209079
+   },
+   "Rib6_L": {
+    "n": 146,
+    "dsh": 136.59344498566708
+   },
+   "Rib7_L": {
+    "n": 54,
+    "dsh": 158.70000374724108
+   }
+  },
+  "prox_end": {
+   "Humerus_L": 0.4927990138530731,
+   "Scapula_L": 3.51343035697937
+  },
+  "dist_end": {
+   "Rib7_L": 0.500606119632721,
+   "Scapula_L": 3.725909948348999
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_Supinator_L": {
+  "nv": 3112,
+  "cx": 241.1962813987447,
+  "vol_cm3": 9.950121921314304,
+  "contacts": {
+   "Humerus_L": {
+    "n": 174,
+    "dsh": 291.90898055283645
+   },
+   "Ulna_L": {
+    "n": 284,
+    "dsh": 330.440956455235
+   },
+   "Radius_L": {
+    "n": 1180,
+    "dsh": 351.67152103321376
+   }
+  },
+  "prox_end": {
+   "Humerus_L": 0.4891214668750763
+  },
+  "dist_end": {
+   "Radius_L": 0.498649001121521
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_Supraspinatus_L": {
+  "nv": 880,
+  "cx": 129.1878884234889,
+  "vol_cm3": 29.313231404899113,
+  "contacts": {
+   "Humerus_L": {
+    "n": 171,
+    "dsh": 10.967827515194555
+   },
+   "Clavicle_L": {
+    "n": 1,
+    "dsh": 29.68737486985042
+   },
+   "Scapula_L": {
+    "n": 221,
+    "dsh": 79.64415443207554
+   }
+  },
+  "prox_end": {
+   "Humerus_L": 0.5259591937065125,
+   "Scapula_L": 1.8214654922485352
+  },
+  "dist_end": {
+   "Scapula_L": 0.500541090965271
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_TeresMajor_L": {
+  "nv": 1044,
+  "cx": 131.79628049305344,
+  "vol_cm3": 33.121910786751585,
+  "contacts": {
+   "Humerus_L": {
+    "n": 76,
+    "dsh": 63.66539628715298
+   },
+   "Scapula_L": {
+    "n": 191,
+    "dsh": 147.2303910716004
+   }
+  },
+  "prox_end": {
+   "Humerus_L": 0.501637876033783
+  },
+  "dist_end": {
+   "Scapula_L": 0.5054085850715637
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_TeresMinor_L": {
+  "nv": 752,
+  "cx": 145.3829867904015,
+  "vol_cm3": 28.642221905990386,
+  "contacts": {
+   "Humerus_L": {
+    "n": 102,
+    "dsh": 35.360595480007746
+   },
+   "Scapula_L": {
+    "n": 202,
+    "dsh": 94.22341507153172
+   }
+  },
+  "prox_end": {
+   "Humerus_L": 0.4938674569129944
+  },
+  "dist_end": {
+   "Scapula_L": 0.4988349378108978
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_TricepsLateralHead_L": {
+  "nv": 2608,
+  "cx": 198.22451817957352,
+  "vol_cm3": 119.87153795637441,
+  "contacts": {
+   "Humerus_L": {
+    "n": 330,
+    "dsh": 142.02596919453296
+   },
+   "Ulna_L": {
+    "n": 35,
+    "dsh": 285.5784455903197
+   }
+  },
+  "prox_end": {
+   "Humerus_L": 0.4964245557785034
+  },
+  "dist_end": {
+   "Ulna_L": 0.5029791593551636,
+   "Humerus_L": 3.5872700214385986
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_TricepsLongHead_L": {
+  "nv": 1590,
+  "cx": 173.5708105676579,
+  "vol_cm3": 125.24504298763004,
+  "contacts": {
+   "Scapula_L": {
+    "n": 64,
+    "dsh": 55.18529260520059
+   },
+   "Ulna_L": {
+    "n": 28,
+    "dsh": 286.60036249108543
+   }
+  },
+  "prox_end": {
+   "Scapula_L": 0.49924755096435547
+  },
+  "dist_end": {
+   "Ulna_L": 0.5286814570426941
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ },
+ "M_TricepsMedialHead_L": {
+  "nv": 834,
+  "cx": 184.52025272791906,
+  "vol_cm3": 55.222342014806465,
+  "contacts": {
+   "Humerus_L": {
+    "n": 312,
+    "dsh": 204.50672291980064
+   },
+   "Ulna_L": {
+    "n": 57,
+    "dsh": 283.35074977166227
+   }
+  },
+  "prox_end": {
+   "Humerus_L": 0.4988120198249817
+  },
+  "dist_end": {
+   "Ulna_L": 0.5273298025131226,
+   "Humerus_L": 4.9322919845581055
+  },
+  "inside_verts": 0,
+  "inside_by": {},
+  "wrong_side_bones": []
+ }
+}

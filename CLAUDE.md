@@ -12,3 +12,6 @@ rigs/movements, tests, known limitations, gotchas).
   claims VERIFIED/UNVERIFIED, settle disagreements against primary sources, fact-check builds with 3 more agents, and
   tell the user which disagreements were found and how they were resolved.
 - Never touch the user's live Blender; build headless (`D:/blender.exe -b file --python script.py`) and save under new names.
+- Muscle layer (2026-12-06): `models/human_skeleton_muscles.blend` (657 MB, gitignored) = skeleton + arm/leg/trunk muscles
+  rigged to the bones. Status, test numbers and limitations: `muscles/PROGRESS.md`; renders in `muscles/renders/`;
+  script snapshot in `scripts/10_muscles/` (originals run from `blender/testing_25_11_2026_10_muscles/`).
