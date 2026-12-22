@@ -310,7 +310,7 @@ function buildTree() {
     lb.querySelector('.label').textContent = name; lb.querySelector('.count').textContent = ids.length;
     const kids = document.createElement('div'); kids.className = 'kids'; kids.hidden = true;
     tw.onclick = () => setOpen(n, kids.hidden);
-    lb.onclick = () => { selectGroup(ids, name, lb); closeDrawer(); };
+    lb.onclick = () => { if (lb.getAttribute('aria-current') === 'true') return select(null); selectGroup(ids, name, lb); closeDrawer(); };
     row.append(tw, lb); n.append(row, kids);
     return [n, kids];
   };
@@ -325,7 +325,7 @@ function buildTree() {
       for (const s of items) {
         const li = document.createElement('li'); const b = document.createElement('button');
         b.textContent = s.label; b.dataset.id = s.id; b.setAttribute('aria-current', 'false');
-        b.onclick = () => { select(s.id, { frame: true, from: 'tree' }); closeDrawer(); };
+        b.onclick = () => { if (state.selected === s.id) return select(null); select(s.id, { frame: true, from: 'tree' }); closeDrawer(); };
         li.append(b); ul.append(li); treeButtons.set(s.id, b);
       }
       gk.append(ul); rk.append(gd);
@@ -407,7 +407,8 @@ function wireStage() {
     down = null;
     const id = viewer.pick(e.clientX, e.clientY, pickable());
     if (quiz.active) { if (id) quiz.answer(id); return; }
-    select(id);
+    // clicking the highlighted bone (or any bone of the highlighted group) again clears the highlight
+    select(id && (id === state.selected || state.group?.has(id)) ? null : id);
   });
   c.addEventListener('dblclick', e => {
     if (quiz.active) return;                 // would reveal the answer

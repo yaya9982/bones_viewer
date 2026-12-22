@@ -234,6 +234,9 @@ await check('tree: selecting from the tree selects, frames, and marks the item',
   await page.click('#tree [data-id="Talus_L"]');
   assert((await title(page)) === 'Left talus', 'title');
   assert((await page.getAttribute('#tree [data-id="Talus_L"]', 'aria-current')) === 'true', 'aria-current');
+  await page.click('#tree [data-id="Talus_L"]');
+  assert((await stats(page)).selected === null, 'second click clears the selection');
+  await page.click('#tree [data-id="Talus_L"]');
   // selecting a hidden bone from the tree un-hides it
   await page.keyboard.press('h');
   await page.click('#tree [data-id="Talus_L"]');
@@ -250,8 +253,25 @@ await check('tree: a group name selects the whole group; only the round button e
   assert(s.selected === null && s.group && s.group.length >= 24 && s.group.every(id => /rib/i.test(id)), `group ${s.group && s.group.length}`);
   assert(await page.locator('#tree .twist[aria-label="Expand Ribs"]').isVisible(), 'ribs still collapsed');
   assert((await page.getAttribute('#tree .grp:has-text("Ribs")', 'aria-current')) === 'true', 'group marked');
+  await page.click('#tree .grp:has-text("Ribs")');
+  assert((await stats(page)).group === null, 'second click clears the group');
+  await page.click('#tree .grp:has-text("Ribs")');
   await page.click('#tree .twist[aria-label="Expand Ribs"]');
   assert(await page.locator('#tree .twist[aria-label="Collapse Ribs"]').isVisible(), 'expands on the button');
+  await ctx.close();
+});
+
+await check('3D: clicking the highlighted bone, or a bone of the highlighted group, clears it', async () => {
+  const { ctx, page } = await open();
+  await clickBone(page, 'Femur_R');
+  assert((await stats(page)).selected === 'Femur_R', 'selected');
+  await clickBone(page, 'Femur_R');
+  assert((await stats(page)).selected === null, 'cleared');
+  await page.click('#tree .twist[aria-label="Expand Thorax"]');
+  await page.click('#tree .grp:has-text("Ribs")');
+  await clickBone(page, 'Rib7_L');
+  const s = await stats(page);
+  assert(s.group === null && s.selected === null, 'group cleared from 3D');
   await ctx.close();
 });
 
