@@ -1,0 +1,27 @@
+{
+ "_about": "Typical adult (male) lumen-level outer diameters in mm, from standard anatomy/imaging reference ranges (mid-range values; arteries vary +-15-20%, veins more). Keys match BodyParts3D names with right/left removed; a key starting with '~' matches any name containing it. Files with no key keep the scan's own thickness unless their name contains a key (then they take that vessel's correction factor) or a FAMILY entry.",
+ "ascending aorta": 31, "arch of aorta": 27, "descending thoracic aorta": 24, "abdominal aorta": 19,
+ "brachiocephalic artery": 12, "common carotid artery": 7, "internal carotid artery": 5, "vertebral artery": 3.5,
+ "basilar artery": 3.2, "anterior cerebral artery": 2.3,
+ "subclavian artery": 9, "axillary artery": 7, "brachial artery": 4.5, "deep brachial artery": 2.5, "radial artery": 2.5,
+ "ulnar artery": 2.6, "~common palmar digital artery": 1.6, "~proper palmar digital artery": 1.2,
+ "pulmonary trunk": 25, "pulmonary artery": 18,
+ "trunk of left coronary artery": 4.5, "trunk of right coronary artery": 3.6,
+ "celiac trunk": 6.5, "celiac artery": 6.5, "superior mesenteric artery": 6.5, "inferior mesenteric artery": 3.5,
+ "renal artery": 5.5, "splenic artery": 5, "common hepatic artery": 4.5,
+ "common iliac artery": 11, "external iliac artery": 8, "internal iliac artery": 6, "femoral artery": 8, "popliteal artery": 6.5,
+ "anterior tibial artery": 3, "posterior tibial artery": 3, "dorsalis pedis artery": 2.5,
+ "superior vena cava": 20, "inferior vena cava": 21, "brachiocephalic vein": 14, "internal jugular vein": 12,
+ "subclavian vein": 11, "axillary vein": 9, "femoral vein": 11, "deep femoral vein": 7, "popliteal vein": 8,
+ "great saphenous vein": 4, "small saphenous vein": 3, "cephalic vein": 3.5, "basilic vein": 4.5,
+ "hepatic portal vein": 12, "splenic vein": 8, "superior mesenteric vein": 9, "inferior mesenteric vein": 4, "renal vein": 9,
+ "azygos vein": 7, "common iliac vein": 13, "external iliac vein": 12, "internal iliac vein": 10,
+ "coronary sinus": 8, "great cardiac vein": 4, "anterior tibial vein": 3, "posterior tibial vein": 3, "fibular vein": 3,
+ "radial vein": 2, "ulnar vein": 2.5,
+ "_FAMILY": {
+  "left coronary artery": "trunk of left coronary artery", "right coronary artery": "trunk of right coronary artery",
+  "middle cerebral artery": "anterior cerebral artery", "posterior cerebral artery": "anterior cerebral artery",
+  "pericallosal artery": "anterior cerebral artery", "callosomarginal artery": "anterior cerebral artery",
+  "cerebellar artery": "basilar artery", "pontine artery": "basilar artery"
+ }
+}

@@ -7,6 +7,13 @@ import { Quiz } from './quiz.js';
 const $ = id => document.getElementById(id);
 const params = new URLSearchParams(location.search);
 const TEST = params.has('test');
+// ?view=muscles / ?view=vessels: the same app on its own data and model (kept separate from the bones for now)
+const VIEWS = {
+  muscles: { title: 'Muscle Viewer', loading: 'Loading muscles', search: 'Search: biceps, soleus, deltoid…', quiz: ['muscle'] },
+  vessels: { title: 'Blood Vessel Viewer', loading: 'Loading blood vessels', search: 'Search: aorta, femoral, jugular…', quiz: ['artery', 'vein'] },
+};
+const VIEW = VIEWS[params.get('view')] ? params.get('view') : null;
+const DATA = VIEW ? `data/${VIEW}/` : 'data/';
 const SOFT_KINDS = new Set(['cartilage', 'disc']);
 const LABEL_LIMIT = 60;   // the head preset has 57 structures
 
@@ -20,7 +27,7 @@ const SOURCE_TEXT = {
   bp3d_commons: 'BodyParts3D (DBCLS), via Wikimedia Commons',
   openear: 'OpenEar dataset (Sieber et al. 2019)',
 };
-const KIND_TEXT = { bone: 'Bone', tooth: 'Tooth', cartilage: 'Cartilage', disc: 'Fibrocartilage' };
+const KIND_TEXT = { bone: 'Bone', tooth: 'Tooth', cartilage: 'Cartilage', disc: 'Fibrocartilage', muscle: 'Muscle', tendon: 'Tendon / fascia', artery: 'Artery', vein: 'Vein' };
 
 const state = {
   structures: {}, concepts: {}, regions: {}, presets: [],
@@ -39,7 +46,7 @@ async function init() {
   const ok = (() => { try { return !!document.createElement('canvas').getContext('webgl2'); } catch { return false; } })();
   if (!ok) return fail('Your browser or device does not support WebGL 2, which this 3D viewer needs.');
 
-  const [sj, cj] = await Promise.all([fetchJSON('data/structures.json'), fetchJSON('data/concepts.json')]);
+  const [sj, cj] = await Promise.all([fetchJSON(DATA + 'structures.json'), fetchJSON(DATA + 'concepts.json')]);
   state.structures = sj.structures; state.regions = sj.regions; state.presets = sj.presets; state.concepts = cj.concepts;
   index = buildIndex(state.structures, state.concepts);
 
@@ -48,7 +55,8 @@ async function init() {
   const lite = q === 'lite' || (q !== 'full' && coarse && localStorage_get('bv.quality') !== 'full');
   $('qualityToggle').checked = !lite;
   const suffix = lite ? '_lite' : '';
-  const urls = [`models/skeleton${suffix}.glb`, `models/skeleton${suffix}_bysa.glb`];
+  const urls = VIEW ? [`models/${VIEW}${suffix}.glb`] : [`models/skeleton${suffix}.glb`, `models/skeleton${suffix}_bysa.glb`];
+  setupViewSwitch();
 
   viewer = new Viewer($('canvasHost'));
   viewer.addEventListener('contextlost', () => fail('The graphics context was lost (the device may be low on memory). Reload the page to continue.', true));
@@ -66,7 +74,7 @@ async function init() {
   $('loading').hidden = true;
 
   quiz = new Quiz({
-    pool: () => visibleIds().filter(id => ['bone', 'tooth'].includes(state.structures[id].kind) && !state.faded.has(id)),
+    pool: () => visibleIds().filter(id => (VIEW ? VIEWS[VIEW].quiz : ['bone', 'tooth']).includes(state.structures[id].kind) && !state.faded.has(id)),
     reachable: id => !!viewer.clickablePoint(id, pickable(), 30),
     structures: state.structures,
     ui: { root: $('quiz'), target: $('quizTarget'), feedback: $('quizFeedback'), score: $('quizScore') },
@@ -137,6 +145,7 @@ function applyVisibility() {
   }
   applyMaterials();
   updateStatus();
+  if (state.selected) updateIsolateBtn();
 }
 
 function applyMaterials() {
@@ -177,12 +186,29 @@ function select(id, { frame = false, from = '3d' } = {}) {
   if (id) {
     const b = treeButtons.get(id);
     if (b && from !== 'tree') { openTreePath(b); b.scrollIntoView({ block: 'nearest' }); }
-    if (frame) viewer.frame([id], { minRadius: 0.05 });
+    if (frame) viewer.frame([id], { minRadius: 0.05 }); else viewer.focus(id);   // pivot zoom/orbit on this bone
     if (from !== '3d') announce(state.structures[id].label + ' selected');
-    if (!TEST) history.replaceState(null, '', '?bone=' + encodeURIComponent(id) + (params.get('quality') ? '&quality=' + params.get('quality') : ''));
-  } else if (!TEST) {
-    history.replaceState(null, '', location.pathname + (params.get('quality') ? '?quality=' + params.get('quality') : ''));
-  }
+    if (!TEST) setUrl(id);
+  } else if (!TEST) setUrl(null);
+}
+
+function setUrl(id) {
+  const u = new URLSearchParams();
+  if (VIEW) u.set('view', VIEW);
+  if (id) u.set('bone', id);
+  if (params.get('quality')) u.set('quality', params.get('quality'));
+  history.replaceState(null, '', location.pathname + (u.size ? '?' + u : ''));
+}
+// Header switch between the bone, muscle and vessel viewers; the other views relabel the bone-specific text.
+function setupViewSwitch() {
+  for (const a of document.querySelectorAll('#viewSwitch a')) a.setAttribute('aria-current', String(a.dataset.view === (VIEW ?? 'bones')));
+  if (!VIEW) return;
+  const v = VIEWS[VIEW];
+  document.title = v.title;
+  $('brandText').textContent = v.title;
+  document.querySelector('.loading-title').textContent = v.loading;
+  $('search').placeholder = v.search;
+  $('softToggle').closest('label').hidden = true;
 }
 
 function renderPanel() {
@@ -193,6 +219,7 @@ function renderPanel() {
   panel.hidden = false;
   updateInset();
   $('panelTitle').textContent = s.label;
+  updateIsolateBtn();
   $('panelLatin').textContent = s.la || c.la;
 
   const tags = $('panelTags'); tags.replaceChildren();
@@ -215,6 +242,11 @@ function renderPanel() {
       b.onclick = () => select(t, { frame: false, from: 'panel' });
       art.append(b);
     }
+  } else if (s.attach) {          // muscles: the bones the model is fitted to reach (from the muscle tests)
+    const h = document.createElement('strong'); h.textContent = 'Fitted between'; art.append(h);
+    const p = document.createElement('p'); p.className = 'attach';
+    p.textContent = [s.attach.from.join(', '), s.attach.to.join(', ')].filter(Boolean).join(' → ');
+    art.append(p);
   } else if (s.kind === 'bone' && s.concept === 'hyoid') {
     art.textContent = 'Articulates with no other bone.';
   }
@@ -245,16 +277,11 @@ function renderPanel() {
 
 function updateInset() {
   viewer.setInsetRight(state.selected && innerWidth > 760 ? $('panel').offsetWidth + 24 : 0);
-  // narrow screens: the panel is a bottom sheet; keep the selected bone visible above it
-  if (state.selected && matchMedia(NARROW).matches) {
-    const id = state.selected;
-    requestAnimationFrame(() => {
-      if (state.selected !== id) return;
-      const stage = $('stage').getBoundingClientRect(), top = $('panel').getBoundingClientRect().top - stage.top;
-      const c = viewer.screenOf(viewer.byId.get(id).userData.center).y - stage.top;
-      if (c > top - 24) viewer.panToScreenY(id, top / 2);
-    });
-  }
+  // narrow screens: the panel is a bottom sheet; centre the view in the space above it
+  requestAnimationFrame(() => {
+    const sheet = state.selected && matchMedia(NARROW).matches;
+    viewer.setInsetBottom(sheet ? $('stage').getBoundingClientRect().bottom - $('panel').getBoundingClientRect().top : 0);
+  });
 }
 
 function flashCorrect(id) {
@@ -439,10 +466,23 @@ function setHover(id) {
 
 // --- buttons and keys -----------------------------------------------------------------------------------------
 function hideSelected() { const id = state.selected; if (!id) return; state.hidden.add(id); state.faded.delete(id); select(null); applyVisibility(); announce(state.structures[id].label + ' hidden'); }
+const isIsolated = id => !!id && state.preIso?.id === id && state.isolation?.size === 1 && state.isolation.has(id);
+// Isolate toggles: the second press (button reads "Unisolate") brings back exactly what was shown before.
 function isolateSelected() {
   const id = state.selected; if (!id) return;
-  state.isolation = new Set([id]); state.hidden.clear(); setPresetPressed(null); applyVisibility();
+  if (isIsolated(id)) {
+    const p = state.preIso; state.preIso = null;
+    state.isolation = p.isolation; state.hidden = p.hidden; setPresetPressed(p.preset);
+    applyVisibility(); updateIsolateBtn(); announce(state.structures[id].label + ' unisolated'); return;
+  }
+  state.preIso = { id, isolation: state.isolation, hidden: new Set(state.hidden), preset: state.preset };
+  state.isolation = new Set([id]); state.hidden.clear(); setPresetPressed(null); applyVisibility(); updateIsolateBtn();
   viewer.frame([id], { minRadius: 0.02 }); announce(state.structures[id].label + ' isolated');
+}
+function updateIsolateBtn() {
+  const on = isIsolated(state.selected), b = $('isolateBtn');
+  b.textContent = on ? 'Unisolate' : 'Isolate'; b.title = (on ? 'Unisolate' : 'Isolate') + ' (I)';
+  b.setAttribute('aria-pressed', String(on));
 }
 function fadeSelected() {
   const id = state.selected; if (!id) return;
@@ -570,6 +610,7 @@ function exposeTestHooks(loadMs, lite) {
       meshes: viewer.meshes.length, visible: viewer.meshes.filter(m => m.visible).length,
       tris: viewer.meshes.reduce((s, m) => s + (m.geometry.index ? m.geometry.index.count : m.geometry.attributes.position.count) / 3, 0),
       calls: viewer.renderer.info.render.calls, fps: viewer.fps(), lastRayMs: viewer.lastRayMs,
+      target: viewer.controls.target.toArray(), animating: !!viewer.anim,
       selected: state.selected, group: state.group ? [...state.group] : null, preset: state.preset, hidden: [...state.hidden], faded: [...state.faded],
       quiz: quiz.active ? { target: quiz.target, score: quiz.stats, revealed: state.quizReveal } : null,
     }),

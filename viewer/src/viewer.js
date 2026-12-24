@@ -4,7 +4,7 @@ import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
 
-const KIND_COLOR = { bone: 0xe6dcc4, tooth: 0xf3efe6, cartilage: 0x9fb4c4, disc: 0x93a9bb };
+const KIND_COLOR = { bone: 0xe6dcc4, tooth: 0xf3efe6, cartilage: 0x9fb4c4, disc: 0x93a9bb, muscle: 0xc0584f, tendon: 0xe4d8c8, artery: 0xc0302c, vein: 0x3c4f8a };
 const SELECT_COLOR = 0x3d8bfd;
 const HOVER_COLOR = 0xffbf47;
 
@@ -43,6 +43,8 @@ export class Viewer extends EventTarget {
     this.dirty = true;
     this.lastRayMs = 0;
     this.inset = 0; this.insetTarget = 0;   // px on the right covered by the info panel (desktop)
+    this.insetB = 0;                          // px at the bottom covered by the info sheet (phone)
+    this.fov0 = this.camera.fov;
     this.frameTimes = [];
 
     this._resize = this.resize.bind(this);
@@ -119,10 +121,16 @@ export class Viewer extends EventTarget {
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) { this.inset = px; this.applyInset(); }
     this.requestRender();
   }
+  // Same for a bottom sheet: the principal point moves up by px/2; fov is widened so the scale stays the same.
+  setInsetBottom(px) {
+    if (Math.abs(px - this.insetB) < 0.5) return;
+    this.insetB = px; this.applyInset(); this.requestRender();
+  }
   applyInset() {
-    const w = this.container.clientWidth || 1, h = this.container.clientHeight || 1, i = this.inset;
-    this.camera.aspect = (w + i) / h;
-    if (i > 0.5) this.camera.setViewOffset(w + i, h, i, 0, w, h); else this.camera.clearViewOffset();
+    const w = this.container.clientWidth || 1, h = this.container.clientHeight || 1, i = this.inset, b = this.insetB;
+    this.camera.aspect = (w + i) / (h + b);
+    this.camera.fov = THREE.MathUtils.radToDeg(2 * Math.atan(Math.tan(THREE.MathUtils.degToRad(this.fov0) / 2) * (h + b) / h));
+    if (i > 0.5 || b > 0.5) this.camera.setViewOffset(w + i, h + b, i, b, w, h); else this.camera.clearViewOffset();
     this.camera.updateProjectionMatrix();
   }
 
@@ -171,8 +179,9 @@ export class Viewer extends EventTarget {
     if (box.isEmpty()) return;
     const center = box.getCenter(new THREE.Vector3());
     const radius = Math.max(box.getSize(new THREE.Vector3()).length() / 2, minRadius, 0.01);
-    const vfov = THREE.MathUtils.degToRad(this.camera.fov);
-    const free = (this.container.clientWidth - this.insetTarget) / (this.container.clientHeight || 1);
+    const h = this.container.clientHeight || 1, fh = Math.max(h * 0.2, h - this.insetB);   // free height above a sheet
+    const vfov = 2 * Math.atan(Math.tan(THREE.MathUtils.degToRad(this.fov0) / 2) * fh / h);
+    const free = (this.container.clientWidth - this.insetTarget) / fh;
     const hfov = 2 * Math.atan(Math.tan(vfov / 2) * Math.max(0.2, free));
     const dist = radius / Math.sin(Math.min(vfov, hfov) / 2) * 1.04;
     const dir = direction
@@ -193,16 +202,12 @@ export class Viewer extends EventTarget {
     this.requestRender();
   }
 
-  // Pan (no rotation or zoom) so a bone's centre sits at screen height `y` (canvas px), e.g. above a bottom sheet.
-  panToScreenY(id, y) {
+  // Pan (no rotation or zoom) so the orbit/zoom pivot is the bone's centre: scrolling then zooms into that bone.
+  focus(id) {
     const m = this.byId.get(id); if (!m) return;
-    const r = this.canvas.getBoundingClientRect();
-    const cur = this.screenOf(m.userData.center).y - r.top;
-    const dy = cur - y; if (Math.abs(dy) < 8) return;
-    const dist = this.camera.position.distanceTo(this.controls.target);
-    const worldPerPx = 2 * dist * Math.tan(THREE.MathUtils.degToRad(this.camera.fov) / 2) / r.height;
-    const up = new THREE.Vector3(0, 1, 0).applyQuaternion(this.camera.quaternion).multiplyScalar(-dy * worldPerPx);
-    this.flyTo(this.camera.position.clone().add(up), this.controls.target.clone().add(up));
+    const d = m.userData.center.clone().sub(this.anim ? this.anim.q1 : this.controls.target);
+    const pos = (this.anim ? this.anim.p1 : this.camera.position).clone().add(d);
+    this.flyTo(pos, m.userData.center.clone());
   }
 
   // Front of the body is +Z (Blender -Y anterior becomes glTF +Z); subject's left is +X.

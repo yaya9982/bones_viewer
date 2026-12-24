@@ -228,3 +228,10 @@ select.btn { padding-right: 8px; }
   .status:empty { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* bones / muscles switch in the top bar */
+.view-switch { display: flex; flex: none; border: 1px solid var(--border); border-radius: 999px; overflow: hidden; }
+.view-switch a { padding: 5px 12px; font-size: 13px; font-weight: 600; color: var(--text); text-decoration: none; }
+.view-switch a:hover { background: var(--surface-2); }
+.view-switch a[aria-current="true"] { background: var(--accent); color: var(--accent-text); }
+.attach { margin: 4px 0 0; font-size: 13px; }

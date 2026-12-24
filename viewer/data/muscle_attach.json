@@ -1,0 +1,1912 @@
+{
+"DeltoidClavicular": {
+"o": [
+"Clavicle"
+],
+"i": [
+"Humerus"
+]
+},
+"DeltoidAcromial": {
+"o": [
+"Scapula"
+],
+"i": [
+"Humerus"
+]
+},
+"DeltoidSpinal": {
+"o": [
+"Scapula"
+],
+"i": [
+"Humerus"
+]
+},
+"PectoralisMajorClavicular": {
+"o": [
+"Clavicle"
+],
+"i": [
+"Humerus"
+]
+},
+"PectoralisMajorSternocostal": {
+"o": [
+"SternumBody",
+"Manubrium",
+"CC"
+],
+"i": [
+"Humerus"
+]
+},
+"PectoralisMajorAbdominal": {
+"o": [],
+"i": [
+"Humerus"
+]
+},
+"Supraspinatus": {
+"o": [
+"Scapula"
+],
+"i": [
+"Humerus"
+]
+},
+"Infraspinatus": {
+"o": [
+"Scapula"
+],
+"i": [
+"Humerus"
+]
+},
+"TeresMinor": {
+"o": [
+"Scapula"
+],
+"i": [
+"Humerus"
+]
+},
+"TeresMajor": {
+"o": [
+"Scapula"
+],
+"i": [
+"Humerus"
+]
+},
+"Subscapularis": {
+"o": [
+"Scapula"
+],
+"i": [
+"Humerus"
+]
+},
+"Coracobrachialis": {
+"o": [
+"Scapula"
+],
+"i": [
+"Humerus"
+]
+},
+"Biceps": {
+"o": [
+"Scapula"
+],
+"i": [
+"Radius"
+]
+},
+"Brachialis": {
+"o": [
+"Humerus"
+],
+"i": [
+"Ulna"
+]
+},
+"TricepsLongHead": {
+"o": [
+"Scapula"
+],
+"i": [
+"Ulna"
+]
+},
+"TricepsLateralHead": {
+"o": [
+"Humerus"
+],
+"i": [
+"Ulna"
+]
+},
+"TricepsMedialHead": {
+"o": [
+"Humerus"
+],
+"i": [
+"Ulna"
+]
+},
+"Anconeus": {
+"o": [
+"Humerus"
+],
+"i": [
+"Ulna"
+]
+},
+"Brachioradialis": {
+"o": [
+"Humerus"
+],
+"i": [
+"Radius"
+]
+},
+"ExtensorCarpiRadialisLongus": {
+"o": [
+"Humerus"
+],
+"i": [
+"Hand_MC2"
+]
+},
+"ExtensorCarpiRadialisBrevis": {
+"o": [
+"Humerus"
+],
+"i": [
+"Hand_MC3"
+]
+},
+"ExtensorCarpiUlnaris": {
+"o": [
+"Humerus",
+"Ulna"
+],
+"i": [
+"Hand_MC5"
+]
+},
+"ExtensorDigitorum": {
+"o": [
+"Humerus"
+],
+"i": [
+"Hand_MP3",
+"Hand_DP3"
+]
+},
+"ExtensorDigitiMinimi": {
+"o": [
+"Humerus"
+],
+"i": [
+"Hand_PP5",
+"Hand_MP5"
+]
+},
+"ExtensorIndicis": {
+"o": [
+"Ulna"
+],
+"i": [
+"Hand_PP2",
+"Hand_MP2"
+]
+},
+"ExtensorPollicisBrevis": {
+"o": [
+"Radius"
+],
+"i": [
+"Hand_PP1"
+]
+},
+"ExtensorPollicisLongus": {
+"o": [
+"Ulna"
+],
+"i": [
+"Hand_DP1"
+]
+},
+"AbductorPollicisLongus": {
+"o": [
+"Ulna",
+"Radius"
+],
+"i": [
+"Hand_MC1",
+"Hand_Trapezium"
+]
+},
+"Supinator": {
+"o": [
+"Humerus",
+"Ulna"
+],
+"i": [
+"Radius"
+]
+},
+"PronatorTeres": {
+"o": [
+"Humerus"
+],
+"i": [
+"Radius"
+]
+},
+"FlexorCarpiRadialis": {
+"o": [
+"Humerus"
+],
+"i": [
+"Hand_MC2",
+"Hand_MC3"
+]
+},
+"PalmarisLongus": {
+"o": [
+"Humerus"
+],
+"i": []
+},
+"FlexorCarpiUlnaris": {
+"o": [
+"Humerus",
+"Ulna"
+],
+"i": [
+"Hand_Pisiform"
+]
+},
+"FlexorDigitorumSuperficialis": {
+"o": [
+"Humerus",
+"Radius"
+],
+"i": [
+"Hand_MP3"
+]
+},
+"FlexorDigitorumProfundus": {
+"o": [
+"Ulna"
+],
+"i": [
+"Hand_DP3"
+]
+},
+"FlexorPollicisLongus": {
+"o": [
+"Radius"
+],
+"i": [
+"Hand_DP1"
+]
+},
+"PronatorQuadratus": {
+"o": [
+"Ulna"
+],
+"i": [
+"Radius"
+]
+},
+"AbductorPollicisBrevis": {
+"o": [
+"Hand_Scaphoid",
+"Hand_Trapezium"
+],
+"i": [
+"Hand_PP1"
+]
+},
+"FlexorPollicisBrevisAll": {
+"o": [
+"Hand_Trapezium"
+],
+"i": [
+"Hand_PP1"
+]
+},
+"OpponensPollicis": {
+"o": [
+"Hand_Trapezium"
+],
+"i": [
+"Hand_MC1"
+]
+},
+"AdductorPollicis": {
+"o": [
+"Hand_Capitate",
+"Hand_MC2",
+"Hand_MC3"
+],
+"i": [
+"Hand_PP1"
+]
+},
+"AbductorDigitiMinimi": {
+"o": [
+"Hand_Pisiform"
+],
+"i": [
+"Hand_PP5"
+]
+},
+"FlexorDigitiMinimiBrevis": {
+"o": [
+"Hand_Hamate"
+],
+"i": [
+"Hand_PP5"
+]
+},
+"OpponensDigitiMinimi": {
+"o": [
+"Hand_Hamate"
+],
+"i": [
+"Hand_MC5"
+]
+},
+"DorsalInterossei": {
+"o": [
+"Hand_MC2",
+"Hand_MC3",
+"Hand_MC4"
+],
+"i": [
+"Hand_PP2",
+"Hand_PP3",
+"Hand_PP4"
+]
+},
+"PalmarInterossei": {
+"o": [
+"Hand_MC2",
+"Hand_MC4",
+"Hand_MC5"
+],
+"i": [
+"Hand_PP2",
+"Hand_PP4",
+"Hand_PP5"
+]
+},
+"Lumbricals": {
+"o": [],
+"i": [
+"PP2",
+"PP3",
+"PP4",
+"PP5"
+]
+},
+"PectoralisMinor": {
+"o": [
+"Rib3",
+"Rib4",
+"Rib5"
+],
+"i": [
+"Scapula"
+]
+},
+"SerratusAnterior": {
+"o": [
+"Rib1",
+"Rib2",
+"Rib3",
+"Rib4",
+"Rib5",
+"Rib6",
+"Rib7",
+"Rib8"
+],
+"i": [
+"Scapula"
+]
+},
+"Subclavius": {
+"o": [
+"Rib1",
+"CC1"
+],
+"i": [
+"Clavicle"
+]
+},
+"LevatorScapulae": {
+"o": [
+"C1",
+"C2",
+"C3",
+"C4"
+],
+"i": [
+"Scapula"
+]
+},
+"RhomboidMajor": {
+"o": [
+"T2",
+"T3",
+"T4",
+"T5"
+],
+"i": [
+"Scapula"
+]
+},
+"RhomboidMinor": {
+"o": [
+"C7",
+"T1"
+],
+"i": [
+"Scapula"
+]
+},
+"Psoas": {
+"o": [
+"T12",
+"L1",
+"L2",
+"L3",
+"L4",
+"L5"
+],
+"i": [
+"Femur"
+]
+},
+"Iliacus": {
+"o": [
+"HipBone"
+],
+"i": [
+"Femur"
+]
+},
+"GluteusMaximus": {
+"o": [
+"HipBone",
+"Sacrum",
+"Coccyx"
+],
+"i": [
+"Femur"
+]
+},
+"GluteusMedius": {
+"o": [
+"HipBone"
+],
+"i": [
+"Femur"
+]
+},
+"GluteusMinimus": {
+"o": [
+"HipBone"
+],
+"i": [
+"Femur"
+]
+},
+"TensorFasciaeLatae": {
+"o": [
+"HipBone"
+],
+"i": []
+},
+"Piriformis": {
+"o": [
+"Sacrum"
+],
+"i": [
+"Femur"
+]
+},
+"GemellusSuperior": {
+"o": [
+"HipBone"
+],
+"i": [
+"Femur"
+]
+},
+"GemellusInferior": {
+"o": [
+"HipBone"
+],
+"i": [
+"Femur"
+]
+},
+"ObturatorInternus": {
+"o": [
+"HipBone"
+],
+"i": [
+"Femur"
+]
+},
+"ObturatorExternus": {
+"o": [
+"HipBone"
+],
+"i": [
+"Femur"
+]
+},
+"QuadratusFemoris": {
+"o": [
+"HipBone"
+],
+"i": [
+"Femur"
+]
+},
+"Sartorius": {
+"o": [
+"HipBone"
+],
+"i": [
+"Tibia"
+]
+},
+"RectusFemoris": {
+"o": [
+"HipBone"
+],
+"i": [
+"Patella"
+]
+},
+"VastusLateralis": {
+"o": [
+"Femur"
+],
+"i": [
+"Patella"
+]
+},
+"VastusMedialis": {
+"o": [
+"Femur"
+],
+"i": [
+"Patella"
+]
+},
+"VastusIntermedius": {
+"o": [
+"Femur"
+],
+"i": [
+"Patella"
+]
+},
+"Pectineus": {
+"o": [
+"HipBone"
+],
+"i": [
+"Femur"
+]
+},
+"AdductorLongus": {
+"o": [
+"HipBone"
+],
+"i": [
+"Femur"
+]
+},
+"AdductorBrevis": {
+"o": [
+"HipBone"
+],
+"i": [
+"Femur"
+]
+},
+"AdductorMagnus": {
+"o": [
+"HipBone"
+],
+"i": [
+"Femur"
+]
+},
+"AdductorMinimus": {
+"o": [
+"HipBone"
+],
+"i": [
+"Femur"
+]
+},
+"Gracilis": {
+"o": [
+"HipBone"
+],
+"i": [
+"Tibia"
+]
+},
+"BicepsFemoris": {
+"o": [
+"HipBone"
+],
+"i": [
+"Fibula"
+]
+},
+"BicepsFemorisShortHead": {
+"o": [
+"Femur"
+],
+"i": [
+"Fibula"
+]
+},
+"Semitendinosus": {
+"o": [
+"HipBone"
+],
+"i": [
+"Tibia"
+]
+},
+"Semimembranosus": {
+"o": [
+"HipBone"
+],
+"i": [
+"Tibia"
+]
+},
+"TibialisAnterior": {
+"o": [
+"Tibia"
+],
+"i": [
+"MedCuneiform",
+"MT1"
+]
+},
+"ExtensorHallucisLongus": {
+"o": [
+"Fibula"
+],
+"i": [
+"DP1"
+]
+},
+"ExtensorDigitorumLongus": {
+"o": [
+"Tibia",
+"Fibula"
+],
+"i": [
+"MP2",
+"MP3",
+"MP4",
+"MP5",
+"DP2",
+"DP3",
+"DP4",
+"DP5"
+]
+},
+"FibularisTertius": {
+"o": [
+"Fibula"
+],
+"i": [
+"MT5"
+]
+},
+"FibularisLongus": {
+"o": [
+"Fibula"
+],
+"i": [
+"MedCuneiform",
+"MT1"
+]
+},
+"FibularisBrevis": {
+"o": [
+"Fibula"
+],
+"i": [
+"MT5"
+]
+},
+"Gastrocnemius": {
+"o": [
+"Femur"
+],
+"i": []
+},
+"TricepsSurae": {
+"o": [
+"Femur",
+"Tibia",
+"Fibula"
+],
+"i": [
+"Calcaneus"
+]
+},
+"IliotibialTract": {
+"o": [
+"HipBone"
+],
+"i": [
+"Tibia"
+]
+},
+"Plantaris": {
+"o": [
+"Femur"
+],
+"i": [
+"Calcaneus"
+]
+},
+"SoleusTendon": {
+"o": [
+"Tibia",
+"Fibula"
+],
+"i": [
+"Calcaneus"
+]
+},
+"Popliteus": {
+"o": [
+"Femur"
+],
+"i": [
+"Tibia"
+]
+},
+"TibialisPosterior": {
+"o": [
+"Tibia",
+"Fibula"
+],
+"i": [
+"Navicular"
+]
+},
+"FlexorDigitorumLongus": {
+"o": [
+"Tibia"
+],
+"i": [
+"DP2",
+"DP3",
+"DP4",
+"DP5"
+]
+},
+"FlexorHallucisLongus": {
+"o": [
+"Fibula"
+],
+"i": [
+"DP1"
+]
+},
+"ExtensorHallucisBrevis": {
+"o": [
+"Calcaneus"
+],
+"i": [
+"PP1"
+]
+},
+"AbductorHallucis": {
+"o": [
+"Calcaneus"
+],
+"i": [
+"PP1"
+]
+},
+"FlexorDigitorumBrevis": {
+"o": [
+"Calcaneus"
+],
+"i": [
+"MP2",
+"MP3",
+"MP4",
+"MP5"
+]
+},
+"AbductorDigitiMinimiFoot": {
+"o": [
+"Calcaneus"
+],
+"i": [
+"PP5"
+]
+},
+"QuadratusPlantae": {
+"o": [
+"Calcaneus"
+],
+"i": []
+},
+"FlexorHallucisBrevis": {
+"o": [
+"Cuboid",
+"LatCuneiform",
+"MedCuneiform"
+],
+"i": [
+"PP1",
+"Sesamoid_med",
+"Sesamoid_lat"
+]
+},
+"AdductorHallucis": {
+"o": [
+"MT2",
+"MT3",
+"MT4"
+],
+"i": [
+"PP1",
+"Sesamoid_lat"
+]
+},
+"FlexorDigitiMinimiBrevisFoot": {
+"o": [
+"MT5"
+],
+"i": [
+"PP5"
+]
+},
+"OpponensDigitiMinimiFoot": {
+"o": [],
+"i": [
+"MT5"
+]
+},
+"PlantarInterossei": {
+"o": [
+"MT3",
+"MT4",
+"MT5"
+],
+"i": [
+"PP3",
+"PP4",
+"PP5"
+]
+},
+"Sternocleidomastoid": {
+"o": [
+"Manubrium",
+"Clavicle"
+],
+"i": [
+"Temporal",
+"Occipital"
+]
+},
+"ScalenusAnterior": {
+"o": [
+"C1",
+"C2",
+"C3",
+"C4",
+"C5",
+"C6",
+"C7"
+],
+"i": [
+"Rib1"
+]
+},
+"ScalenusMedius": {
+"o": [
+"C1",
+"C2",
+"C3",
+"C4",
+"C5",
+"C6",
+"C7"
+],
+"i": [
+"Rib1"
+]
+},
+"ScalenusPosterior": {
+"o": [
+"C1",
+"C2",
+"C3",
+"C4",
+"C5",
+"C6",
+"C7"
+],
+"i": [
+"Rib2"
+]
+},
+"Sternohyoid": {
+"o": [
+"Manubrium",
+"Clavicle"
+],
+"i": [
+"Hyoid"
+]
+},
+"Sternothyroid": {
+"o": [
+"Manubrium",
+"CC1"
+],
+"i": []
+},
+"Stylohyoid": {
+"o": [
+"Temporal"
+],
+"i": [
+"Hyoid"
+]
+},
+"Thyrohyoid": {
+"o": [],
+"i": [
+"Hyoid"
+]
+},
+"Omohyoid": {
+"o": [
+"Scapula"
+],
+"i": [
+"Hyoid"
+]
+},
+"Digastric": {
+"o": [
+"Temporal"
+],
+"i": [
+"Mandible"
+]
+},
+"Mylohyoid": {
+"o": [
+"Mandible"
+],
+"i": [
+"Hyoid"
+]
+},
+"Geniohyoid": {
+"o": [
+"Mandible"
+],
+"i": [
+"Hyoid"
+]
+},
+"Platysma": {
+"o": [],
+"i": [
+"Mandible"
+]
+},
+"LongusCapitis": {
+"o": [
+"C1",
+"C2",
+"C3",
+"C4",
+"C5",
+"C6",
+"C7"
+],
+"i": [
+"Occipital"
+]
+},
+"ObliquusCapitisInferior": {
+"o": [
+"C2"
+],
+"i": [
+"C1"
+]
+},
+"ObliquusCapitisSuperior": {
+"o": [
+"C1"
+],
+"i": [
+"Occipital"
+]
+},
+"RectusCapitisAnterior": {
+"o": [
+"C1"
+],
+"i": [
+"Occipital"
+]
+},
+"RectusCapitisLateralis": {
+"o": [
+"C1"
+],
+"i": [
+"Occipital"
+]
+},
+"RectusCapitisPosteriorMajor": {
+"o": [
+"C2"
+],
+"i": [
+"Occipital"
+]
+},
+"RectusCapitisPosteriorMinor": {
+"o": [
+"C1"
+],
+"i": [
+"Occipital"
+]
+},
+"InferiorOblique": {
+"o": [
+"Maxilla"
+],
+"i": []
+},
+"InferiorRectus": {
+"o": [
+"Sphenoid"
+],
+"i": []
+},
+"LateralRectus": {
+"o": [
+"Sphenoid"
+],
+"i": []
+},
+"MedialRectus": {
+"o": [
+"Sphenoid"
+],
+"i": []
+},
+"SuperiorRectus": {
+"o": [
+"Sphenoid"
+],
+"i": []
+},
+"SuperiorOblique": {
+"o": [
+"Sphenoid"
+],
+"i": []
+},
+"LevatorPalpebraeSuperioris": {
+"o": [
+"Sphenoid"
+],
+"i": []
+},
+"Coccygeus": {
+"o": [
+"HipBone"
+],
+"i": [
+"Sacrum",
+"Coccyx"
+]
+},
+"Iliococcygeus": {
+"o": [
+"HipBone"
+],
+"i": [
+"Coccyx"
+]
+},
+"Pubococcygeus": {
+"o": [
+"HipBone"
+],
+"i": [
+"Coccyx"
+]
+},
+"Puborectalis": {
+"o": [
+"HipBone"
+],
+"i": []
+},
+"LongusColli": {
+"o": [
+"C3",
+"C4",
+"C5",
+"C6",
+"C7",
+"T1",
+"T2",
+"T3"
+],
+"i": [
+"C1",
+"C2",
+"C3",
+"C4",
+"C5",
+"C6"
+]
+},
+"TrapeziusDescending": {
+"o": [
+"Occipital",
+"C1",
+"C2",
+"C3",
+"C4",
+"C5",
+"C6",
+"C7"
+],
+"i": [
+"Clavicle"
+]
+},
+"TrapeziusTransverse": {
+"o": [
+"C7",
+"T1",
+"T2",
+"T3"
+],
+"i": [
+"Scapula"
+]
+},
+"TrapeziusAscending": {
+"o": [
+"T1",
+"T2",
+"T3",
+"T4",
+"T5",
+"T6",
+"T7",
+"T8",
+"T9",
+"T10",
+"T11",
+"T12"
+],
+"i": [
+"Scapula"
+]
+},
+"SerratusPosteriorSuperior": {
+"o": [
+"C7",
+"T1",
+"T2"
+],
+"i": [
+"Rib2",
+"Rib3",
+"Rib4",
+"Rib5"
+]
+},
+"SerratusPosteriorInferior": {
+"o": [
+"T11",
+"T12",
+"L1",
+"L2"
+],
+"i": [
+"Rib9",
+"Rib10",
+"Rib11",
+"Rib12"
+]
+},
+"SpleniusCapitis": {
+"o": [
+"C1",
+"C2",
+"C3",
+"C4",
+"C5",
+"C6",
+"C7",
+"T1",
+"T2",
+"T3"
+],
+"i": [
+"Temporal",
+"Occipital"
+]
+},
+"SpleniusCervicis": {
+"o": [
+"T3",
+"T4",
+"T5",
+"T6"
+],
+"i": [
+"C1",
+"C2",
+"C3"
+]
+},
+"SemispinalisCapitis": {
+"o": [
+"C1",
+"C2",
+"C3",
+"C4",
+"C5",
+"C6",
+"C7",
+"T1",
+"T2",
+"T3",
+"T4",
+"T5",
+"T6",
+"T7"
+],
+"i": [
+"Occipital"
+]
+},
+"SemispinalisCervicis": {
+"o": [
+"T1",
+"T2",
+"T3",
+"T4",
+"T5",
+"T6",
+"T7"
+],
+"i": [
+"C2",
+"C3",
+"C4",
+"C5"
+]
+},
+"SemispinalisThoracis": {
+"o": [
+"T1",
+"T2",
+"T3",
+"T4",
+"T5",
+"T6",
+"T7",
+"T8",
+"T9",
+"T10",
+"T11",
+"T12"
+],
+"i": [
+"C6",
+"C7",
+"T1",
+"T2",
+"T3",
+"T4"
+]
+},
+"IliocostalisLumborum": {
+"o": [
+"Sacrum",
+"HipBone",
+"L1",
+"L2",
+"L3",
+"L4",
+"L5"
+],
+"i": [
+"Rib6",
+"Rib7",
+"Rib8",
+"Rib9",
+"Rib10",
+"Rib11",
+"Rib12"
+]
+},
+"IliocostalisThoracis": {
+"o": [
+"Rib6",
+"Rib7",
+"Rib8",
+"Rib9",
+"Rib10",
+"Rib11",
+"Rib12"
+],
+"i": [
+"Rib1",
+"Rib2",
+"Rib3",
+"Rib4",
+"Rib5",
+"Rib6",
+"C7"
+]
+},
+"IliocostalisCervicis": {
+"o": [
+"Rib3",
+"Rib4",
+"Rib5",
+"Rib6"
+],
+"i": [
+"C4",
+"C5",
+"C6"
+]
+},
+"LongissimusThoracis": {
+"o": [
+"L1",
+"L2",
+"L3",
+"L4",
+"L5",
+"Sacrum"
+],
+"i": [
+"T1",
+"T2",
+"T3",
+"T4",
+"T5",
+"T6",
+"T7",
+"T8",
+"T9",
+"T10",
+"T11",
+"T12",
+"Rib1",
+"Rib2",
+"Rib3",
+"Rib4",
+"Rib5",
+"Rib6",
+"Rib7",
+"Rib8",
+"Rib9",
+"Rib10",
+"Rib11",
+"Rib12"
+]
+},
+"LongissimusCervicis": {
+"o": [
+"T1",
+"T2",
+"T3",
+"T4",
+"T5",
+"T6"
+],
+"i": [
+"C2",
+"C3",
+"C4",
+"C5",
+"C6"
+]
+},
+"LongissimusCapitis": {
+"o": [
+"T1",
+"T2",
+"T3",
+"T4",
+"T5",
+"C4",
+"C5",
+"C6",
+"C7"
+],
+"i": [
+"Temporal"
+]
+},
+"SpinalisThoracis": {
+"o": [
+"T11",
+"T12",
+"L1",
+"L2"
+],
+"i": [
+"T1",
+"T2",
+"T3",
+"T4",
+"T5",
+"T6",
+"T7",
+"T8"
+]
+},
+"ExternalIntercostals": {
+"o": [
+"Rib1",
+"Rib2",
+"Rib3",
+"Rib4",
+"Rib5",
+"Rib6",
+"Rib7",
+"Rib8",
+"Rib9",
+"Rib10",
+"Rib11",
+"Rib12"
+],
+"i": [
+"Rib1",
+"Rib2",
+"Rib3",
+"Rib4",
+"Rib5",
+"Rib6",
+"Rib7",
+"Rib8",
+"Rib9",
+"Rib10",
+"Rib11",
+"Rib12"
+]
+},
+"InternalIntercostals": {
+"o": [
+"Rib1",
+"Rib2",
+"Rib3",
+"Rib4",
+"Rib5",
+"Rib6",
+"Rib7",
+"Rib8",
+"Rib9",
+"Rib10",
+"Rib11",
+"Rib12"
+],
+"i": [
+"Rib1",
+"Rib2",
+"Rib3",
+"Rib4",
+"Rib5",
+"Rib6",
+"Rib7",
+"Rib8",
+"Rib9",
+"Rib10",
+"Rib11",
+"Rib12"
+]
+},
+"InnermostIntercostals": {
+"o": [
+"Rib1",
+"Rib2",
+"Rib3",
+"Rib4",
+"Rib5",
+"Rib6",
+"Rib7",
+"Rib8",
+"Rib9",
+"Rib10",
+"Rib11",
+"Rib12"
+],
+"i": [
+"Rib1",
+"Rib2",
+"Rib3",
+"Rib4",
+"Rib5",
+"Rib6",
+"Rib7",
+"Rib8",
+"Rib9",
+"Rib10",
+"Rib11",
+"Rib12"
+]
+},
+"ExternalOblique": {
+"o": [
+"Rib5",
+"Rib6",
+"Rib7",
+"Rib8",
+"Rib9",
+"Rib10",
+"Rib11",
+"Rib12"
+],
+"i": [
+"HipBone"
+]
+},
+"TransversusThoracis": {
+"o": [
+"SternumBody",
+"Xiphoid"
+],
+"i": [
+"CC2",
+"CC3",
+"CC4",
+"CC5",
+"CC6"
+]
+},
+"LevatoresCostarumBreves": {
+"o": [
+"C7",
+"T1",
+"T2",
+"T3",
+"T4",
+"T5",
+"T6",
+"T7",
+"T8",
+"T9",
+"T10",
+"T11"
+],
+"i": [
+"Rib1",
+"Rib2",
+"Rib3",
+"Rib4",
+"Rib5",
+"Rib6",
+"Rib7",
+"Rib8",
+"Rib9",
+"Rib10",
+"Rib11",
+"Rib12"
+]
+},
+"Diaphragm": {
+"o": [
+"Xiphoid",
+"Rib7",
+"Rib8",
+"Rib9",
+"Rib10",
+"Rib11",
+"Rib12",
+"CC8_10",
+"L1",
+"L2",
+"L3"
+],
+"i": []
+},
+"Spinalis": {
+"o": [
+"C6",
+"C7",
+"T1",
+"T2"
+],
+"i": [
+"C2",
+"C3",
+"C4"
+]
+},
+"RotatoresLumborum": {
+"o": [
+"L1",
+"L2",
+"L3",
+"L4",
+"L5"
+],
+"i": [
+"L1",
+"L2",
+"L3",
+"L4",
+"L5",
+"T12"
+]
+},
+"RotatoresThoracis": {
+"o": [
+"T1",
+"T2",
+"T3",
+"T4",
+"T5",
+"T6",
+"T7",
+"T8",
+"T9",
+"T10",
+"T11",
+"T12"
+],
+"i": [
+"T1",
+"T2",
+"T3",
+"T4",
+"T5",
+"T6",
+"T7",
+"T8",
+"T9",
+"T10",
+"T11",
+"T12",
+"C7"
+]
+},
+"RotatoresCervicis": {
+"o": [
+"C3",
+"C4",
+"C5",
+"C6",
+"C7",
+"T1"
+],
+"i": [
+"C2",
+"C3",
+"C4",
+"C5",
+"C6",
+"C7"
+]
+},
+"InterspinalesLumborum": {
+"o": [
+"L1",
+"L2",
+"L3",
+"L4",
+"L5",
+"T12"
+],
+"i": [
+"L1",
+"L2",
+"L3",
+"L4",
+"L5",
+"Sacrum"
+]
+},
+"InterspinalisThoracis": {
+"o": [
+"T1",
+"T2",
+"T3",
+"T4",
+"T5",
+"T6",
+"T7",
+"T8",
+"T9",
+"T10",
+"T11",
+"T12",
+"C7"
+],
+"i": [
+"T1",
+"T2",
+"T3",
+"T4",
+"T5",
+"T6",
+"T7",
+"T8",
+"T9",
+"T10",
+"T11",
+"T12",
+"L1"
+]
+},
+"InterspinalesCervicis": {
+"o": [
+"C2",
+"C3",
+"C4",
+"C5",
+"C6",
+"C7",
+"T1"
+],
+"i": [
+"C2",
+"C3",
+"C4",
+"C5",
+"C6",
+"C7",
+"T1"
+]
+},
+"IntertransversariiLumborumLateral": {
+"o": [
+"L1",
+"L2",
+"L3",
+"L4",
+"L5",
+"T12"
+],
+"i": [
+"L1",
+"L2",
+"L3",
+"L4",
+"L5",
+"Sacrum"
+]
+},
+"IntertransversariiLumborumMedial": {
+"o": [
+"L1",
+"L2",
+"L3",
+"L4",
+"L5",
+"T12"
+],
+"i": [
+"L1",
+"L2",
+"L3",
+"L4",
+"L5",
+"Sacrum"
+]
+},
+"IntertransversariiCervicisAnterior": {
+"o": [
+"C1",
+"C2",
+"C3",
+"C4",
+"C5",
+"C6",
+"C7",
+"T1"
+],
+"i": [
+"C1",
+"C2",
+"C3",
+"C4",
+"C5",
+"C6",
+"C7",
+"T1"
+]
+},
+"IntertransversariiCervicisPosterior": {
+"o": [
+"C1",
+"C2",
+"C3",
+"C4",
+"C5",
+"C6",
+"C7",
+"T1"
+],
+"i": [
+"C1",
+"C2",
+"C3",
+"C4",
+"C5",
+"C6",
+"C7",
+"T1"
+]
+},
+"LevatoresCostarumLongi": {
+"o": [
+"T1",
+"T2",
+"T3",
+"T4",
+"T5",
+"T6",
+"T7",
+"T8",
+"T9",
+"T10",
+"T11",
+"T12"
+],
+"i": [
+"Rib1",
+"Rib2",
+"Rib3",
+"Rib4",
+"Rib5",
+"Rib6",
+"Rib7",
+"Rib8",
+"Rib9",
+"Rib10",
+"Rib11",
+"Rib12"
+]
+}
+}

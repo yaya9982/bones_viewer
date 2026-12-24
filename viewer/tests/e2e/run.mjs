@@ -178,6 +178,16 @@ await check('hide / isolate / fade / show all via buttons and keys', async () =>
   await page.evaluate(() => window.__bv.select('Humerus_L'));
   await page.keyboard.press('i');
   s = await stats(page); assert(s.visible === 1, 'isolate key ' + s.visible);
+  assert((await page.textContent('#isolateBtn')) === 'Unisolate', 'button becomes Unisolate');
+  await page.click('#isolateBtn');
+  s = await stats(page); assert(s.visible === 287 && s.selected === 'Humerus_L', 'unisolate brings all back ' + s.visible);
+  assert((await page.textContent('#isolateBtn')) === 'Isolate', 'button back to Isolate');
+  await page.click('#presets [data-preset="thorax"]');
+  await page.evaluate(() => window.__bv.select('Rib3_L'));
+  const thorax = (await stats(page)).visible;
+  await page.click('#isolateBtn'); await page.click('#isolateBtn');
+  s = await stats(page); assert(s.visible === thorax && s.preset === 'thorax', 'unisolate restores the preset view');
+  await page.keyboard.press('i');
   await page.click('#showAllBtn');
   s = await stats(page); assert(s.visible === 287, 'show all button');
   await page.evaluate(() => window.__bv.select('Scapula_L'));
@@ -275,6 +285,27 @@ await check('3D: clicking the highlighted bone, or a bone of the highlighted gro
   await ctx.close();
 });
 
+await check('3D: clicking a bone makes its centre the zoom/orbit pivot (leg, then finger)', async () => {
+  const { ctx, page } = await open();
+  const pivotOn = async id => {
+    await page.waitForFunction(() => !window.__bv.stats().animating);
+    const s = await stats(page), c = await page.evaluate(i => window.__bv.center(i), id);
+    return Math.hypot(...s.target.map((v, k) => v - c[k])) < 1e-4;
+  };
+  for (const id of ['Femur_R', 'Hand_DP2_R']) {
+    if (id !== 'Femur_R') { await page.click('#presets [data-preset="hand_R"]'); await page.waitForFunction(() => !window.__bv.stats().animating); }
+    assert(await clickBone(page, id), 'clickable ' + id);
+    assert(await pivotOn(id), 'pivot on ' + id);
+  }
+  // zooming in moves the camera toward the pinned bone
+  const before = await stats(page);
+  const box = await page.$eval('canvas', e => { const r = e.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; });
+  await page.mouse.move(box[0], box[1]); await page.mouse.wheel(0, -400); await page.waitForTimeout(600);
+  const after = await stats(page);
+  assert(Math.hypot(...after.target.map((v, k) => v - before.target[k])) < 1e-4, 'pivot kept while zooming');
+  await ctx.close();
+});
+
 await check('labels: shown for an isolated region, no overlaps; hidden for the whole body', async () => {
   const { ctx, page } = await open();
   await page.click('#labelsBtn');
@@ -350,12 +381,35 @@ await check('accessibility: axe-core finds no WCAG 2.x A/AA violations (light an
   assert(out.light.length === 0 && out.dark.length === 0, JSON.stringify(out));
 });
 
+await check('muscle viewer: loads 373 muscles; switch, tree, isolate/unisolate, search work the same', async () => {
+  const { ctx, page, errors } = await open('?test=1&view=muscles');
+  let s = await stats(page);
+  assert(s.meshes === 373 && s.visible === 373, 'muscles ' + s.meshes);
+  assert((await page.textContent('#brandText')) === 'Muscle Viewer', 'brand');
+  assert((await page.getAttribute('#viewSwitch [data-view="muscles"]', 'aria-current')) === 'true', 'switch marks muscles');
+  await page.click('#tree .twist[aria-label="Expand Shoulder and arm"]');
+  await page.click('#tree .grp:has-text("Upper arm")');
+  s = await stats(page); assert(s.group && s.group.length === 16, 'group select ' + (s.group && s.group.length));
+  await page.click('#tree .twist[aria-label="Expand Upper arm"]');
+  await page.click('#tree [data-id="BicepsLongHead_R"]');
+  assert((await title(page)) === 'Right biceps brachii, long head', 'title');
+  assert((await page.textContent('#panelArt')).includes('scapula → radius'), 'attachments shown');
+  await page.click('#isolateBtn'); s = await stats(page); assert(s.visible === 1, 'isolate');
+  await page.click('#isolateBtn'); s = await stats(page); assert(s.visible === 373, 'unisolate');
+  await page.fill('#search', 'soleus');
+  assert((await page.textContent('#results')).includes('soleus'), 'search');
+  await page.click('#viewSwitch [data-view="bones"]');
+  await page.waitForURL(u => !u.search.includes('muscles'));
+  assert(errors.length === 0, errors.join('; '));
+  await ctx.close();
+});
+
 await check('credits page: renders, model downloads are served', async () => {
   const { ctx, page } = await open();
   await page.goto(BASE + 'credits.html');
   assert((await page.textContent('h1')) === 'Credits and licences', 'h1');
   const links = await page.$$eval('a[download]', a => a.map(x => x.getAttribute('href')));
-  assert(links.length === 4, 'download links ' + links);
+  assert(links.length === 8, 'download links ' + links);
   for (const l of links) {
     const r = await fetch(BASE + l);
     assert(r.ok && (await r.arrayBuffer()).byteLength > 300e3, l);
